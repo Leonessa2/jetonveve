@@ -166,6 +166,199 @@ def _pt_date(iso_ts: str) -> str:
         return ""
 
 
+# ---------------------------------------------------------------------------
+# 🔌 SOURCE RPC (29/11/2026) — base.blockscout.com est passe derriere Cloudflare
+# ---------------------------------------------------------------------------
+# MESURE le 29/11 : toute requete sur base.blockscout.com rend HTTP 403
+# « Just a moment... » (`cf-mitigated: challenge`), depuis GitHub comme depuis
+# le PC ; l'API officielle api.blockscout.com demande une cle (HTTP 402). Le
+# dernier succes date du 06/10 (bloc 52238970) : 54 jours sans burns.
+# ⭐ Les trois walks ne lisent que des Transfer ERC-20 du jeton OMI sur Base.
+# On les lit donc a la source, `eth_getLogs` sur un RPC public SANS CLE
+# (publicnode : 50 000 blocs par requete, adresse obligatoire, horodatage
+# `blockTimestamp` dans chaque log). Les logs sont mis au format d'un item
+# Blockscout : `_accumulate`, `_gem_accumulate` et `_finalize_group` ne
+# changent PAS.
+# ✅ Contre-epreuve du 29/11 sur le 04/10/2026 (jour complet deja collecte par
+# Blockscout) : 349 depots / 819 746,98 OMI, 349 ventes / volume
+# 41 807 095,98, 11 conversions gems / 34 523,07 OMI : IDENTIQUE aux CSV.
+# Retour arriere : BURNS_SOURCE=blockscout.
+SOURCE = os.environ.get("BURNS_SOURCE", "rpc").strip().lower() or "rpc"
+RPC_URL = (os.environ.get("BURNS_RPC_URL", "").strip()
+           or "https://base-rpc.publicnode.com")
+OMI_BASE = "0x3792dbdd07e87413247df995e692806aa13d3299"     # jeton OMI sur Base
+TRANSFER_TOPIC = ("0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df"
+                  "523b3ef")
+RPC_PLAGE = int(os.environ.get("BURNS_RPC_PLAGE", "50000"))
+# On s'arrete un peu avant la tete de chaine : un bloc tout frais peut encore
+# etre remplace. 300 blocs = quelques minutes ; le run suivant les reprend.
+RPC_MARGE = int(os.environ.get("BURNS_RPC_MARGE", "300"))
+
+
+def _sujet(adresse: str) -> str:
+    """Une adresse -> le « topic » de 32 octets d'un evenement."""
+    return "0x" + "0" * 24 + adresse.lower()[2:]
+
+
+def _rpc(methode, params):
+    """Un appel JSON-RPC, avec la meme patience que `_get`."""
+    last = None
+    for attempt in range(1, ESSAIS + 1):
+        try:
+            r = requests.post(
+                RPC_URL, json={"jsonrpc": "2.0", "id": 1, "method": methode,
+                               "params": params},
+                headers={**UA, "Content-Type": "application/json"},
+                timeout=60)
+            if r.status_code in CODES_A_REJOUER:
+                last = f"HTTP {r.status_code}"
+                time.sleep(min(3 * attempt, PAUSE_MAX))
+                continue
+            if 400 <= r.status_code < 500:
+                raise _Definitif(f"HTTP {r.status_code} sur {RPC_URL}")
+            r.raise_for_status()
+            d = r.json()
+            if d.get("error"):
+                err = str(d["error"])
+                # Une plage refusee ou une adresse exigee ne s'arrangera pas
+                # en insistant : c'est un reglage, pas une panne passagere.
+                if "range" in err.lower() or "address" in err.lower():
+                    raise _Definitif(f"RPC refuse : {err}")
+                last = err
+                time.sleep(min(3 * attempt, PAUSE_MAX))
+                continue
+            if attempt > 1:
+                print(f"      ↻ obtenu au {attempt}e essai (dernier echec : "
+                      f"{last})", flush=True)
+            return d.get("result")
+        except _Definitif:
+            raise
+        except Exception as e:                              # noqa: BLE001
+            last = e
+            time.sleep(min(2 * attempt, PAUSE_MAX))
+    raise RuntimeError(f"echec RPC {methode} apres {ESSAIS} essais : {last}")
+
+
+_HEURES_BLOCS: dict = {}
+
+
+def _heure_bloc(numero: int) -> int:
+    """Horodatage d'un bloc, si le log ne le porte pas (autre RPC)."""
+    if numero not in _HEURES_BLOCS:
+        b = _rpc("eth_getBlockByNumber", [hex(numero), False]) or {}
+        _HEURES_BLOCS[numero] = int(b.get("timestamp") or "0x0", 16)
+    return _HEURES_BLOCS[numero]
+
+
+def _log_vers_item(log) -> dict:
+    """Un log Transfer -> un item au format Blockscout (ce que lisent les
+    accumulateurs)."""
+    blk = int(log["blockNumber"], 16)
+    ts = log.get("blockTimestamp")
+    secondes = int(ts, 16) if ts else _heure_bloc(blk)
+    quand = _dt.datetime.fromtimestamp(secondes, _dt.timezone.utc)
+    t = log.get("topics") or []
+    return {
+        "block_number": blk,
+        "log_index": int(log.get("logIndex") or "0x0", 16),
+        "timestamp": quand.isoformat(),
+        "transaction_hash": (log.get("transactionHash") or "").lower(),
+        "from": {"hash": ("0x" + t[1][-40:]).lower() if len(t) > 1 else ""},
+        "to": {"hash": ("0x" + t[2][-40:]).lower() if len(t) > 2 else ""},
+        "token": {"symbol": OMI_SYMBOL},
+        "total": {"value": str(int(log.get("data") or "0x0", 16))},
+    }
+
+
+def _walk_rpc(state, cle, topics, traiter, tete, t0, budget_s):
+    """Lit les Transfer OMI de `state[cle] + 1` a `tete`, par plages.
+    ⭐ Le point de reprise avance APRES chaque plage traitee : une panne au
+    milieu ne recompte rien et ne saute rien (l'etat et les CSV sont sauves
+    ensemble par main)."""
+    depart = int(state.get(cle) or 0)
+    if depart <= 0:
+        raise RuntimeError(f"{cle} absent : pas de point de reprise")
+    x, n, plages = depart + 1, 0, 0
+    while x <= tete:
+        if time.time() - t0 > budget_s:
+            print(f"    {cle} : budget temps atteint au bloc {x - 1}.",
+                  flush=True)
+            break
+        y = min(x + RPC_PLAGE - 1, tete)
+        logs = _rpc("eth_getLogs", [{"address": OMI_BASE, "fromBlock": hex(x),
+                                     "toBlock": hex(y), "topics": topics}])
+        items = sorted((_log_vers_item(lg) for lg in (logs or [])
+                        if not lg.get("removed")),
+                       key=lambda i: (i["block_number"], i["log_index"]))
+        n += traiter(items)
+        state[cle] = y
+        x = y + 1
+        plages += 1
+        if plages % 40 == 0:
+            print(f"    {cle} : bloc {y} ({n} ce run, "
+                  f"{time.time() - t0:.0f} s)", flush=True)
+    return n
+
+
+def _traiter_decompo(split, items) -> int:
+    """Les sorties OMI du Marketplace, regroupees par transaction (une tx est
+    toujours dans UN bloc, donc dans une seule plage)."""
+    groupes, ordre = {}, []
+    for it in items:
+        h = it["transaction_hash"]
+        if h not in groupes:
+            groupes[h] = {"tx": h, "date": _pt_date(it["timestamp"]),
+                          "outs": []}
+            ordre.append(h)
+        groupes[h]["outs"].append([it["to"]["hash"],
+                                   int(it["total"]["value"]) / 1e18])
+    for h in ordre:
+        _finalize_group(split, groupes[h])
+    return len(ordre)
+
+
+def source_rpc(state) -> bool:
+    """RPC seulement en incremental : les trois backfills sont faits."""
+    return (SOURCE == "rpc" and bool(state.get("backfill_done"))
+            and bool(state.get("split_done")) and bool(state.get("gem_done")))
+
+
+def walks_rpc(state, daily, split, budget_s, t0, echecs):
+    """Les trois walks par le RPC. Rend le nombre de depots 0x821c lus."""
+    try:
+        tete = int(_rpc("eth_blockNumber", []), 16) - RPC_MARGE
+    except Exception as e:                                  # noqa: BLE001
+        echecs.append(f"RPC injoignable : {e}")
+        print(f"🔴 RPC injoignable : {e}", flush=True)
+        return 0
+    print(f"SOURCE RPC ({RPC_URL}) jusqu'au bloc {tete}.", flush=True)
+    depots = 0
+    etapes = (
+        ("walk principal (rpc)", "newest_block",
+         [TRANSFER_TOPIC, None, _sujet(STACKR_ADDR)],
+         lambda it: _accumulate(daily, it, 0)[0]),
+        ("gems (rpc)", "gem_newest_block",
+         [TRANSFER_TOPIC, None, _sujet(GEM_SINK_ADDR)],
+         lambda it: _gem_accumulate(split, it, 0)[0]),
+        ("decompo (rpc)", "split_newest_block",
+         [TRANSFER_TOPIC, _sujet(MARKETPLACE_ADDR)],
+         lambda it: _traiter_decompo(split, it)),
+    )
+    for nom, cle, topics, traiter in etapes:
+        avant = state.get(cle)
+        try:
+            n = _walk_rpc(state, cle, topics, traiter, tete, t0, budget_s)
+            print(f"  {nom} : {n} ce run (bloc {avant} -> {state.get(cle)}).",
+                  flush=True)
+            if cle == "newest_block":
+                depots = n
+        except Exception as e:                              # noqa: BLE001
+            echecs.append(f"{nom} : {e}")
+            print(f"🔴 {nom} INTERROMPU au bloc {state.get(cle)} : {e}",
+                  flush=True)
+    return depots
+
+
 # --- CSV agrege (par jour) : charge en [tx, omi] et reecrit avec cumulative ---
 
 def _load_daily():
@@ -709,47 +902,52 @@ def main() -> int:
     pages, deposits = 0, 0        # ⚠️ sans ca, le RECAP leve un NameError
     echecs = []                   # apres un walk interrompu.
 
-    quel = "backfill" if not state.get("backfill_done") else "incremental"
-    try:
-        if not state.get("backfill_done"):
-            print(f"BACKFILL (resumable) : pages deja faites={state.get('pages', 0)}, "
-                  f"reprise={'oui' if state.get('next_page') else 'debut'}...", flush=True)
-            pages, deposits = run_backfill(state, daily, budget_s)
-        else:
-            print(f"INCREMENTAL depuis bloc {state.get('newest_block')}...", flush=True)
-            pages, deposits = run_incremental(state, daily)
-    except Exception as e:
-        echecs.append(f"walk principal ({quel}) : {e}")
-        print(f"🔴 walk principal ({quel}) INTERROMPU : {e}\n"
-              f"   -> on sauve quand meme ce qui a ete collecte, puis on sort "
-              f"en ECHEC.", flush=True)
+    if source_rpc(state):
+        split = _load_split()
+        deposits = walks_rpc(state, daily, split, budget_s, t0, echecs)
+        _save_split(split)
+    else:
+        quel = "backfill" if not state.get("backfill_done") else "incremental"
+        try:
+            if not state.get("backfill_done"):
+                print(f"BACKFILL (resumable) : pages deja faites={state.get('pages', 0)}, "
+                      f"reprise={'oui' if state.get('next_page') else 'debut'}...", flush=True)
+                pages, deposits = run_backfill(state, daily, budget_s)
+            else:
+                print(f"INCREMENTAL depuis bloc {state.get('newest_block')}...", flush=True)
+                pages, deposits = run_incremental(state, daily)
+        except Exception as e:
+            echecs.append(f"walk principal ({quel}) : {e}")
+            print(f"🔴 walk principal ({quel}) INTERROMPU : {e}\n"
+                  f"   -> on sauve quand meme ce qui a ete collecte, puis on sort "
+                  f"en ECHEC.", flush=True)
 
-    # gems (v7) AVANT la decompo : walk court (~70 pages au 1er run puis
-    # 1-2 pages/jour) — on lui reserve une part du budget restant.
-    split = _load_split()
-    try:
-        gem_pages, gem_buys = run_gems(
-            state, split, max(60.0, budget_s - (time.time() - t0)))
-        gem_days = sum(1 for v in split.values() if v[3])
-        print(f"Gems : {gem_pages} pages / {gem_buys} conversions ce run, "
-              f"{gem_days} jours avec burn gems, gem_done="
-              f"{state.get('gem_done', False)}.", flush=True)
-    except Exception as e:
-        echecs.append(f"gems : {e}")
-        print(f"🔴 gems INTERROMPU : {e}", flush=True)
-    _save_split(split)
+        # gems (v7) AVANT la decompo : walk court (~70 pages au 1er run puis
+        # 1-2 pages/jour) — on lui reserve une part du budget restant.
+        split = _load_split()
+        try:
+            gem_pages, gem_buys = run_gems(
+                state, split, max(60.0, budget_s - (time.time() - t0)))
+            gem_days = sum(1 for v in split.values() if v[3])
+            print(f"Gems : {gem_pages} pages / {gem_buys} conversions ce run, "
+                  f"{gem_days} jours avec burn gems, gem_done="
+                  f"{state.get('gem_done', False)}.", flush=True)
+        except Exception as e:
+            echecs.append(f"gems : {e}")
+            print(f"🔴 gems INTERROMPU : {e}", flush=True)
+        _save_split(split)
 
-    # decompo NFT avec le budget restant
-    try:
-        sp_pages, sp_txs = run_split(state, split,
-                                     max(60.0, budget_s - (time.time() - t0)))
-        print(f"Decompo : {sp_pages} pages / {sp_txs} settles ce run, "
-              f"{len(split)} jours couverts, split_done="
-              f"{state.get('split_done', False)}.", flush=True)
-    except Exception as e:
-        echecs.append(f"decompo : {e}")
-        print(f"🔴 decompo INTERROMPU : {e}", flush=True)
-    _save_split(split)
+        # decompo NFT avec le budget restant
+        try:
+            sp_pages, sp_txs = run_split(state, split,
+                                         max(60.0, budget_s - (time.time() - t0)))
+            print(f"Decompo : {sp_pages} pages / {sp_txs} settles ce run, "
+                  f"{len(split)} jours couverts, split_done="
+                  f"{state.get('split_done', False)}.", flush=True)
+        except Exception as e:
+            echecs.append(f"decompo : {e}")
+            print(f"🔴 decompo INTERROMPU : {e}", flush=True)
+        _save_split(split)
 
     # ⭐ CES TROIS LIGNES SONT LA RAISON D'ETRE DU LOT : elles sont desormais
     # atteintes MEME quand un walk est tombe.
