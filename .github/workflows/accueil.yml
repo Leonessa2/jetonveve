@@ -1,0 +1,76 @@
+name: Accueil des sites (drops, cours OMI, classements) — CONTRAT v5
+
+# ⚠️ DEPOT : Leonessa2/jetonveve · CHEMIN : .github/workflows/accueil.yml (NEUF, 29/11/2026)
+# CONTRAT.md v5 (accord de Preda du 29/11) : releases `drops`, `cours-omi` et
+# `classements`, remplacees une fois par jour.
+# ⛔ INTERRUPTEUR : rien n'est publie tant que la variable du depot
+# CONTRAT_ACCUEIL ne vaut pas « 1 » (go de Preda). Interrupteur eteint : les
+# fichiers sont fabriques et gardes 7 jours comme artefact du run, pour
+# controle, et les releases ne bougent pas.
+# Un fichier non produit (source muette) n'est PAS remplace : la release garde
+# sa derniere bonne copie, et le run sort en rouge.
+
+on:
+  schedule:
+    - cron: "11 9 * * *"     # apres catalogue-export (06:41) et floors-jour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: accueil
+  cancel-in-progress: false
+
+jobs:
+  accueil:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer
+        timeout-minutes: 3
+        run: pip install requests==2.32.3
+      - name: Telecharger catalogue, floor du jour et ventes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download catalogue -p catalogue.csv.gz --clobber
+          gh release download floors-jour -p floors_jour.csv.gz -p floors_jour.json --clobber
+          gh release download etat-ventes-stackr -R Leonessa2/scrapeur-veve -p ventes_stackr.csv --clobber || \
+            echo "::warning::ventes absentes : classements impossibles si ACCUEIL_VENTES_MIN > 0"
+      - name: Fabriquer les fichiers
+        env:
+          ACCUEIL_VENTES_MIN: ${{ vars.ACCUEIL_VENTES_MIN || '0' }}
+        run: python -m scraper.accueil
+      - name: Garder les fichiers (artefact, 7 jours)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: accueil
+          path: accueil_sortie/
+          retention-days: 7
+      - name: Remplacer les releases (seulement avec CONTRAT_ACCUEIL = 1)
+        if: ${{ !cancelled() && vars.CONTRAT_ACCUEIL == '1' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd accueil_sortie
+          for r in "drops:drops" "cours-omi:omi" "classements:classements"; do
+            tag="${r%%:*}"; base="${r##*:}"
+            if [ ! -f "$base.csv" ] || [ ! -f "$base.json" ]; then
+              echo "::warning::$base non produit : la release $tag garde sa derniere copie"; continue
+            fi
+            gh release view "$tag" >/dev/null 2>&1 || \
+              gh release create "$tag" --title "$tag (CONTRAT.md v5)" \
+                --notes "CONTRAT.md v5 : remplace une fois par jour par accueil.yml."
+            gh release upload "$tag" "$base.csv" "$base.json" --clobber
+            cat "$base.json"
+          done
+      - name: Interrupteur eteint
+        if: ${{ vars.CONTRAT_ACCUEIL != '1' }}
+        run: |
+          echo "CONTRAT_ACCUEIL n'est pas a 1 - rien publie (fichiers dans l'artefact du run)."
