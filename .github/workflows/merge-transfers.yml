@@ -60,6 +60,14 @@ on:
         description: "Refuser de publier si le contenu differe de la release actuelle (oui/non)"
         required: false
         default: "non"
+      forcer:
+        description: "Forcer la Fusion meme si une Fusion a deja reussi cette semaine (true/false)"
+        required: false
+        default: "false"
+      strict:
+        description: "Mode strict (une source muette bloque la publication) : oui/non. Defaut oui (pinger sans lecteur)"
+        required: false
+        default: "oui"
 
 permissions:
   contents: write
@@ -70,7 +78,50 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 🚪 PORTE « FUSION DEJA FAITE CETTE SEMAINE » (02/12/2026, decision du relecteur)
+  # Un pinger cron-job.org lance la Fusion le mardi a l'heure (workflow_dispatch) ;
+  # le cron GitHub (souvent 10 h de retard, parfois jamais) reste en filet. Si une
+  # Fusion a deja reussi depuis LUNDI 00:00 (heure de Paris), le passage suivant
+  # s'arrete ici, en vert, sans rien ecrire. Semaine et pas jour : tache
+  # hebdomadaire, un cron tardif peut glisser au lendemain. Lecture impossible ->
+  # on travaille. Pour refaire : lancement a la main avec « forcer » = true.
+  porte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.porte.outputs.go }}
+    steps:
+      - name: Fusion deja reussie cette semaine (depuis lundi, heure de Paris) ?
+        id: porte
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCER: ${{ github.event.inputs.forcer || 'false' }}
+          FICHIER: merge-transfers.yml
+        run: |
+          set -u
+          go=true
+          if [ "$FORCER" = "true" ]; then
+            echo "Lancement force : la porte laisse passer."
+          else
+            depuis=$(python3 -c "from datetime import datetime,timedelta;from zoneinfo import ZoneInfo as Z;n=datetime.now(Z('Europe/Paris'));d=(n-timedelta(days=n.weekday())).replace(hour=0,minute=0,second=0,microsecond=0);print(d.astimezone(Z('UTC')).strftime('%Y-%m-%dT%H:%M:%SZ'))")
+            if n=$(gh api -X GET "repos/${GITHUB_REPOSITORY}/actions/workflows/${FICHIER}/runs" -f status=success -f "created=>=${depuis}" -f per_page=100 --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID})] | length"); then
+              if [ "${n:-0}" -gt 0 ]; then
+                go=false
+                echo "✋ Fusion deja reussie cette semaine (depuis ${depuis} UTC) : ${n} passage(s). Rien a faire."
+              else
+                echo "Pas encore de Fusion reussie cette semaine (depuis ${depuis} UTC) : on travaille."
+              fi
+            else
+              echo "::warning::Lecture des passages impossible : on travaille quand meme."
+            fi
+          fi
+          echo "go=${go}" >> "$GITHUB_OUTPUT"
+
   merge:
+    needs: porte
+    if: needs.porte.outputs.go == 'true'
     # 🔴 27/11/2026 : FIGE sur ubuntu-24.04 (go de Preda). La Fusion du 27/11 est
     #   morte faute de memoire sur « ubuntu-latest » (= Ubuntu 26.04 : swap =
     #   fichier sur disque) ; le 06/10 elle passait sur 24.04 (swap = zram,
@@ -84,7 +135,9 @@ jobs:
       # et la garde s'y referent — un seul endroit a changer, jamais 5.
       # ⭐ Un run MANUEL reste tolerant : Preda lit le log, il peut vouloir
       #   fusionner sans une source. Un run PLANIFIE n'a aucun lecteur.
-      STRICT: ${{ github.event_name == 'schedule' }}
+      # 02/12 : le pinger lance en workflow_dispatch sans lecteur -> strict par defaut ;
+      # un lancement a la main tolerant = entree « strict » = non.
+      STRICT: ${{ github.event_name == 'schedule' || github.event.inputs.strict != 'non' }}
     steps:
       - uses: actions/checkout@v4          # pour scraper/merge_transfers.py
       - uses: actions/setup-python@v5
