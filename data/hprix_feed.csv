@@ -1,22 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,139,2026-11-27 02:39:18
-86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,6.99,2026-11-27 02:39:18
-a3060336-615f-468c-acdc-d40e80234691,Murciélago LP670-4 SV Nero Pegaso Metallic,collectible,299,2026-11-27 02:39:18
-c59330e7-2e17-46a6-bc2f-14000ca97e88,LISA Pink Venom 1,collectible,599,2026-11-27 02:39:18
-9905fe6b-866f-4d35-96bb-df37ab67d1fd,Frozen II Pencil,collectible,14.9,2026-11-27 02:39:18
-03ac1002-6575-4474-bf58-6175aee35f97,Gelatina,collectible,2.45,2026-11-27 02:39:18
-d6188453-4f85-4b50-b20e-1c2e80efc5b0,Cora,collectible,2.15,2026-11-27 02:39:18
-66da4c94-b029-4782-88ee-28cc46fa1aa5,Title IX - Runner,collectible,2.99,2026-11-27 02:39:18
-d4ec084d-812b-4a3c-958f-d691f0060ff9,Master Splinter - Battle Ready,collectible,55,2026-11-27 02:39:18
-742b6127-cae8-43de-858c-0db0a7c14c4b,LISA – Playful Era,collectible,88,2026-11-27 02:39:18
-47803fa0-69bb-4934-9a09-7370a0faa981,Graffi ver. Night,collectible,53,2026-11-27 02:39:18
-7d8a4a23-2883-4dff-a45e-d4456b029706,Lobo,collectible,15,2026-11-27 02:39:18
-9fb4f37e-1474-4dea-99b9-aa016d8408e6,Adi Granov Main Cover,collectible,3.9,2026-11-27 02:39:18
-12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,16,2026-11-27 02:39:18
-f583497a-51d4-4f53-9985-7c3061533280,Military Jake,collectible,3.95,2026-11-27 02:39:18
-28d775c0-7d11-4dba-ba79-cb8cea2ee31d,Her Majesty,collectible,4.35,2026-11-27 02:39:18
-c4995a3e-bdc8-4a3a-9dd2-4f67f9703fd2,Little Tomb,collectible,7.23,2026-11-27 02:39:18
-0cb4b46d-a028-4de7-99cd-475145ae10b1,Views of Our Planets - Venus,collectible,2.6,2026-11-27 02:39:18
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,159,2026-11-27 03:43:32
 aae6ca8f-ecdb-47e6-9ce9-d6ae87c82507,#86 - Becky Cloonan Batman,collectible,159.99,2026-11-27 03:43:32
 b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,3.4,2026-11-27 03:43:32
@@ -3580,3 +3562,30 @@ ff13b7ac-7bfe-4bfb-9efa-1902fdc9a4ba,Kenneth Rocafort Batman,collectible,4.99,20
 e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2.05,2026-12-04 02:20:55
 25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,2.39,2026-12-04 02:20:55
 7a94e5de-0de3-492f-a00e-af761e3323e3,Mr. Epiko,collectible,2.44,2026-12-04 02:20:55
+a7def904-447e-4d56-a136-766b508e0299,JENNIE - Salute,collectible,10000,2026-12-04 03:23:29
+98915f62-6e51-479b-8dd3-987585e08395,Sir Didymus,collectible,49,2026-12-04 03:23:29
+20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,26.62,2026-12-04 03:23:29
+6d0d3e7e-502d-4e49-abf5-e7e5ed978e1d,Goblin Knight,collectible,22,2026-12-04 03:23:29
+0bc0d4a4-2727-4886-bd25-423df94a818a,Su Huan Jen,collectible,2.6,2026-12-04 03:23:29
+0b014c03-97ab-4bb8-ab5b-2d7cd60f1b4c,Flying Balloons Girl (Concrete Edition),collectible,22.22,2026-12-04 03:23:29
+36e21c12-b1a1-4f88-89d6-06a37e5cf604,Hoggle,collectible,7,2026-12-04 03:23:29
+1194ee6f-a407-47f9-b3de-efbb7aa587ea,Mr. Knight 1,collectible,1.3,2026-12-04 03:23:29
+daf4feec-b2f7-4489-84a3-8bf4de83d9d2,Nose Goblins,collectible,8,2026-12-04 03:23:29
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,8,2026-12-04 03:23:29
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,8,2026-12-04 03:23:29
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,8,2026-12-04 03:23:29
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,8,2026-12-04 03:23:29
+13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,45,2026-12-04 03:23:29
+6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,45,2026-12-04 03:23:29
+877e13bd-423c-4244-b78e-b0a39eeb1df1,Pearlic,collectible,45,2026-12-04 03:23:29
+349d2928-d6b8-4b90-aa46-c49d76bd4038,Aesthetic (2020),collectible,28,2026-12-04 03:23:29
+7ed317cf-5b82-47fa-94ca-69d85591d1e8,Hapjeong Dungeon Key,collectible,12,2026-12-04 03:23:29
+dd16eb91-704b-4fad-9db0-55e55cc433dc,Cyclops - Phoenix,collectible,4.5,2026-12-04 03:23:29
+9dfbafbf-12c2-4e97-88dd-9e058b2555a0,Welcoming Toby,collectible,1.09,2026-12-04 03:23:29
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,8,2026-12-04 03:23:29
+0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,8,2026-12-04 03:23:29
+ff142570-e43a-4f7e-8a15-4668b0e4d332,ZAP!,collectible,4.99,2026-12-04 03:23:29
+d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,8,2026-12-04 03:23:29
+87efbeeb-f445-4619-8441-e15dd127e875,Foot Soldier - Awaiting Orders Special Edition,collectible,8,2026-12-04 03:23:29
+51037e66-85be-4dd6-8005-00633379a2a8,Shade,collectible,45,2026-12-04 03:23:29
+a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,8,2026-12-04 03:23:29
