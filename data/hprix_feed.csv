@@ -1,19 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,168,2026-11-28 05:07:42
-f2ba3cb4-e1e6-41c0-a18c-28524b52f299,Doctor Doom,collectible,104.99,2026-11-28 05:07:42
-39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,12,2026-11-28 05:07:42
-ce1d4fe9-0b3d-463b-a620-942699a650b5,Franken Fat - Gold/Silver,collectible,271,2026-11-28 05:07:42
-a0c50208-f32c-4e7e-9664-c28555a9f523,Yoda,collectible,55,2026-11-28 05:07:42
-107f52b8-4494-4251-9193-ae32264f76fc,Ready For Action,collectible,4.85,2026-11-28 05:07:42
-ad5b7ae1-ad36-44e6-9dbd-a57e8b1a94bc,Tesseract,collectible,7.95,2026-11-28 05:07:42
-dc04b2f6-c77b-4997-845d-2a0107c83f21,Gambit - Kinetic Combat Master,collectible,13,2026-11-28 05:07:42
-bd4210ed-70bd-43ab-8bab-3321dda9e892,350 GT - Azzurro,collectible,39,2026-11-28 05:07:42
-336b962c-792c-487d-bf8b-f8868302f8d6,MYO - Blue,collectible,45,2026-11-28 05:07:42
-3bb4a28b-e7ef-49a7-9930-f5c042f1fbe9,Guile,collectible,46.25,2026-11-28 05:07:42
-5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,10.97,2026-11-28 05:07:42
-9dd117df-348a-4ade-8f7e-19e3f7963f35,Aang - Waterbender,collectible,8.99,2026-11-28 05:07:42
-d1b6ffd3-6013-48be-8f82-06eb4519a4b2,Petunia,collectible,9.5,2026-11-28 05:07:42
-087f1d36-ca76-4674-88a9-e182acbe0a4a,BLAM! - Gold,collectible,5,2026-11-28 05:07:42
 9e098a26-15d1-4fd0-99a8-ad091563651f,D Beast Tiger,collectible,888888,2026-11-28 06:11:41
 a76c6827-046a-4c95-8823-965c9a5b22d8,Mr. V - Blue Metallic,collectible,888888,2026-11-28 06:11:41
 a79849a8-a5cb-4a7f-b0bf-5dbe2249742c,Romulan D'deridex Warbird,collectible,69,2026-11-28 06:11:41
@@ -3381,3 +3366,28 @@ f702b265-e685-4c24-8bf4-d89410d1a2f3,Lad 8,collectible,58,2026-12-05 04:46:27
 288b12b5-89ed-4fa0-83cd-ec757334d4dc,Record #1 - Frankenstein - Original,collectible,3.08,2026-12-05 04:46:27
 3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,26.5,2026-12-05 04:46:27
 0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,17.77,2026-12-05 04:46:27
+49c0b910-3dea-4425-bc85-4b11618fc3f9,AMC Blue and Beta,collectible,1975,2026-12-05 05:48:55
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,419,2026-12-05 05:48:55
+0bfb1239-b03a-4084-bafe-770796eece82,Wolverine - Blue and Yellow suit,collectible,60,2026-12-05 05:48:55
+806c58f2-0af1-4ebe-860d-a41d6cc4c13d,Time of Your Life,collectible,100,2026-12-05 05:48:55
+39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,13.95,2026-12-05 05:48:55
+2a1fe986-121b-48ab-bd64-1122192a0f31,Ahsoka Tano,collectible,28.95,2026-12-05 05:48:55
+7a736163-6ff5-446d-9a74-c73fa1959e2c,Dragon Girl - Gold,collectible,62.95,2026-12-05 05:48:55
+03fe42ae-a098-4215-b3e1-a014aabddadf,Venom,collectible,124.49,2026-12-05 05:48:55
+a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,12.95,2026-12-05 05:48:55
+79070efd-447e-4e64-9060-e92e30e8a048,Spider-Man,collectible,8.5,2026-12-05 05:48:55
+b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,3.15,2026-12-05 05:48:55
+d920d7d1-8fb4-4f36-b291-e85b09ecebf6,Amazing Nighttime Spectacular,collectible,55,2026-12-05 05:48:55
+f5a393e0-13d2-40a3-8c6f-075709139d24,Daisy Duck,collectible,6.7,2026-12-05 05:48:55
+fe54f61c-cb18-4d85-bd0f-cb9305e4c463,Iron Man - Marvel Metallic Red,collectible,99,2026-12-05 05:48:55
+bb531903-13ab-4806-98c8-fb2b8847e398,1840 Penny Black QB used,collectible,9,2026-12-05 05:48:55
+6c2e0c21-ecec-421d-a15c-6e1e18923f67,M.O.D.O.K.,collectible,14.99,2026-12-05 05:48:55
+b7ea3a29-17e1-47cb-a6ca-2ec419165e3c,“it’s a small world”,collectible,15,2026-12-05 05:48:55
+b33280f4-4d16-49ed-9787-581eee052e2f,Astro,collectible,8,2026-12-05 05:48:55
+b9e782f0-2edd-425f-853f-087ba24e00bc,Gasgano’s Podracer Base,collectible,99,2026-12-05 05:48:55
+6b35e0b7-ade2-41a9-b3fc-bb2182fac771,Carl Fredricksen,collectible,9.99,2026-12-05 05:48:55
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,9.95,2026-12-05 05:48:55
+c2e7b8c5-156c-4ed0-9e3a-ad36a86fdfab,Snow White and The Evil Queen,collectible,19.88,2026-12-05 05:48:55
+c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,61.85,2026-12-05 05:48:55
+5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,7,2026-12-05 05:48:55
+0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,3.1,2026-12-05 05:48:55
