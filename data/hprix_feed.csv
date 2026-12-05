@@ -1,24 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-fde25c18-f029-423b-a295-07de8a210cf9,1:1 Ecto-1 Static,collectible,30.99,2026-11-28 01:55:20
-9490e0db-885a-4429-8162-a04fe998a995,#13 Harley Quinn,collectible,88,2026-11-28 01:55:20
-c420311a-2c0c-434c-9c76-9d294e6cc304,Spider-Man 2099 - Temporal Vanguard,collectible,500,2026-11-28 01:55:20
-312e76de-f0ad-4880-8f93-1586f55ec292,Jean Grey - X-Men,collectible,2300,2026-11-28 01:55:20
-03fe42ae-a098-4215-b3e1-a014aabddadf,Venom,collectible,130,2026-11-28 01:55:20
-8512b4f0-2ef0-451e-a9eb-2b086982496d,Doctor Doom - Action,collectible,200,2026-11-28 01:55:20
-4ba2733e-9df3-4ae7-9392-7f8fbe46bcea,Storm – Windrider,collectible,5.9,2026-11-28 01:55:20
-4ceba0e1-b6d4-48a0-a9ad-da51cb24f16c,"Focus, Please!",collectible,4.73,2026-11-28 01:55:20
-c85f636d-05bf-4cb2-983c-22ae671ee6b4,Record #9 - Everyone is Jealous of Me - Platinum,collectible,280,2026-11-28 01:55:20
-fc78ca94-4db6-40bb-841c-92f516444be6,Aang - Spirit World,collectible,195,2026-11-28 01:55:20
-3164f5e3-044d-477d-8022-0a99dead294d,Leonardo - Classic,collectible,10.8,2026-11-28 01:55:20
-a1273f2c-934d-4c2a-a17f-3d1be7278c6a,On the Prinsengracht in Amsterdam,collectible,165,2026-11-28 01:55:20
-e8064631-1c9d-408a-ada4-7534693c8c12,Sentinel,collectible,4.95,2026-11-28 01:55:20
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,22.3,2026-11-28 01:55:20
-9ed0e046-53f4-4c10-80e9-7cac8a0a01c9,Coca-Cola – 1900 Labeled Bottle,collectible,4.1,2026-11-28 01:55:20
-1fc0bcbd-2102-4aa8-9d2a-eeaaf5352ce1,Orange Noggles,collectible,13.6,2026-11-28 01:55:20
-df3027cc-2f9f-4cac-a583-d62792578d10,Coral Reef,collectible,2.85,2026-11-28 01:55:20
-a18440b9-4f7e-4136-986a-c8801a8b981b,VeVe Christmas Tree - Platinum,collectible,2.48,2026-11-28 01:55:20
-d978ebe2-ada3-4d08-a819-52e4279c5d31,Tent Stand - Chrome,collectible,9.95,2026-11-28 01:55:20
-4b4eab24-05e9-4401-9591-42c33c8c2cdc,Top Loader - Clear,collectible,1.38,2026-11-28 01:55:20
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,149.99,2026-11-28 02:59:28
 63784d1e-edc7-47d0-990c-cc9bfd334287,Doc Ock - Marvel Metallic Red,collectible,40,2026-11-28 02:59:28
 0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,8.5,2026-11-28 02:59:28
@@ -3425,3 +3405,12 @@ ebe1fc47-b2f3-40f2-af67-f445492a3a47,Sung Jinwoo - Shadow Monarch,collectible,59
 bbb07ed7-91f9-4834-985b-8f35e1c8e40f,Rabbid Outlaw,collectible,15,2026-12-05 01:39:09
 fdd6f19d-4614-44d4-b816-5cef345d7981,Red Horse,collectible,33,2026-12-05 01:39:09
 958d85ba-bdfb-4013-89b4-5bd4a7a87daf,Guma - Nine Horse,collectible,32,2026-12-05 01:39:09
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,449,2026-12-05 02:41:27
+d605b979-df6b-43fb-a3be-9103dbd33baa,Addams Family Portrait,collectible,95,2026-12-05 02:41:27
+27227527-80c8-4345-849e-cb9b72893c82,A Darling Little Block,collectible,70,2026-12-05 02:41:27
+40dd129c-df8b-4d97-89df-98cc9fa00f7d,Creeping DERO (Shadow) - Jermaine Rogers,collectible,59.69,2026-12-05 02:41:27
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,8.99,2026-12-05 02:41:27
+9dd117df-348a-4ade-8f7e-19e3f7963f35,Aang - Waterbender,collectible,9.99,2026-12-05 02:41:27
+c97d900d-5334-45b3-ab56-bafc78e56912,Aang - Earthbender,collectible,9.5,2026-12-05 02:41:27
+5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,8.88,2026-12-05 02:41:27
+0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,13.99,2026-12-05 02:41:27
