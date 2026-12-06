@@ -1,26 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,49.99,2026-11-29 14:09:25
-ee27ac13-2e51-4cda-925f-595060735022,ECOMI Logo Red Silver,collectible,1999.99,2026-11-29 14:09:25
-1def2f37-8043-4aa8-a490-b4024db216ff,Dragon Girl - Gold / Pink,collectible,39.5,2026-11-29 14:09:25
-8b48c674-fb99-4797-a8f3-997ec02b6ae2,‘Nuff Said!,collectible,100,2026-11-29 14:09:25
-2e35addb-4f9c-4011-be50-aa850270d5f4,Miura - Verde Miura,collectible,800,2026-11-29 14:09:25
-0b014c03-97ab-4bb8-ab5b-2d7cd60f1b4c,Flying Balloons Girl (Concrete Edition),collectible,39,2026-11-29 14:09:25
-125b902c-7c6e-4262-a58f-4f3e4ee8d195,The Rise of Ultraman #1 - Alex Ross,collectible,4.75,2026-11-29 14:09:25
-6de7f3f5-f2fd-44a5-b9bd-931fe237b02e,Creeping DERO,collectible,29.99,2026-11-29 14:09:25
-7d5a5b43-759e-4052-83dc-905b01533d55,Kitty,collectible,55,2026-11-29 14:09:25
-658f1d45-3417-40ec-84f7-054cb8f0d494,Symbiote,collectible,5,2026-11-29 14:09:25
-0eefeae3-c26a-4c95-b1a5-bd6803d4aeee,Lunar New Year: Dragon,collectible,1.85,2026-11-29 14:09:25
-399c64b6-d3f0-41ea-9abb-01c59db3d6c6,Katara - The Painted Lady,collectible,49,2026-11-29 14:09:25
-c97d900d-5334-45b3-ab56-bafc78e56912,Aang - Earthbender,collectible,9.64,2026-11-29 14:09:25
-9c8e3ee9-6e63-4051-8875-2d9029e22837,VeVe Heart - Lisbon 2026,collectible,28.99,2026-11-29 14:09:25
-8f796085-6c23-43e4-af28-f0df9cace79f,Sakura,collectible,39,2026-11-29 14:09:25
-fccfc777-cc16-4a36-b063-8258d6e69ffe,Boy,collectible,15.99,2026-11-29 14:09:25
-46359177-0a0a-4148-aac9-7875a76aaa91,Toph,collectible,3.49,2026-11-29 14:09:25
-d1b6ffd3-6013-48be-8f82-06eb4519a4b2,Petunia,collectible,7.45,2026-11-29 14:09:25
-d713c8ac-d51f-4b3f-be59-0330ab4e6a19,Barrycetamol,collectible,49,2026-11-29 14:09:25
-59a9e7f2-af54-4414-b1a7-7ce13c55eba9,Sokka - Blademaster,collectible,29,2026-11-29 14:09:25
-ff142570-e43a-4f7e-8a15-4668b0e4d332,ZAP!,collectible,4.49,2026-11-29 14:09:25
-25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,1,2026-11-29 14:09:25
 c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,350,2026-11-29 15:13:24
 148b9255-4ea9-4a4e-b3f3-9b8a77f780b3,White Backstab,collectible,555,2026-11-29 15:13:24
 1def2f37-8043-4aa8-a490-b4024db216ff,Dragon Girl - Gold / Pink,collectible,33.95,2026-11-29 15:13:24
@@ -3651,3 +3629,37 @@ ee12f5dd-661b-489a-82fb-8bdccda378d3,Remote Rabbid,collectible,14.5,2026-12-06 1
 462fc423-9563-415e-aa1c-77c19f7a0650,Shadow Trooper - Running,collectible,1.99,2026-12-06 13:43:32
 9f84960d-a2da-4c16-9e55-5dfb799e88cb,Mimban Trooper - Running,collectible,1.46,2026-12-06 13:43:32
 aee6fb37-95fe-4573-bc42-3e45d46cb950,Vermillion,collectible,2.1,2026-12-06 13:43:32
+ce2588f1-3e1f-4f82-bd4b-e86b40faa8a0,Monovader - Vinyl Menace,collectible,1999999,2026-12-06 14:47:07
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,360,2026-12-06 14:47:07
+900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,168.5,2026-12-06 14:47:07
+30a9f14d-f5ef-4047-bf97-c2b047190f83,1:6 DeLorean Time Machine - Interactive,collectible,4.88,2026-12-06 14:47:07
+b991e11e-c587-472e-9c57-092cc7625af8,DeLorean Time Machine - Hovering Version,collectible,28.5,2026-12-06 14:47:07
+72fb80f0-9a51-422d-97c0-d09d84de0738,Wonder Woman,collectible,14.99,2026-12-06 14:47:07
+07375ff1-8173-41c8-998a-217949117e67,Sharkbite,collectible,38,2026-12-06 14:47:07
+fde25c18-f029-423b-a295-07de8a210cf9,1:1 Ecto-1 Static,collectible,15.99,2026-12-06 14:47:07
+d920d7d1-8fb4-4f36-b291-e85b09ecebf6,Amazing Nighttime Spectacular,collectible,75,2026-12-06 14:47:07
+e4508980-6ec1-4337-9535-c18a494c62d7,Harley Quinn - #18 Guillem March,collectible,28.9,2026-12-06 14:47:07
+62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,575,2026-12-06 14:47:07
+d6d5078f-5301-4a78-bfe6-e56d90c89b9c,I Am Groot,collectible,12.99,2026-12-06 14:47:07
+8a23cfee-33f5-4a13-8cff-504d63681262,Trilad,collectible,44.1,2026-12-06 14:47:07
+8ebcabd8-e3b1-4089-9d62-dd2125a4bd20,Zi Mang Xing Hen,collectible,17,2026-12-06 14:47:07
+ebe1fc47-b2f3-40f2-af67-f445492a3a47,Sung Jinwoo - Shadow Monarch,collectible,49,2026-12-06 14:47:07
+bbaa7ca7-7861-4f23-be96-6e771c65e2f9,Metropolis II,collectible,170,2026-12-06 14:47:07
+2130c3b0-6f36-4c74-8f08-b738e4dda147,Flying Balloons Girl (Black Edition),collectible,68.99,2026-12-06 14:47:07
+f64bf297-8a18-4e49-a539-d99f19fd5350,Mister Sinister,collectible,17.89,2026-12-06 14:47:07
+0f59caec-a042-484c-a314-e2185ae2bc77,DEADBEATS - Dysfunctional Family StreetPrint,collectible,18.99,2026-12-06 14:47:07
+c00630d3-6aaa-412a-a9d3-ffe68fceba5a,Donatello - Classic,collectible,6.969,2026-12-06 14:47:07
+2c4fd7ba-1122-4ece-8b4e-330383ef6e14,Get the Shot,collectible,110,2026-12-06 14:47:07
+2bb6e309-e375-44b0-a4a7-8bdf5610ae5b,Snow Much Fun,collectible,20.65,2026-12-06 14:47:07
+5c6a7271-9748-42a7-a5ba-77b1d21945bf,Mad Hatter,collectible,9.99,2026-12-06 14:47:07
+14cf72b5-65ca-46c5-88a2-6f62e5799cbd,Kahalo ver. DeepSea,collectible,79,2026-12-06 14:47:07
+f675174d-d5da-42a1-9db1-7fb59a20fb91,Doctor Octopus,collectible,39,2026-12-06 14:47:07
+3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,6,2026-12-06 14:47:07
+8686b5d4-4c26-42c8-8c79-0963c81754b0,Hear More Evil Monkey - Yellow & Red,collectible,16.98,2026-12-06 14:47:07
+fbd13f21-3567-4439-8d64-785c3015b40d,Bork,collectible,77,2026-12-06 14:47:07
+3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,24,2026-12-06 14:47:07
+ad19dd92-4d70-4eed-9caf-6acfcbe026d1,The Blue One,collectible,26.97,2026-12-06 14:47:07
+b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,17,2026-12-06 14:47:07
+8ed965ef-77cd-4c8b-8884-b2bfaf3b4d79,Unique Monique,collectible,10,2026-12-06 14:47:07
+aee6fb37-95fe-4573-bc42-3e45d46cb950,Vermillion,collectible,3.99,2026-12-06 14:47:07
+abd3b4bf-1f93-4fe8-a3f5-721d47dbc331,Biz Wiz,collectible,3.99,2026-12-06 14:47:07
