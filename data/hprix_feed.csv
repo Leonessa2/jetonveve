@@ -1,17 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,137.99,2026-11-29 09:51:19
-27227527-80c8-4345-849e-cb9b72893c82,A Darling Little Block,collectible,88,2026-11-29 09:51:19
-4ba2733e-9df3-4ae7-9392-7f8fbe46bcea,Storm – Windrider,collectible,5.55,2026-11-29 09:51:19
-0c73f790-245c-47be-a7f2-ec1678beb0e9,Galactus - Ruler of the Universe,collectible,210,2026-11-29 09:51:19
-c92f6020-8436-4c32-9b90-e2db0d73bca2,Andy,collectible,32,2026-11-29 09:51:19
-0c7a0038-de0d-451b-9e41-242fe05fa593,VeVe Gold & Silver Ticket - NYCC 2024,collectible,89,2026-11-29 09:51:19
-95c53921-2159-41e8-964d-7b3c7caacd67,Emily Will Leave You in Stitches,collectible,20,2026-11-29 09:51:19
-bd4210ed-70bd-43ab-8bab-3321dda9e892,350 GT - Azzurro,collectible,39,2026-11-29 09:51:19
-a92e79b9-e6c5-41cf-88ad-0f3490f9dce0,Calm Mint CANVAS PRINT,collectible,45,2026-11-29 09:51:19
-545f8c91-7a0e-4bd4-83d5-c806fe2d832b,Foam Machine,collectible,9.3,2026-11-29 09:51:19
-af9d158d-2149-4212-afd4-d66e6e98721f,Anakin’s Podracer Base,collectible,14.9,2026-11-29 09:51:19
-e89f25d1-f0ce-4700-9ea2-b0055470ac5b,Kamakaze,collectible,19,2026-11-29 09:51:19
-dc44e59b-0a09-4de3-8e03-c9265e6ea1a7,Kickstand - Chrome,collectible,10.99,2026-11-29 09:51:19
 c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,345.99,2026-11-29 10:55:05
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,150,2026-11-29 10:55:05
 987e4869-7dd7-47ed-a417-351d20023d78,#100 Todd McFarlane Batman - Blue & Yellow Variant,collectible,70,2026-11-29 10:55:05
@@ -3635,3 +3622,26 @@ bcc4cd79-d35d-432d-a96a-f3b4f1ed8c5c,Collectors at Heart - Platinum Pressing,col
 0045f367-893e-4828-b52e-0a05427076e1,CIARA ver. Painting Completed,collectible,5.99,2026-12-06 09:25:00
 6c08d7b3-d794-4fd2-a9c3-1d73f7c740f1,Snail Car,collectible,2.25,2026-12-06 09:25:00
 b1795381-ce65-4a69-831f-17cd902ee723,Building the Future (2 of 4),collectible,26,2026-12-06 09:25:00
+5b7a614e-d72b-4f81-be42-406dd91b4b68,DC Dark Nights: Metal Emblem,collectible,440,2026-12-06 10:33:19
+1b0b3cc2-226d-416c-ab86-875e8268b370,Gold Dragon,collectible,79,2026-12-06 10:33:19
+fe5be1bb-4c44-4ca3-985a-0d5a2e2c4a30,Dragon Girl - Silver / Black,collectible,13.29,2026-12-06 10:33:19
+1969839e-04bc-4433-801f-3a2007e410f4,You'll find that I’m full of surprises,collectible,13.53,2026-12-06 10:33:19
+4a8e584e-4cd0-47e8-8954-af74c52d90fe,Invisible Woman,collectible,2.49,2026-12-06 10:33:19
+67cbb002-bb92-4daa-865c-27cf5263f2d1,Beta - Attack Ready,collectible,8,2026-12-06 10:33:19
+9d7c8721-adf8-454a-af4d-4217ba661766,Alligator Loki - Animated,collectible,12.9,2026-12-06 10:33:19
+14cf72b5-65ca-46c5-88a2-6f62e5799cbd,Kahalo ver. DeepSea,collectible,150,2026-12-06 10:33:19
+36d4a1e9-2398-4262-ad35-251d5a868865,Kingpin,collectible,30,2026-12-06 10:33:19
+6bd27e97-4c19-476e-9f48-1778d135e4ab,Camille Rose Garcia - Vultura Macabra (Black Jack),collectible,12,2026-12-06 10:33:19
+c9d59609-5b77-4acc-a73d-8a78141e7089,Cap'n Cornstarch,collectible,5.5,2026-12-06 10:33:19
+0fe052b9-7de6-4ac8-9021-958d0bbe63bc,HypeBao (Dior Edition) - Kai Cao,collectible,20,2026-12-06 10:33:19
+7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,87.6,2026-12-06 10:33:19
+2f604b4d-fddf-4120-8dac-8dc4e80db3e3,Crimson Trooper - Crouching,collectible,12.9,2026-12-06 10:33:19
+b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,14,2026-12-06 10:33:19
+288b12b5-89ed-4fa0-83cd-ec757334d4dc,Record #1 - Frankenstein - Original,collectible,2.99,2026-12-06 10:33:19
+e89f25d1-f0ce-4700-9ea2-b0055470ac5b,Kamakaze,collectible,21,2026-12-06 10:33:19
+2bcd38b4-b22a-4bca-a147-b5f20241d3d6,Ruin Your Mind,collectible,6,2026-12-06 10:33:19
+0045f367-893e-4828-b52e-0a05427076e1,CIARA ver. Painting Completed,collectible,5.5,2026-12-06 10:33:19
+3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,25,2026-12-06 10:33:19
+fa002f10-1019-4d0c-8716-34961282157e,Silent Survivor - Memory,collectible,12,2026-12-06 10:33:19
+ec00071b-05f6-4fbd-9b35-cbcbfb88c996,Mr. V,collectible,4,2026-12-06 10:33:19
+f7b1ac32-1be4-49fd-8359-771e739da940,Nozzle Eye - Ghostlight,collectible,5.5,2026-12-06 10:33:19
