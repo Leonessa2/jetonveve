@@ -1,15 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,300,2026-11-29 08:49:04
-0c7a0038-de0d-451b-9e41-242fe05fa593,VeVe Gold & Silver Ticket - NYCC 2024,collectible,489,2026-11-29 08:49:04
-74464753-0902-4b7b-b3a5-c345e981356f,Harley Quinn - #06 Terry Dodson,collectible,226,2026-11-29 08:49:04
-5547f67d-9450-41c7-b9d2-6c2400f25e50,Jabba the Hutt,collectible,29.99,2026-11-29 08:49:04
-27227527-80c8-4345-849e-cb9b72893c82,A Darling Little Block,collectible,170,2026-11-29 08:49:04
-107f52b8-4494-4251-9193-ae32264f76fc,Ready For Action,collectible,6,2026-11-29 08:49:04
-0c73f790-245c-47be-a7f2-ec1678beb0e9,Galactus - Ruler of the Universe,collectible,211,2026-11-29 08:49:04
-18ffd467-efd3-4686-924d-6e70e4ebbc87,"Krasue, the Floating Head",collectible,2.05,2026-11-29 08:49:04
-d2166c51-23c5-4c47-8975-0808a09fcbf5,Captain Hook,collectible,3.5,2026-11-29 08:49:04
-b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,14,2026-11-29 08:49:04
-0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,3.9,2026-11-29 08:49:04
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,137.99,2026-11-29 09:51:19
 27227527-80c8-4345-849e-cb9b72893c82,A Darling Little Block,collectible,88,2026-11-29 09:51:19
 4ba2733e-9df3-4ae7-9392-7f8fbe46bcea,Storm – Windrider,collectible,5.55,2026-11-29 09:51:19
@@ -3620,3 +3609,29 @@ e3e3d65e-ec37-46cd-aef6-a5febf24d0be,Quickdraw,collectible,6.8,2026-12-06 08:23:
 bd273292-2dd8-49f1-9199-f8dbfe7cd62d,Small Generator,collectible,1.9,2026-12-06 08:23:06
 e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2.2,2026-12-06 08:23:06
 b5f16b83-1627-4520-ba7d-375a6311f089,Female Eivor - Skyforged Vow,collectible,30,2026-12-06 08:23:06
+1248e487-b473-4f97-a62b-1ba55704a529,Avatar-Themed Aang Pin - Air,collectible,3000,2026-12-06 09:25:00
+deea984f-e587-4f98-a24c-8182ce27d957,The Punisher's Last Stand,collectible,199,2026-12-06 09:25:00
+1def2f37-8043-4aa8-a490-b4024db216ff,Dragon Girl - Gold / Pink,collectible,25,2026-12-06 09:25:00
+e2d61503-748c-4eaa-9a85-92c13896a93c,Jake's Banshee,collectible,99,2026-12-06 09:25:00
+7a736163-6ff5-446d-9a74-c73fa1959e2c,Dragon Girl - Gold,collectible,61.5,2026-12-06 09:25:00
+f64f5581-0640-4c33-873d-1d798c086e24,Stormtrooper,collectible,8.9,2026-12-06 09:25:00
+fe5be1bb-4c44-4ca3-985a-0d5a2e2c4a30,Dragon Girl - Silver / Black,collectible,20,2026-12-06 09:25:00
+cc920654-08b2-4e7d-a8af-bef9b0fe3775,Dragon Girl - Silver,collectible,49.95,2026-12-06 09:25:00
+800bbeeb-bae9-43a4-96fd-ba42af86e14c,#61 Dick Sprang The Joker,collectible,26,2026-12-06 09:25:00
+20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,30.89,2026-12-06 09:25:00
+fa6174f5-8f13-48e2-88ed-d8af2e610c4a,Cthulhu,collectible,9.75,2026-12-06 09:25:00
+ede59e0d-dec5-4dd0-b678-59cda9d65c90,KFC Colonel Sanders - NYCC 24 Edition,collectible,75,2026-12-06 09:25:00
+67cbb002-bb92-4daa-865c-27cf5263f2d1,Beta - Attack Ready,collectible,7.85,2026-12-06 09:25:00
+77a41d39-aab6-4dfb-bfba-f20643615121,Jubilee,collectible,18.88,2026-12-06 09:25:00
+c2a7851e-d121-4ea2-aa23-72dd58346fb3,Jubilee - Sparkstrike,collectible,25,2026-12-06 09:25:00
+e2c15ba9-4abe-4280-a7f6-945823bd55d6,JENNIE – Cool Command,collectible,144,2026-12-06 09:25:00
+bfce2c61-9279-4ba2-a27b-fedd5db3672e,Oceania,collectible,2.3,2026-12-06 09:25:00
+b2fe3dd7-19c3-4898-8cc6-358e27495a0c,BLACKPINK NEON LIGHT - JENNIE,collectible,198,2026-12-06 09:25:00
+85c5e453-f92d-456e-9316-4a1e453067de,Viva Las Vegas - Solid Gold,collectible,29,2026-12-06 09:25:00
+bcc4cd79-d35d-432d-a96a-f3b4f1ed8c5c,Collectors at Heart - Platinum Pressing,collectible,65,2026-12-06 09:25:00
+7ed317cf-5b82-47fa-94ca-69d85591d1e8,Hapjeong Dungeon Key,collectible,12,2026-12-06 09:25:00
+467d3045-f3a8-4420-a5ee-2a2ba9b15f67,Jubilee - Flash Forward,collectible,5.5,2026-12-06 09:25:00
+1e686588-d7fe-40bc-81be-15d2ca5be3fb,Mysterio,collectible,7.5,2026-12-06 09:25:00
+0045f367-893e-4828-b52e-0a05427076e1,CIARA ver. Painting Completed,collectible,5.99,2026-12-06 09:25:00
+6c08d7b3-d794-4fd2-a9c3-1d73f7c740f1,Snail Car,collectible,2.25,2026-12-06 09:25:00
+b1795381-ce65-4a69-831f-17cd902ee723,Building the Future (2 of 4),collectible,26,2026-12-06 09:25:00
