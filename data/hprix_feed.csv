@@ -1,24 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d2a2df08-a4f3-4092-8533-04170c33ae55,Eye of Agamotto - Animated,collectible,2180,2026-11-30 11:19:13
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,119,2026-11-30 11:19:13
-3433ffd5-0721-4346-b556-8ff18d545c27,Mickey Sorcerer's Hat,collectible,99,2026-11-30 11:19:13
-5fd09e1f-58f8-467f-9e78-d64f6e3a69b9,R2-D2,collectible,119,2026-11-30 11:19:13
-0bc64cce-45bd-46de-b08b-a80e1c00773c,Jade Dragon,collectible,78,2026-11-30 11:19:13
-3f233a1f-fe67-4d15-b796-f60845ee3d35,Lightning McQueen: Ka-chow!,collectible,9.2,2026-11-30 11:19:13
-9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,4.99,2026-11-30 11:19:13
-c01b071c-962a-48d4-9a6a-9a5e73d40abd,Obi-Wan Kenobi,collectible,22,2026-11-30 11:19:13
-da7f15db-60fa-48db-ac21-f7be7cf6917f,Batgirl,collectible,6.99,2026-11-30 11:19:13
-6c2e0c21-ecec-421d-a15c-6e1e18923f67,M.O.D.O.K.,collectible,17.99,2026-11-30 11:19:13
-d00aade8-f49b-4f5b-9ce4-514e3551b4b5,Transformative Potion 2,collectible,34.99,2026-11-30 11:19:13
-28a1888a-082b-4cd3-9e92-aaec901f84c6,Ghostbear - Blue,collectible,14,2026-11-30 11:19:13
-4c499deb-a104-46ee-8bf7-778e6ff8774c,Feeding Frenzy - Gold,collectible,30,2026-11-30 11:19:13
-ed34711b-b3e5-4685-a005-b88260d4a989,Royal Bee,collectible,4.75,2026-11-30 11:19:13
-484dde9a-1cf6-441d-afd8-896155686657,AT-AT,collectible,19,2026-11-30 11:19:13
-2dd00fad-e4ed-4bf4-8e53-8fd49d18dfc9,Witch Tricks - Camille Rose Garcia,collectible,11.99,2026-11-30 11:19:13
-50aa60fc-4c11-44cc-8975-bb1159eae27f,D&D - Shirts,collectible,11,2026-11-30 11:19:13
-12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,11,2026-11-30 11:19:13
-69227665-8301-4c3b-a2ad-35729f1c3479,Stormtrooper - Crouching,collectible,8.88,2026-11-30 11:19:13
-11e39a99-1b1c-4de6-a069-84253e4a7ed9,VeVe Silver Community Award 2026,collectible,119,2026-11-30 11:19:13
 68b32df0-5f80-4e31-8a4d-d0d5e8b3c436,1:1 Glider - Animated,collectible,121,2026-11-30 12:21:56
 5dbf436a-0525-4a8b-b374-89ea8468273b,Dragon Girl - Silver / Gold,collectible,310,2026-11-30 12:21:56
 36b25fe3-e907-4e0e-bcd8-aba4ef22a86a,Pitbull Hoverboard,collectible,55,2026-11-30 12:21:56
@@ -3851,3 +3831,25 @@ bd273292-2dd8-49f1-9199-f8dbfe7cd62d,Small Generator,collectible,1.5,2026-12-07 
 bc64c1a9-5efe-4b52-824d-27ffed8b13e4,Lightning,collectible,1.8,2026-12-07 10:48:53
 5a83120d-b4c0-4982-85d7-3046dd7d5f4f,Rain,collectible,1,2026-12-07 10:48:53
 020db1cb-4c07-47b6-bda2-2add4e1a2930,Pumpkin Carving,collectible,1.7,2026-12-07 10:48:53
+900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,155,2026-12-07 11:52:49
+5ab59120-1b5b-473c-9c80-3144d9a6e1d5,"All Together, Now!",collectible,125,2026-12-07 11:52:49
+e6e5683f-5b64-4842-8f74-912a0fc919ba,Homer & Bart,collectible,39,2026-12-07 11:52:49
+d63e9844-2204-4dde-82e0-3d5c467ed225,Goofy,collectible,45,2026-12-07 11:52:49
+2574a367-7ea1-4f57-be52-f226c2ed6e70,#89 Batman,collectible,9.7,2026-12-07 11:52:49
+3174caf1-2da6-4196-9e4a-8965fcdabc49,The Rise of Ultraman #1 - John Tyler Christopher,collectible,36,2026-12-07 11:52:49
+dc4ccc8d-7bff-4778-8916-c3d945271045,Nicoletta Baldari Variant,collectible,184,2026-12-07 11:52:49
+8e561f57-6f16-49d2-b6f1-06fa9576feec,Gaze,collectible,433,2026-12-07 11:52:49
+2dd00fad-e4ed-4bf4-8e53-8fd49d18dfc9,Witch Tricks - Camille Rose Garcia,collectible,45,2026-12-07 11:52:49
+f1735f96-de89-422f-9727-da53ee0bab75,Classic Cartoon Edition,collectible,3,2026-12-07 11:52:49
+c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,55,2026-12-07 11:52:49
+a218120e-106b-4761-9cce-21f4485d53a0,Raphael - IncogNinja,collectible,34,2026-12-07 11:52:49
+f768b31c-dcef-4122-ad4e-ca3837071108,The Golden MYO,collectible,139,2026-12-07 11:52:49
+210d1f92-1a57-47d4-aff0-965aff056b32,Cthulhu Idol - Bronze,collectible,7,2026-12-07 11:52:49
+cd45acb6-98af-407c-9159-5e7cb17522fa,My Toy - Chocolate Mousse,collectible,6.99,2026-12-07 11:52:49
+13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,15.9,2026-12-07 11:52:49
+0608c4c0-27aa-4b04-ab6f-9fa52bcd0a9f,Coca-Cola Neon Sign - Thirst Quenching,collectible,10,2026-12-07 11:52:49
+877e13bd-423c-4244-b78e-b0a39eeb1df1,Pearlic,collectible,13.5,2026-12-07 11:52:49
+235b8120-4c54-4b9c-afa5-414af205002a,Happy New Year! 2026 - Tier 5,collectible,1.65,2026-12-07 11:52:49
+a8e53b7a-e104-4dc2-a866-06d8a4c26236,Ocean Coral #3,collectible,2,2026-12-07 11:52:49
+2f8b8f16-4378-4fa3-a5e5-223170716c6c,Ocean Coral #1,collectible,2,2026-12-07 11:52:49
+b1795381-ce65-4a69-831f-17cd902ee723,Building the Future (2 of 4),collectible,24.5,2026-12-07 11:52:49
