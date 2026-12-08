@@ -1,17 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1988,2026-12-01 09:47:15
-11f2b172-e206-4644-8256-e51fd7298af2,Winnie the Pooh and Piglet,collectible,14.99,2026-12-01 09:47:15
-3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,88.8,2026-12-01 09:47:15
-767ec424-2432-4620-b25f-d300fa401004,John Hammond’s Cane,collectible,73,2026-12-01 09:47:15
-36b25fe3-e907-4e0e-bcd8-aba4ef22a86a,Pitbull Hoverboard,collectible,21,2026-12-01 09:47:15
-fbd0d0a9-b03c-4132-938e-1669d1d35a15,Alligator Loki,collectible,3.28,2026-12-01 09:47:15
-9af03851-4df1-4811-af0b-456264b1765b,VeVe Gold Community Award 2026,collectible,1500,2026-12-01 09:47:15
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,22.99,2026-12-01 09:47:15
-abd3b4bf-1f93-4fe8-a3f5-721d47dbc331,Biz Wiz,collectible,8,2026-12-01 09:47:15
-50aa60fc-4c11-44cc-8975-bb1159eae27f,D&D - Shirts,collectible,14,2026-12-01 09:47:15
-b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,11.99,2026-12-01 09:47:15
-0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,3.15,2026-12-01 09:47:15
-18b6eb36-7d7e-4172-ac60-2d155b4d5f2e,Tent Stand - Black,collectible,2.22,2026-12-01 09:47:15
 b33424b2-ea2b-45c0-9f5b-05748c064554,Spider-Man: Miles Morales - Hoodie Season,collectible,240,2026-12-01 10:51:24
 418f4269-ff34-4cff-a679-1781a334ff6b,Elsa,collectible,49,2026-12-01 10:51:24
 df8fec71-7e54-4dfb-b3e4-ea9c83aceca7,Captain America – The Punch,collectible,11.5,2026-12-01 10:51:24
@@ -4218,3 +4205,31 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 559e5a55-e433-4f27-a5d6-2645a696ba1e,$2.00 Longevity Noodles Stamp,collectible,2.89,2026-12-08 09:13:38
 acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4.5,2026-12-08 09:13:38
 d324d199-8532-4449-b67b-fdad373da71a,Stormtrooper - Running,collectible,2,2026-12-08 09:13:38
+68f18899-e4af-4bc7-b3c7-09ab74ec0a68,Spider-Man Noir,collectible,7500,2026-12-08 10:18:15
+30a9f14d-f5ef-4047-bf97-c2b047190f83,1:6 DeLorean Time Machine - Interactive,collectible,4.99,2026-12-08 10:18:15
+d3c78510-b498-45f6-9857-ebd22c0ad1b7,The Count - Gold,collectible,299,2026-12-08 10:18:15
+169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,19.99,2026-12-08 10:18:15
+0cc92d82-9a02-4e3d-90b4-bb82965877fa,Night Trooper Helmet,collectible,125,2026-12-08 10:18:15
+d40158c7-c456-4377-980a-9c5cc6f99bc1,Ryu,collectible,29,2026-12-08 10:18:15
+1d259322-4273-4319-b20a-c1a8be22a2c6,WDAS Animation Desk,collectible,24.95,2026-12-08 10:18:15
+ca53cfe6-6753-4f74-a62e-26b1eee26c79,Robocop: Jetpack,collectible,29.99,2026-12-08 10:18:15
+f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,31,2026-12-08 10:18:15
+ca048ce7-e56d-48ba-b1ed-fe3aba790176,ZOFFY,collectible,5.95,2026-12-08 10:18:15
+c93849cb-ce19-4448-876d-b37d7258c6c4,Borg Cube (1:1000),collectible,1.99,2026-12-08 10:18:15
+a00ad2e9-37fe-4ca2-b2df-5fea2e0131d0,"""Read Me A Story!""",collectible,3.3,2026-12-08 10:18:15
+b7af07ae-716b-4c4c-b13a-1b3c55b00cf2,Hear More Evil Monkey - Original,collectible,12,2026-12-08 10:18:15
+667dfe39-caca-4fa3-b427-c5311b15fa43,Seymour Evil Monkey – Yellow & Red,collectible,19.99,2026-12-08 10:18:15
+637f88b9-2ccf-45e1-a3aa-abc13ff13cf8,Seymour Evil Monkey - Original,collectible,9.99,2026-12-08 10:18:15
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,5.5,2026-12-08 10:18:15
+f4ba3117-9a23-4ab7-b489-2908ccb176c6,Sandman,collectible,8.9,2026-12-08 10:18:15
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,3.99,2026-12-08 10:18:15
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3.95,2026-12-08 10:18:15
+631b1b44-11b1-4151-abe0-7d91805057c4,1938 John Quincy Adams,collectible,1.5,2026-12-08 10:18:15
+1789d2da-271a-4772-9622-d9a7fad2f580,Mr. Mischief the Monkey Grin - Original,collectible,6,2026-12-08 10:18:15
+de1e9deb-5145-4ca8-8348-43dcd61b8ddf,Green Truck,collectible,2.88,2026-12-08 10:18:15
+15bae0a8-1f0c-46b6-bd3c-be44b169e73f,Songhak - The Pine and the Crane,collectible,6,2026-12-08 10:18:15
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,5,2026-12-08 10:18:15
+cf3f2223-ece8-4b79-8970-8fca656ea481,Smoke Machine,collectible,2.31,2026-12-08 10:18:15
+1f0a1a89-e8d4-4d4c-a841-3ffa19df4d01,David’s Doo Black,collectible,1.75,2026-12-08 10:18:15
+d8274b8f-cef0-4e60-989e-795e9644d3ca,Welcome to Vegas,collectible,2.1,2026-12-08 10:18:15
+a9bd25e9-7deb-403f-9710-15314e0bc689,Acrobatic Surfing,collectible,1.1,2026-12-08 10:18:15
