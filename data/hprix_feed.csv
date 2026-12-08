@@ -1,23 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-5e8f7e71-3285-4977-9f11-77fa35c2dda3,Spider-Man: Miles Morales - Ultimate Spider-Man,collectible,525,2026-12-01 08:43:53
-b33424b2-ea2b-45c0-9f5b-05748c064554,Spider-Man: Miles Morales - Hoodie Season,collectible,225,2026-12-01 08:43:53
-65dab55c-40a4-4117-9a0e-96888f9028de,Ben Reilly - Beyond Spider-Man,collectible,399.99,2026-12-01 08:43:53
-e4508980-6ec1-4337-9535-c18a494c62d7,Harley Quinn - #18 Guillem March,collectible,48.5,2026-12-01 08:43:53
-36b25fe3-e907-4e0e-bcd8-aba4ef22a86a,Pitbull Hoverboard,collectible,25,2026-12-01 08:43:53
-1d259322-4273-4319-b20a-c1a8be22a2c6,WDAS Animation Desk,collectible,24.95,2026-12-01 08:43:53
-4f866f13-3e6e-435d-ab50-7fb9ee57b734,Hitchin’ A Ride,collectible,8.8,2026-12-01 08:43:53
-7b3e117c-fc0e-459f-9792-b131935e3135,1860 George Washington (originally 24 cents),collectible,4.88,2026-12-01 08:43:53
-3d0b6bcb-393c-4d0c-a58d-4ebe0dbfcea9,Lunar New Year: Dragon - Pane of 20,collectible,31,2026-12-01 08:43:53
-488b4d3e-b76b-447f-a922-c2f33711d93c,Jawa 03,collectible,2.2,2026-12-01 08:43:53
-c97d900d-5334-45b3-ab56-bafc78e56912,Aang - Earthbender,collectible,13.99,2026-12-01 08:43:53
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,23.5,2026-12-01 08:43:53
-5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,8.99,2026-12-01 08:43:53
-c2d3f7bb-6897-4a65-b39d-144bbf0ea848,Sung Jinwoo - Aerial Strike,collectible,3.49,2026-12-01 08:43:53
-b457e18d-c3f7-4e2a-ab85-590ef6f0e59d,Spooky Silhouettes - Black Cat,collectible,2.99,2026-12-01 08:43:53
-bac77600-c091-4f66-9262-b09da7a3d6c5,Mid-Scurry,collectible,139,2026-12-01 08:43:53
-b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,12.5,2026-12-01 08:43:53
-098e02b8-7372-4766-96f5-ca5a156a0914,Love: Brushstrokes (1985),collectible,6,2026-12-01 08:43:53
-df4040f2-18a2-42d7-b67b-ede12c684102,BLAM!,collectible,2,2026-12-01 08:43:53
 95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1988,2026-12-01 09:47:15
 11f2b172-e206-4644-8256-e51fd7298af2,Winnie the Pooh and Piglet,collectible,14.99,2026-12-01 09:47:15
 3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,88.8,2026-12-01 09:47:15
@@ -4209,3 +4190,31 @@ d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,35,20
 d22a536f-a27b-42f8-94c3-c46f52ae3e7e,$3.30 Food Stamp,collectible,5,2026-12-08 08:09:29
 99cd1fc9-d779-4b8b-891e-3bb709c55fbb,SANDy,collectible,7.6,2026-12-08 08:09:29
 cf3f2223-ece8-4b79-8970-8fca656ea481,Smoke Machine,collectible,1.7,2026-12-08 08:09:29
+900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,155,2026-12-08 09:13:38
+a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,13000,2026-12-08 09:13:38
+733a17a8-14be-4e49-93b7-02e22c7374bd,Superman vs. The Flash,collectible,16.9,2026-12-08 09:13:38
+07c1d5c1-e0c4-4e6a-9ad7-553e9a854f5f,Flounder and Sebastian,collectible,16.99,2026-12-08 09:13:38
+f589326d-40d9-473f-be16-2686a0beeae6,Captain Carter - On Guard,collectible,34.5,2026-12-08 09:13:38
+ced96cf7-496b-49f5-8ad7-d4963127a980,Keith - Red Lion,collectible,78,2026-12-08 09:13:38
+fe5be1bb-4c44-4ca3-985a-0d5a2e2c4a30,Dragon Girl - Silver / Black,collectible,14,2026-12-08 09:13:38
+767ec424-2432-4620-b25f-d300fa401004,John Hammond’s Cane,collectible,65,2026-12-08 09:13:38
+5f63b00e-88e9-4784-8600-856dd951e06d,U.S.S. Enterprise-D (1:1000),collectible,6.25,2026-12-08 09:13:38
+4ba5e77c-a4f6-44c8-a709-6b2e63c38fd3,Miguel,collectible,23,2026-12-08 09:13:38
+47dd2556-6be7-4572-a234-453b667cfc8d,Wonder Woman,collectible,4.2,2026-12-08 09:13:38
+3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,30,2026-12-08 09:13:38
+ef25573e-0032-4a64-91cd-d4c6938f5f10,Cerulean,collectible,3.45,2026-12-08 09:13:38
+a512f767-6f55-42d5-b489-a5dfaf7b0cc3,"Lights, Camera, Hijinks!",collectible,4.99,2026-12-08 09:13:38
+637f88b9-2ccf-45e1-a3aa-abc13ff13cf8,Seymour Evil Monkey - Original,collectible,19.3,2026-12-08 09:13:38
+59123bd4-c092-4fe7-9c72-0a0d748cb6fd,Title IX - Gymnast,collectible,2.84,2026-12-08 09:13:38
+5c6a7271-9748-42a7-a5ba-77b1d21945bf,Mad Hatter,collectible,10.99,2026-12-08 09:13:38
+2c4fd7ba-1122-4ece-8b4e-330383ef6e14,Get the Shot,collectible,105,2026-12-08 09:13:38
+85c5e453-f92d-456e-9316-4a1e453067de,Viva Las Vegas - Solid Gold,collectible,31,2026-12-08 09:13:38
+523793ef-58f0-42d6-9b9d-c094d71ad20f,Bular,collectible,10,2026-12-08 09:13:38
+72f4f672-c6a5-40f6-b3a5-9a369dd25dee,1938 Andrew Johnson,collectible,4,2026-12-08 09:13:38
+631b1b44-11b1-4151-abe0-7d91805057c4,1938 John Quincy Adams,collectible,1.98,2026-12-08 09:13:38
+d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,49,2026-12-08 09:13:38
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.99,2026-12-08 09:13:38
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.95,2026-12-08 09:13:38
+559e5a55-e433-4f27-a5d6-2645a696ba1e,$2.00 Longevity Noodles Stamp,collectible,2.89,2026-12-08 09:13:38
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4.5,2026-12-08 09:13:38
+d324d199-8532-4449-b67b-fdad373da71a,Stormtrooper - Running,collectible,2,2026-12-08 09:13:38
