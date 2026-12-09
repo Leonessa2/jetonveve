@@ -1,4 +1,12 @@
 uuid,name,categorie,floor_usd,ts
+e84cb947-3c97-486c-9b6b-f299af4cc6b9,Cookie Monster - Gold,collectible,15.75,2026-12-02 09:13:35
+37353ee5-47b8-4498-a220-7851c6dd0923,Michelangelo - Classic,collectible,13,2026-12-02 09:13:35
+fb126fc0-85cd-4363-aded-425205ec8d62,Stabbed Trooper Helmet,collectible,44.44,2026-12-02 09:13:35
+a494f556-ebcd-4252-b4ec-ccd52c331c5c,Mickey,collectible,11,2026-12-02 09:13:35
+10f278dd-3d5b-425f-b12c-4bdbc7f24b7c,Back to the Future,collectible,9,2026-12-02 09:13:35
+f210cd03-99a2-4a22-af3b-dc544ac84b4d,Rogue - 90’s X-Men,collectible,24,2026-12-02 09:13:35
+0117f97c-9fe1-4735-b850-47dcb0b44d44,Rogue - Legacy Heroine,collectible,25,2026-12-02 09:13:35
+288b12b5-89ed-4fa0-83cd-ec757334d4dc,Record #1 - Frankenstein - Original,collectible,4.9,2026-12-02 09:13:35
 20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,68.99,2026-12-02 10:18:47
 3f233a1f-fe67-4d15-b796-f60845ee3d35,Lightning McQueen: Ka-chow!,collectible,9.15,2026-12-02 10:18:47
 0c7a0038-de0d-451b-9e41-242fe05fa593,VeVe Gold & Silver Ticket - NYCC 2024,collectible,120,2026-12-02 10:18:47
@@ -4382,32 +4390,3 @@ d80a3c0c-9bea-494e-8f0f-e1154f78f11a,D&D Big Apple,collectible,32,2026-12-09 08:
 acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.75,2026-12-09 08:43:07
 a738176f-3b62-4024-bcaf-222086173831,MOUSE Season One Movie Poster,collectible,16,2026-12-09 08:43:07
 1f0a1a89-e8d4-4d4c-a841-3ffa19df4d01,David’s Doo Black,collectible,1,2026-12-09 08:43:07
-6a3c8ad0-8bb9-4065-abff-9d12b8e82bc4,Lady and the Tramp,collectible,29.99,2026-12-09 09:45:36
-5fd09e1f-58f8-467f-9e78-d64f6e3a69b9,R2-D2,collectible,100,2026-12-09 09:45:36
-df101af2-42fe-4af4-bc51-f8826a6022aa,I Have You In My Sights,collectible,27.49,2026-12-09 09:45:36
-08e30682-b725-430f-bdfd-36394fb1aa0e,Captain America – Animated,collectible,55,2026-12-09 09:45:36
-43f8507e-4ad6-420b-b6ca-1c1b86d9e275,Captain America – The First Avenger,collectible,12.5,2026-12-09 09:45:36
-c01b071c-962a-48d4-9a6a-9a5e73d40abd,Obi-Wan Kenobi,collectible,21.5,2026-12-09 09:45:36
-9e65bdba-e67c-4af1-b1bc-f6bcc60e4bcd,Luke Skywalker's X-wing,collectible,22.5,2026-12-09 09:45:36
-4ba2733e-9df3-4ae7-9392-7f8fbe46bcea,Storm – Windrider,collectible,5.55,2026-12-09 09:45:36
-767ec424-2432-4620-b25f-d300fa401004,John Hammond’s Cane,collectible,68,2026-12-09 09:45:36
-15399c5e-7cd8-46c3-9240-9db5794ceea3,Human Torch,collectible,3.99,2026-12-09 09:45:36
-e48bfe78-5231-4d5e-9d5d-ffff71a84753,Predator - Hidden Threat,collectible,77,2026-12-09 09:45:36
-3facefe2-427f-48ec-a954-e5892b8c3b20,Yoda - Focus,collectible,50,2026-12-09 09:45:36
-86ad416a-57ac-491a-b31a-f587acdc0894,Sweet Release,collectible,149,2026-12-09 09:45:36
-4b5d4e5a-8af6-462b-8305-426d62f1aef8,Aratech 74-Z Speeder Bike,collectible,18,2026-12-09 09:45:36
-7c472cd2-cab6-46f0-b837-d4ac17410860,The Assassin,collectible,23.7,2026-12-09 09:45:36
-9c67d52d-1f05-4a9a-abb7-dfb390da50bc,Scout Trooper,collectible,24.5,2026-12-09 09:45:36
-67cbb002-bb92-4daa-865c-27cf5263f2d1,Beta - Attack Ready,collectible,3,2026-12-09 09:45:36
-b780b8d8-5345-43f6-9a53-f0e97d55f5aa,X-Men ‘97 Cyclops,collectible,38,2026-12-09 09:45:36
-8695474c-fcaf-4a64-a9b1-112ac0d05519,Tan Horse Ver.,collectible,44,2026-12-09 09:45:36
-545f8c91-7a0e-4bd4-83d5-c806fe2d832b,Foam Machine,collectible,9,2026-12-09 09:45:36
-8686b5d4-4c26-42c8-8c79-0963c81754b0,Hear More Evil Monkey - Yellow & Red,collectible,14.99,2026-12-09 09:45:36
-fe25e470-e059-45a4-863d-d25a085b0dfe,MyCollectables,collectible,11,2026-12-09 09:45:36
-b7af07ae-716b-4c4c-b13a-1b3c55b00cf2,Hear More Evil Monkey - Original,collectible,7.99,2026-12-09 09:45:36
-637f88b9-2ccf-45e1-a3aa-abc13ff13cf8,Seymour Evil Monkey - Original,collectible,7.5,2026-12-09 09:45:36
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,4,2026-12-09 09:45:36
-1789d2da-271a-4772-9622-d9a7fad2f580,Mr. Mischief the Monkey Grin - Original,collectible,6.5,2026-12-09 09:45:36
-c2d3f7bb-6897-4a65-b39d-144bbf0ea848,Sung Jinwoo - Aerial Strike,collectible,3.49,2026-12-09 09:45:36
-13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,12,2026-12-09 09:45:36
-725f985e-0a82-47b6-96df-8f4a4dffc28f,Confetti Machine - Gold Edition,collectible,33,2026-12-09 09:45:36
