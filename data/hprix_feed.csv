@@ -1,31 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-c898af60-be8a-490a-ac2b-537869c1892a,1:1 DeLorean Time Machine - Interactive,collectible,46.95,2026-12-02 00:45:43
-20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,85,2026-12-02 00:45:43
-b991e11e-c587-472e-9c57-092cc7625af8,DeLorean Time Machine - Hovering Version,collectible,31.2,2026-12-02 00:45:43
-4b811efb-8cfa-45be-a85d-7a66848fa075,Borg Cube (1:1),collectible,15.45,2026-12-02 00:45:43
-d29a99bf-bd56-4ef7-83f2-340d08531a1d,Darth Vader's Shuttle,collectible,28.95,2026-12-02 00:45:43
-0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,7.77,2026-12-02 00:45:43
-3d38c822-050f-42bf-a382-f209819911e4,Deadpool – Deck The Halls,collectible,3.25,2026-12-02 00:45:43
-27cde852-c39e-4fde-94f5-5f85a8a6e757,Xie Ying Bai Di,collectible,43.4,2026-12-02 00:45:43
-4f992ee1-d183-485d-a9c9-00695bc727de,Jim Lee Batman V3,collectible,2.99,2026-12-02 00:45:43
-367a490c-567c-4e47-b79d-142a25f97489,Gallardo - Arancio Borealis,collectible,61,2026-12-02 00:45:43
-9f3b4e78-a88f-475d-8e7c-0570346bdf93,AT-AT - Frozen March of the Empire,collectible,55,2026-12-02 00:45:43
-f51dfb26-a50e-43bf-b713-9813470c5fbd,The Count,collectible,27.99,2026-12-02 00:45:43
-611ca783-461f-4b52-8eb3-d9aeb29613ca,Kate Bishop,collectible,52,2026-12-02 00:45:43
-e3e99d26-24f5-4b41-a02f-d69faaed28b9,Welcome to San Diego – Poster,collectible,7.1,2026-12-02 00:45:43
-8cd80eee-73a2-4ccc-b28b-5b959ef16bd4,Beacon of Kahless,collectible,165.5,2026-12-02 00:45:43
-10d67e77-fadb-451f-acf4-38e8fcf70092,Pidge - Green Lion,collectible,23,2026-12-02 00:45:43
-03ac1002-6575-4474-bf58-6175aee35f97,Gelatina,collectible,2.35,2026-12-02 00:45:43
-39ceaffc-298a-481a-ac53-074fe1843ddd,Hapjeong Station,collectible,19.99,2026-12-02 00:45:43
-60decdb0-2864-4979-85ef-714261cbdb2d,Edo Scout Trooper,collectible,9.9,2026-12-02 00:45:43
-527a3b5d-28c0-430c-bd5b-06c0bbbf8a10,Wet Head,collectible,100,2026-12-02 00:45:43
-5aa4c29f-c0ba-4769-826b-07b8cd4b2a1c,Everything,collectible,8.88,2026-12-02 00:45:43
-f4116c72-c35b-471f-a04f-569b2489b046,R1-G4 Droid,collectible,29.45,2026-12-02 00:45:43
-d37184af-298d-4b47-ae13-819fb234b80d,Episode 12 - Arise,collectible,2.2,2026-12-02 00:45:43
-95e42047-8b3a-41b5-ae5e-32d6fe1aa3a3,Mad Happy Shit,collectible,6,2026-12-02 00:45:43
-eef9e3ab-a2bd-44ef-b10f-bc58be804cbd,On the Way to Work,collectible,22.5,2026-12-02 00:45:43
-f108a1b1-62eb-473c-88d0-3d340255f4d7,Beach Prank,collectible,2.25,2026-12-02 00:45:43
-ef7162f6-67c6-46ed-a8c3-95ba5c61e999,The Organization (3 of 4),collectible,32,2026-12-02 00:45:43
 d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,111,2026-12-02 02:51:50
 c01b071c-962a-48d4-9a6a-9a5e73d40abd,Obi-Wan Kenobi,collectible,29,2026-12-02 02:51:50
 d29a99bf-bd56-4ef7-83f2-340d08531a1d,Darth Vader's Shuttle,collectible,27.89,2026-12-02 02:51:50
@@ -4332,3 +4305,33 @@ dad7611d-26f8-4d98-9bc3-4a2aa2db7269,Creepshow Coffin - Vol. 2 Issue 5,collectib
 09d241d3-8b98-416e-955c-e3537e66ddbe,Desmond Miles - Apple of Eden,collectible,40,2026-12-09 00:12:22
 a017670a-cfa3-480d-900a-c8355d4a3a27,RUNNING MON ver. SASQUATCH,collectible,2.5,2026-12-09 00:12:22
 458db9c4-0370-4f18-83ef-fd58467692a9,Creepshow Coffin - Vol. 3 Issue 4,collectible,2.9,2026-12-09 00:12:22
+370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,29.99,2026-12-09 01:16:19
+6a3c8ad0-8bb9-4065-abff-9d12b8e82bc4,Lady and the Tramp,collectible,24.99,2026-12-09 01:16:19
+08e30682-b725-430f-bdfd-36394fb1aa0e,Captain America – Animated,collectible,77,2026-12-09 01:16:19
+11f2b172-e206-4644-8256-e51fd7298af2,Winnie the Pooh and Piglet,collectible,13,2026-12-09 01:16:19
+39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,12,2026-12-09 01:16:19
+9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,6.99,2026-12-09 01:16:19
+e9bdf1b9-7b80-4683-a94f-32db83f3bd39,Yoda,collectible,5.75,2026-12-09 01:16:19
+07c1d5c1-e0c4-4e6a-9ad7-553e9a854f5f,Flounder and Sebastian,collectible,12,2026-12-09 01:16:19
+219d14ac-23e9-4a1d-a9cb-ec009b31ebb1,A Happy Whistle,collectible,5.55,2026-12-09 01:16:19
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,3.75,2026-12-09 01:16:19
+e4508980-6ec1-4337-9535-c18a494c62d7,Harley Quinn - #18 Guillem March,collectible,23.95,2026-12-09 01:16:19
+6edf0436-e37c-4e2f-a811-22e5df176765,Edna Mode: Bold! Dramatic! Heroic!,collectible,8.15,2026-12-09 01:16:19
+aedde9a9-f444-40f5-b1db-0199f84e5c3f,Minnie Mouse,collectible,3.99,2026-12-09 01:16:19
+5af1a0a3-e761-408a-b9cf-3a66f63540bd,H.E.R.B.I.E.,collectible,199,2026-12-09 01:16:19
+bc50774d-b923-4a5c-8e5d-f25608e1e80e,Batgirl,collectible,3.99,2026-12-09 01:16:19
+8e9682fc-9d88-4dad-a61e-74d743da57e7,#71 Batman,collectible,8,2026-12-09 01:16:19
+ff3c835b-61d3-44f1-b9d9-1645336bfc25,Black Panther – Panther Pounce,collectible,2.19,2026-12-09 01:16:19
+995a1489-30ad-4e31-b70f-ad5aab84b727,Little Friends Black / White,collectible,19.99,2026-12-09 01:16:19
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,12.45,2026-12-09 01:16:19
+7a11cc10-fff8-41b7-8f22-2e6f5552736d,The Little Prince on the Moon,collectible,6.25,2026-12-09 01:16:19
+8afcff93-6e98-44aa-8b60-e3cc0274d76a,The Diamond of the Mines,collectible,84,2026-12-09 01:16:19
+ca53cfe6-6753-4f74-a62e-26b1eee26c79,Robocop: Jetpack,collectible,14.25,2026-12-09 01:16:19
+1a4e5dfb-afe2-4663-9b87-4dc3481d251a,Minnie,collectible,8.5,2026-12-09 01:16:19
+ab837c48-11e4-4fe9-b99a-0fd17f62e599,Death Trooper - SE-14r Blaster,collectible,2.8,2026-12-09 01:16:19
+3f12e502-76f5-44bc-abe8-8aa06da72152,Scarlet Witch,collectible,3.9,2026-12-09 01:16:19
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.99,2026-12-09 01:16:19
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3.5,2026-12-09 01:16:19
+8c33d824-cf0e-4db8-848e-9231be25c2e3,Death Trooper E-11D - Running,collectible,2.3,2026-12-09 01:16:19
+e89f25d1-f0ce-4700-9ea2-b0055470ac5b,Kamakaze,collectible,20.95,2026-12-09 01:16:19
+0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,16.95,2026-12-09 01:16:19
