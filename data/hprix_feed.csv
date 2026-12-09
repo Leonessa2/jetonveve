@@ -1,39 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,49.85,2026-12-02 22:39:41
-2e87137d-51b3-41ee-93e1-80e0e799d6ba,Spider-Man – Hangin’ Out,collectible,35.9,2026-12-02 22:39:41
-df101af2-42fe-4af4-bc51-f8826a6022aa,I Have You In My Sights,collectible,26.87,2026-12-02 22:39:41
-07c1d5c1-e0c4-4e6a-9ad7-553e9a854f5f,Flounder and Sebastian,collectible,18.7,2026-12-02 22:39:41
-5e793266-6490-4e0f-8178-f9cfd02e3292,Darth Vader’s TIE Fighter,collectible,13,2026-12-02 22:39:41
-f5caca1e-779f-4235-8622-c763fa92ccb6,Donatello - Classic (Special Edition),collectible,1440,2026-12-02 22:39:41
-28669aff-cb86-421e-a2c7-1cc4f6bd4e89,Sentinel - Purple,collectible,799,2026-12-02 22:39:41
-85505d96-5efd-4f02-892f-2d8591712f9d,JENNIE – Stylish Affection,collectible,499,2026-12-02 22:39:41
-31232a5e-f1b3-43a9-bb8b-94c3c36b406e,Day of the Dead Father,collectible,9.9,2026-12-02 22:39:41
-71daa6f7-8da5-4a89-8b3d-b9863105937b,VeVe Search Party Pattern - Lincoln Design Co.,collectible,170,2026-12-02 22:39:41
-56c63f1f-6636-4954-8f6a-49933cee761f,Miura - Giallo Miura,collectible,150,2026-12-02 22:39:41
-892e3081-0aee-4e97-9635-f4d16d5b1c62,Boba Fett’s Jetpack,collectible,999,2026-12-02 22:39:41
-407c2658-6e20-471f-b677-95e95dffd4a3,Community Events Participant Award,collectible,40,2026-12-02 22:39:41
-12a68b57-417a-46ba-9683-df8a69eb8ba0,Coraline,collectible,3.99,2026-12-02 22:39:41
-9f0d867f-016d-4f1a-8e45-4d6acec2fc82,Holiday Groot – Festive Lights,collectible,2,2026-12-02 22:39:41
-5be6ac11-59a6-4c87-9651-b5b06187f979,Rambo Takes Aim - Animated,collectible,10.99,2026-12-02 22:39:41
-aafd6cbb-b019-4312-9f50-a096b8be9943,AMC Tyrannosaurus rex,collectible,4.99,2026-12-02 22:39:41
-6b5ad16b-3a3f-4b9e-8e28-1c96175e1463,Potball - 2025 HK DCon Edition Poster,collectible,249.5,2026-12-02 22:39:41
-2c70e420-29bd-46bc-ba10-04073967e4d2,Take Me Out to the Ball Game,collectible,2.85,2026-12-02 22:39:41
-ea954588-2e89-4829-9b96-92609acfc4c1,Eson the Searcher,collectible,7.5,2026-12-02 22:39:41
-33f16c99-a5e4-4268-98e1-ce6e3ea05dad,Elf Labbit,collectible,3.09,2026-12-02 22:39:41
-e8e8f443-c51f-409c-970b-026a7ec7ce20,Ogopogo,collectible,3,2026-12-02 22:39:41
-5efd4b63-dab0-4567-a776-e60b1ea047d1,RUNNING MON ver. VEVE RED,collectible,125.5,2026-12-02 22:39:41
-336b962c-792c-487d-bf8b-f8868302f8d6,MYO - Blue,collectible,29,2026-12-02 22:39:41
-b95a50dc-add6-4b08-bcee-a1a3692c2abd,Edo Imperial Royal Guard,collectible,5.99,2026-12-02 22:39:41
-766bbdc6-106f-4398-8e0a-f4b87f4ce9f5,The Shattered Shovel of Swinging,collectible,9.99,2026-12-02 22:39:41
-295ead7b-e20b-45e6-88e1-f280e55faf07,FDP Tower,collectible,27,2026-12-02 22:39:41
-af36d0b7-21fc-404d-a6ea-6b5676c9ba30,Hoodie,collectible,13.5,2026-12-02 22:39:41
-bb0fcc73-9aea-4811-880c-0a8b42e841df,Nozzle Eye - Silver,collectible,175.2,2026-12-02 22:39:41
-484dde9a-1cf6-441d-afd8-896155686657,AT-AT,collectible,7,2026-12-02 22:39:41
-9044735a-0826-4a8c-bb54-9ccbc222a47e,Toon,collectible,5,2026-12-02 22:39:41
-65a5614b-77e4-4759-b52c-e24ed7f4faa9,Dangpungdo - Autumn Carp,collectible,4,2026-12-02 22:39:41
-956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,2.64,2026-12-02 22:39:41
-25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,2.39,2026-12-02 22:39:41
-68ba1a3b-e3b4-418f-8a74-517c8f197e95,Classic Ink,collectible,1,2026-12-02 22:39:41
 db25d35f-7378-4c88-9d15-71ab97d25c09,The Rancor,collectible,120,2026-12-02 23:43:45
 883f2d9e-0fd7-4454-be5d-839e8b56bbd3,John F. Walker - On Guard,collectible,19.99,2026-12-02 23:43:45
 72fb80f0-9a51-422d-97c0-d09d84de0738,Wonder Woman,collectible,14.99,2026-12-02 23:43:45
@@ -4517,3 +4482,32 @@ e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2.33,2026-
 53ff9a39-afb8-4a2e-b9de-516d6ea965d5,Laser Beam Machine,collectible,2.32,2026-12-09 21:37:13
 61d09bde-7c93-4d3b-8816-33266d761153,1938 William Howard Taft,collectible,2.5,2026-12-09 21:37:13
 4e1ee74f-6a01-4ab9-beaf-b479335a127b,Cathedral Tank,collectible,30,2026-12-09 21:37:13
+370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,29.95,2026-12-09 22:40:40
+160a236e-b8bd-4f20-ba0e-9d875310b5cf,Marty’s Hoverboard,collectible,45,2026-12-09 22:40:40
+5fd09e1f-58f8-467f-9e78-d64f6e3a69b9,R2-D2,collectible,90,2026-12-09 22:40:40
+e9bdf1b9-7b80-4683-a94f-32db83f3bd39,Yoda,collectible,7.5,2026-12-09 22:40:40
+1e6c918e-201d-44ea-9775-0cdd333bb27b,Zombie Hunter Spider-Man #2,collectible,31.5,2026-12-09 22:40:40
+20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,29.99,2026-12-09 22:40:40
+49bb3164-c4b0-4970-b6b2-740d7829e185,Avengers Tower,collectible,27.96,2026-12-09 22:40:40
+36d4a1e9-2398-4262-ad35-251d5a868865,Kingpin,collectible,75,2026-12-09 22:40:40
+36428d98-5f2b-406e-a6b8-fca3a70ad74c,Donald Duck,collectible,15.82,2026-12-09 22:40:40
+94f72775-7b61-4e82-9f93-58e03cf89d2e,Her Majesty Special Edition,collectible,450,2026-12-09 22:40:40
+e6ef0939-167c-4aba-9ca4-c52b373062cd,1861 Benjamin Franklin (originally one cent),collectible,6.35,2026-12-09 22:40:40
+5afd3b4c-4249-4701-b4aa-cd492d804f82,Santa and His Reindeer,collectible,3.4,2026-12-09 22:40:40
+307d71a8-fe8b-41a4-ba69-798ddba7ff76,Juggernaut,collectible,28,2026-12-09 22:40:40
+8fc5ef65-80b8-4b61-9cad-3a8de0cc472a,Nessie,collectible,2.45,2026-12-09 22:40:40
+f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,29,2026-12-09 22:40:40
+d6188453-4f85-4b50-b20e-1c2e80efc5b0,Cora,collectible,1.5,2026-12-09 22:40:40
+b95a50dc-add6-4b08-bcee-a1a3692c2abd,Edo Imperial Royal Guard,collectible,7.95,2026-12-09 22:40:40
+ab837c48-11e4-4fe9-b99a-0fd17f62e599,Death Trooper - SE-14r Blaster,collectible,2.7,2026-12-09 22:40:40
+5c6f67bf-80c4-4d04-9912-80c1aae0930e,1938 Benjamin Franklin,collectible,2.5,2026-12-09 22:40:40
+4e1ee74f-6a01-4ab9-beaf-b479335a127b,Cathedral Tank,collectible,289.99,2026-12-09 22:40:40
+d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,54.5,2026-12-09 22:40:40
+5aee81f5-9c15-4825-85bf-5dfda4cda7cb,Zuko,collectible,3.8,2026-12-09 22:40:40
+9968a51e-c7ba-4b11-ace9-4ab3f1e7410c,1938 Andrew Jackson,collectible,1.15,2026-12-09 22:40:40
+48c3da1f-c783-45f5-af97-8dbdcdeb74ec,Thought Bubble,collectible,13.5,2026-12-09 22:40:40
+6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,12.99,2026-12-09 22:40:40
+13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,12.99,2026-12-09 22:40:40
+dc44e59b-0a09-4de3-8e03-c9265e6ea1a7,Kickstand - Chrome,collectible,10.75,2026-12-09 22:40:40
+3c89b9b1-b836-49c4-99f8-da6b7603e071,Eagle Eyes,collectible,2.85,2026-12-09 22:40:40
+8c448663-6552-41cf-8490-1a8c073c38bb,Confetti Machine,collectible,2,2026-12-09 22:40:40
