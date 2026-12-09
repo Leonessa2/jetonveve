@@ -1,15 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,111,2026-12-02 02:51:50
-c01b071c-962a-48d4-9a6a-9a5e73d40abd,Obi-Wan Kenobi,collectible,29,2026-12-02 02:51:50
-d29a99bf-bd56-4ef7-83f2-340d08531a1d,Darth Vader's Shuttle,collectible,27.89,2026-12-02 02:51:50
-b94e5d49-35f0-4bdc-9e41-d5c484df5ae7,Catwoman,collectible,7.14,2026-12-02 02:51:50
-b4dab570-ab46-4f42-bd42-3a8d3737dbcd,Franken Fat,collectible,18.95,2026-12-02 02:51:50
-0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,7.14,2026-12-02 02:51:50
-600c13fe-cdf4-4958-9828-61a97da4cac6,Usagi (Cosmic Multicolor),collectible,180,2026-12-02 02:51:50
-3164f5e3-044d-477d-8022-0a99dead294d,Leonardo - Classic,collectible,9,2026-12-02 02:51:50
-f4116c72-c35b-471f-a04f-569b2489b046,R1-G4 Droid,collectible,58,2026-12-02 02:51:50
-3f12e502-76f5-44bc-abe8-8aa06da72152,Scarlet Witch,collectible,5,2026-12-02 02:51:50
-7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,103.01,2026-12-02 02:51:50
 df101af2-42fe-4af4-bc51-f8826a6022aa,I Have You In My Sights,collectible,29.99,2026-12-02 03:56:01
 d29a99bf-bd56-4ef7-83f2-340d08531a1d,Darth Vader's Shuttle,collectible,41,2026-12-02 03:56:01
 0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,6.74,2026-12-02 03:56:01
@@ -4358,3 +4347,41 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 6185c05a-15a0-4df0-9b93-17cbd50bca97,Sabochan,collectible,6,2026-12-09 02:17:49
 85f31f35-a752-43f1-a4d2-9f10d6c64e80,Death Trooper DLT-19D - Running,collectible,2.3,2026-12-09 02:17:49
 6f5d6b03-da4c-4121-9024-74221436f214,Shadow Trooper - Crouching,collectible,7.45,2026-12-09 02:17:49
+900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,169,2026-12-09 03:21:33
+5ab59120-1b5b-473c-9c80-3144d9a6e1d5,"All Together, Now!",collectible,135,2026-12-09 03:21:33
+9954145f-e85c-462e-b84b-2b50a3e3fbe9,Elsa,collectible,69,2026-12-09 03:21:33
+4dc2db11-350d-4c3b-82c9-84fbcaa9d138,Timon and Pumbaa,collectible,14.25,2026-12-09 03:21:33
+219d14ac-23e9-4a1d-a9cb-ec009b31ebb1,A Happy Whistle,collectible,7,2026-12-09 03:21:33
+20691bc5-9b30-4452-908c-b566f97b67c9,Lance - Blue Lion,collectible,80,2026-12-09 03:21:33
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,4,2026-12-09 03:21:33
+2ece2756-2e75-4d17-847a-45bbd9935e0f,#55 Gary Frank Batman,collectible,10.95,2026-12-09 03:21:33
+3facefe2-427f-48ec-a954-e5892b8c3b20,Yoda - Focus,collectible,57,2026-12-09 03:21:33
+1f7f450e-d3af-451c-978b-158aad824e9d,Storm – Mistress of the Elements,collectible,2.95,2026-12-09 03:21:33
+8e9682fc-9d88-4dad-a61e-74d743da57e7,#71 Batman,collectible,5.89,2026-12-09 03:21:33
+19861993-902b-4a5a-a7d7-bd90a8cc5849,Honey Butt the Obese,collectible,16,2026-12-09 03:21:33
+7b01a6a0-fae5-4700-8632-8131c7b2c839,Donald,collectible,38,2026-12-09 03:21:33
+18696bc7-65c0-43b1-8896-97266642cd96,Attack Ready,collectible,2.4,2026-12-09 03:21:33
+7c6e0265-6fe1-4d5a-b902-b38b600026ee,She-Hulk,collectible,7.95,2026-12-09 03:21:33
+85c5e453-f92d-456e-9316-4a1e453067de,Viva Las Vegas - Solid Gold,collectible,25,2026-12-09 03:21:33
+80dbf318-2d6b-4ac3-ad4f-7b441a6ecc82,1840 Penny Black IA-IC,collectible,6.75,2026-12-09 03:21:33
+6ea861be-16f5-4832-a6ec-da215c4fe3b6,Mutagen,collectible,3.95,2026-12-09 03:21:33
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,3.8,2026-12-09 03:21:33
+ec73d8b6-6012-4460-bbb6-91879c2f9800,Donatello - Astro-Suit,collectible,40,2026-12-09 03:21:33
+b6e54eb6-9af5-484f-9666-e20609cbcdae,Raphael - Astro-Suit,collectible,40,2026-12-09 03:21:33
+56bfde0b-6a23-4d13-9922-7a344ac43677,Leonardo - Astro-Suit,collectible,40,2026-12-09 03:21:33
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,40,2026-12-09 03:21:33
+acb0c77c-daf3-4c65-98ee-71b12e15fe20,I Regret Everything Immediately,collectible,5,2026-12-09 03:21:33
+90fa092d-3660-45ef-b29c-48593766bbc8,I'm Just Getting Started,collectible,5,2026-12-09 03:21:33
+0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,11,2026-12-09 03:21:33
+3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,5,2026-12-09 03:21:33
+e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,5,2026-12-09 03:21:33
+5e4f8a69-f7c3-4060-8eb8-7b34540a36ce,Wendy’s Gift Box,collectible,4.99,2026-12-09 03:21:33
+b87927b2-6ad2-43ee-ae88-cfd7a2668e15,Bubble Machine,collectible,2.42,2026-12-09 03:21:33
+d94e8823-cfbf-4c7d-b322-5a48c1eb9cb3,You Picked the Wrong Fight,collectible,5,2026-12-09 03:21:33
+91dda20b-2f0d-4010-a9c3-7ccbb3830d31,You Saw Nothing,collectible,5,2026-12-09 03:21:33
+07923c5b-a878-483f-a408-2b203b5ff21e,I Regret Everything Immediately - Gold,collectible,5,2026-12-09 03:21:33
+da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,5,2026-12-09 03:21:33
+01a4872a-2153-495c-a7d5-30011f312180,Is That All You've Got? - Gold,collectible,5,2026-12-09 03:21:33
+298a2e53-760d-4f50-a19a-3e336b2363ea,You Can't Stop Me! - Gold,collectible,5,2026-12-09 03:21:33
+4c293774-3508-46ca-a187-f388fa3cd939,You Picked the Wrong Fight - Gold,collectible,5,2026-12-09 03:21:33
+0341545a-5b06-4214-83e9-0fd97f49c3e8,You Saw Nothing - Gold,collectible,5,2026-12-09 03:21:33
