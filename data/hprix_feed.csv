@@ -1,27 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-a605b45c-c809-40d4-a98b-b5daa200a696,Black Panther – Ultimate Animated,collectible,465,2026-12-02 06:03:30
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,119,2026-12-02 06:03:30
-36b25fe3-e907-4e0e-bcd8-aba4ef22a86a,Pitbull Hoverboard,collectible,42.95,2026-12-02 06:03:30
-110fad2b-cc84-4b56-9009-88e63f5db981,Swamp Thing,collectible,44.22,2026-12-02 06:03:30
-86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,4,2026-12-02 06:03:30
-79267624-235e-4256-803d-c20f7090695d,Batgirl,collectible,4,2026-12-02 06:03:30
-b94e5d49-35f0-4bdc-9e41-d5c484df5ae7,Catwoman,collectible,4.69,2026-12-02 06:03:30
-a840e47a-0db8-46bd-bffe-c1c5ecb295d3,Zombie Captain America #1,collectible,1.88,2026-12-02 06:03:30
-488697cf-fc29-478a-807b-99795f740790,Bucky Barnes,collectible,3,2026-12-02 06:03:30
-6b9b6046-7fbd-43e1-bfe0-54a5f4ddeb0b,Rogue - Southern Powerhouse,collectible,7,2026-12-02 06:03:30
-796348ff-b081-4473-b255-acf577417d96,Thor,collectible,4,2026-12-02 06:03:30
-1049f40a-b3db-42ef-aeec-036b9e4ecd88,Elektra – Lady Daredevil,collectible,4,2026-12-02 06:03:30
-a494f556-ebcd-4252-b4ec-ccd52c331c5c,Mickey,collectible,12.5,2026-12-02 06:03:30
-1b80b8da-dcdd-499e-af5b-0a91308d58e2,1860 George Washington (originally 90 cents),collectible,8.5,2026-12-02 06:03:30
-2682657a-a39a-4821-9592-414905f89af1,Coca-Cola – 1916 Contour Empty Bottle,collectible,190,2026-12-02 06:03:30
-3d0b6bcb-393c-4d0c-a58d-4ebe0dbfcea9,Lunar New Year: Dragon - Pane of 20,collectible,27.5,2026-12-02 06:03:30
-00a39aee-27cd-41e3-932b-67e703282bd8,Sprite,collectible,3,2026-12-02 06:03:30
-49c0b910-3dea-4425-bc85-4b11618fc3f9,AMC Blue and Beta,collectible,3,2026-12-02 06:03:30
-4d556704-5484-407d-a1f6-952addda55e7,Davidcula - Gold,collectible,699,2026-12-02 06:03:30
-3b2abe1a-4389-4ba7-809c-565d1ae25fa8,"""Vader's Little Princess""",collectible,4,2026-12-02 06:03:30
-f9aac36f-838f-4964-8c6e-2085cf015534,Extra Bloody Ahwroo,collectible,18,2026-12-02 06:03:30
-2a26bd99-0946-4388-bc53-3e596c3d6d34,JISOO,collectible,9.77,2026-12-02 06:03:30
-95e42047-8b3a-41b5-ae5e-32d6fe1aa3a3,Mad Happy Shit,collectible,4.88,2026-12-02 06:03:30
 20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,84.99,2026-12-02 08:09:44
 86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,6.5,2026-12-02 08:09:44
 d8bf15a2-5c6c-46ea-97d4-1cbf112c35b5,Captain America – Charging Into Battle,collectible,9.95,2026-12-02 08:09:44
@@ -4403,3 +4380,18 @@ c5d840e8-6f79-4717-a34c-7af19d3b89ba,Totem Pole Church,collectible,19.9,2026-12-
 3a3f2167-ba4a-4b93-a98b-c45613c3ace4,Draal,collectible,4.4,2026-12-09 05:33:13
 e89f25d1-f0ce-4700-9ea2-b0055470ac5b,Kamakaze,collectible,19,2026-12-09 05:33:13
 0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,16.5,2026-12-09 05:33:13
+800bbeeb-bae9-43a4-96fd-ba42af86e14c,#61 Dick Sprang The Joker,collectible,24,2026-12-09 06:37:15
+757a84af-fce0-4884-9556-b95349fcc1f0,Deadpool – Candy Cane Combat,collectible,9,2026-12-09 06:37:15
+bbaa7ca7-7861-4f23-be96-6e771c65e2f9,Metropolis II,collectible,500,2026-12-09 06:37:15
+d00aade8-f49b-4f5b-9ce4-514e3551b4b5,Transformative Potion 2,collectible,24.99,2026-12-09 06:37:15
+f1335136-3692-4038-925d-330c7a92d231,The Sweet Lips Feesh #384 By KMNDZ,collectible,13.3,2026-12-09 06:37:15
+3fc07801-dfee-4865-b7a5-3a7f372e77ec,Galactus and Silver Surfer,collectible,41.999,2026-12-09 06:37:15
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,4.44,2026-12-09 06:37:15
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.9,2026-12-09 06:37:15
+1e03369f-9703-4790-a441-23c894baf56d,1938 James K. Polk,collectible,2.5,2026-12-09 06:37:15
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.5,2026-12-09 06:37:15
+0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,11,2026-12-09 06:37:15
+2f604b4d-fddf-4120-8dac-8dc4e80db3e3,Crimson Trooper - Crouching,collectible,9.99,2026-12-09 06:37:15
+792f91d9-9c4c-4239-aee6-71d403190b0a,Pretzel Tug-of-War,collectible,20.99,2026-12-09 06:37:15
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.95,2026-12-09 06:37:15
+4836f896-a3b1-4539-a79f-1b0a26bd5a25,Rat,collectible,1.4,2026-12-09 06:37:15
