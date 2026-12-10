@@ -1,39 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-df2175b9-9027-4f81-afe5-f895d3ad7b7e,Sea Queen,collectible,1000000,2026-12-03 09:21:26
-fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,47,2026-12-03 09:21:26
-2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,49.9,2026-12-03 09:21:26
-4b3b200b-8469-43a2-aa68-114a4d9e0306,Spider-Man – Jump into Action,collectible,60,2026-12-03 09:21:26
-d3165771-9cad-4a28-b22a-0b2b4208036d,AT-AT - HOTH Deployment,collectible,4999,2026-12-03 09:21:26
-a02ad735-fc15-4d82-9f93-a5b80630b7ec,Emma Frost - Uncanny 2013,collectible,1950,2026-12-03 09:21:26
-37a0ce2f-fa91-4f05-84ea-7b33ef2a3229,Magik - New Mutants 2009,collectible,1750,2026-12-03 09:21:26
-732f997a-5675-4415-a101-6268566a844a,Namor - Avengers 2018,collectible,1499,2026-12-03 09:21:26
-7a6ca21e-6cfa-4cc7-8836-d2614578c960,Powdered Toast,collectible,1950,2026-12-03 09:21:26
-6b921b0c-6764-4e2f-afd8-75deb784e77e,AT-AT - March of the Empire,collectible,16,2026-12-03 09:21:26
-b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,1.88,2026-12-03 09:21:26
-96bd10c3-bb88-4df3-a7ba-545ba25f2513,Cylon Basestar,collectible,15,2026-12-03 09:21:26
-79267624-235e-4256-803d-c20f7090695d,Batgirl,collectible,1.98,2026-12-03 09:21:26
-796348ff-b081-4473-b255-acf577417d96,Thor,collectible,3.45,2026-12-03 09:21:26
-5dbd1ad5-e6a6-48b4-ad2a-f4489968dce0,Buzz Lightyear – Lightyear Blast,collectible,62,2026-12-03 09:21:26
-8cd80eee-73a2-4ccc-b28b-5b959ef16bd4,Beacon of Kahless,collectible,149,2026-12-03 09:21:26
-d57d9fa6-7796-48ca-9544-1699c14d36ee,LISA,collectible,28.5,2026-12-03 09:21:26
-e8064631-1c9d-408a-ada4-7534693c8c12,Sentinel,collectible,4.94,2026-12-03 09:21:26
-2749b5d7-4000-49d4-b488-30987ae0bd22,Maido & Kanpai - Special Edition,collectible,299,2026-12-03 09:21:26
-1b80b8da-dcdd-499e-af5b-0a91308d58e2,1860 George Washington (originally 90 cents),collectible,4.9,2026-12-03 09:21:26
-38a368f0-9680-49c3-9ba5-d2a9809d7cb0,Feesh Eggs,collectible,55,2026-12-03 09:21:26
-3b2abe1a-4389-4ba7-809c-565d1ae25fa8,"""Vader's Little Princess""",collectible,3.89,2026-12-03 09:21:26
-9dfbafbf-12c2-4e97-88dd-9e058b2555a0,Welcoming Toby,collectible,1.2,2026-12-03 09:21:26
-5a629d81-f499-4da6-bff6-419f1c27e921,Karina,collectible,1.85,2026-12-03 09:21:26
-63feb830-6cf1-4544-b39b-a74ef50bac8d,"Surprise, Minnie!",collectible,6.9,2026-12-03 09:21:26
-484dde9a-1cf6-441d-afd8-896155686657,AT-AT,collectible,14.25,2026-12-03 09:21:26
-1789d2da-271a-4772-9622-d9a7fad2f580,Mr. Mischief the Monkey Grin - Original,collectible,6.99,2026-12-03 09:21:26
-07aa6fbe-d527-4b4d-bb19-cd3eb81ba3e1,Lounging Toby,collectible,1.2,2026-12-03 09:21:26
-be788d66-d29a-4d20-bd8c-65a1cbc7e1e1,Bubbly,collectible,13,2026-12-03 09:21:26
-8fdca362-e999-414e-af25-bbcadf58cc40,Agave,collectible,49,2026-12-03 09:21:26
-725f985e-0a82-47b6-96df-8f4a4dffc28f,Confetti Machine - Gold Edition,collectible,89,2026-12-03 09:21:26
-b457e18d-c3f7-4e2a-ab85-590ef6f0e59d,Spooky Silhouettes - Black Cat,collectible,1.88,2026-12-03 09:21:26
-3b200b41-16fd-4382-8de3-736c50516d75,Silent Survivor - Vulnerable,collectible,6,2026-12-03 09:21:26
-31944bea-3443-4497-8387-db84f26750a9,Pyro Machine - Gold Edition,collectible,45,2026-12-03 09:21:26
-f95a7ade-32c1-48e2-bab0-4dd51faf1d04,Bubble Machine - Gold Edition,collectible,27,2026-12-03 09:21:26
 fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,45,2026-12-03 10:23:49
 20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,79,2026-12-03 10:23:49
 0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,11.85,2026-12-03 10:23:49
@@ -4553,3 +4518,28 @@ acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.3,2026-1
 e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2.33,2026-12-10 08:21:36
 8c448663-6552-41cf-8490-1a8c073c38bb,Confetti Machine,collectible,2.3,2026-12-10 08:21:36
 25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,1.17,2026-12-10 08:21:36
+1a3052a5-729e-4d52-865d-8a6adcfe33fa,Aratech 74-Z Speeder Bike – Patrol Division (Snow),collectible,1200,2026-12-10 09:25:55
+ef4745e5-f59f-4dcb-a886-a9026517ff60,Jurassic Park Gates,collectible,22.4,2026-12-10 09:25:55
+3f2e5500-cb74-4d1a-970f-a6905b074743,Odin,collectible,28,2026-12-10 09:25:55
+7baca69c-34f2-454d-8cc2-cbf619ff74f0,Thena,collectible,16.1,2026-12-10 09:25:55
+d8f17b60-acf4-4378-b6f8-ae72a08e8321,Tyrannosaurus Rex,collectible,22.4,2026-12-10 09:25:55
+7528dee9-9938-42c1-9561-468154c20a56,Galactus - Cosmic Devourer,collectible,7.59,2026-12-10 09:25:55
+36d4a1e9-2398-4262-ad35-251d5a868865,Kingpin,collectible,50,2026-12-10 09:25:55
+43f8507e-4ad6-420b-b6ca-1c1b86d9e275,Captain America – The First Avenger,collectible,4.3,2026-12-10 09:25:55
+3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,29,2026-12-10 09:25:55
+febf96ab-d1c2-459d-a8e8-33b3f4284911,Hulk,collectible,17,2026-12-10 09:25:55
+90c5b82b-983f-4417-be09-2c6edd456898,Dark Robin #3,collectible,8.88,2026-12-10 09:25:55
+c93849cb-ce19-4448-876d-b37d7258c6c4,Borg Cube (1:1000),collectible,2.1,2026-12-10 09:25:55
+dd95e35e-19ec-43b7-ba57-4dcd37a35f34,Juggernaut,collectible,26,2026-12-10 09:25:55
+5c6a7271-9748-42a7-a5ba-77b1d21945bf,Mad Hatter,collectible,9.99,2026-12-10 09:25:55
+ecbded26-e0d3-4641-9fd7-248a8837f5be,Elsa Bloodstone,collectible,31.4,2026-12-10 09:25:55
+a960db3d-46f9-4176-9712-4b2402c2edf0,$6.90 Festive Fireworks Stamp,collectible,19,2026-12-10 09:25:55
+85c5e453-f92d-456e-9316-4a1e453067de,Viva Las Vegas - Solid Gold,collectible,21,2026-12-10 09:25:55
+6d17c72e-5783-4c86-afd3-95850d625ad7,RUNNING MON ver. VEVE JACKET,collectible,31.4,2026-12-10 09:25:55
+5aee81f5-9c15-4825-85bf-5dfda4cda7cb,Zuko,collectible,3.59,2026-12-10 09:25:55
+f583497a-51d4-4f53-9985-7c3061533280,Military Jake,collectible,3,2026-12-10 09:25:55
+72f4f672-c6a5-40f6-b3a5-9a369dd25dee,1938 Andrew Johnson,collectible,1.3,2026-12-10 09:25:55
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3,2026-12-10 09:25:55
+b87927b2-6ad2-43ee-ae88-cfd7a2668e15,Bubble Machine,collectible,2,2026-12-10 09:25:55
+e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2,2026-12-10 09:25:55
+9098e401-a9f0-4351-8160-110afd85c06b,Lazy Sunday Afternoon ver. Original,collectible,1,2026-12-10 09:25:55
