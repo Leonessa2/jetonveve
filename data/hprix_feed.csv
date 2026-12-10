@@ -1,21 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-7ae4653c-f3d9-44ed-85ee-8dd338ba0e3a,Lamborghini Countach LP 400 - Nero Tenebre,collectible,5800,2026-12-03 07:13:56
-2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,49,2026-12-03 07:13:56
-20578f42-c47c-454a-bb1a-7f2d78b56905,Death,collectible,84.99,2026-12-03 07:13:56
-607fb0b6-ff1b-4324-bbc4-cd2cf32e262f,"My, oh my, Minnie!",collectible,195,2026-12-03 07:13:56
-31232a5e-f1b3-43a9-bb8b-94c3c36b406e,Day of the Dead Father,collectible,7.95,2026-12-03 07:13:56
-96bd10c3-bb88-4df3-a7ba-545ba25f2513,Cylon Basestar,collectible,19.99,2026-12-03 07:13:56
-00a39aee-27cd-41e3-932b-67e703282bd8,Sprite,collectible,5.75,2026-12-03 07:13:56
-57c94f74-1d3c-4bc1-944b-8c5f95634c36,Aladdin,collectible,17,2026-12-03 07:13:56
-6b35e0b7-ade2-41a9-b3fc-bb2182fac771,Carl Fredricksen,collectible,11.75,2026-12-03 07:13:56
-868fe1f8-cc4a-421a-877c-198bd0262274,Darth Vader Samurai - Crimson Descent,collectible,24,2026-12-03 07:13:56
-7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,205.02,2026-12-03 07:13:56
-10d67e77-fadb-451f-acf4-38e8fcf70092,Pidge - Green Lion,collectible,14.2,2026-12-03 07:13:56
-4ea0fb53-99ca-4d63-93dd-663524732899,Bambi,collectible,17.88,2026-12-03 07:13:56
-2da43376-465d-4b88-868d-ce8701f497e1,Human Torch - Fully Ignited,collectible,14.99,2026-12-03 07:13:56
-ad19dd92-4d70-4eed-9caf-6acfcbe026d1,The Blue One,collectible,41.58,2026-12-03 07:13:56
-ed34711b-b3e5-4685-a005-b88260d4a989,Royal Bee,collectible,3.99,2026-12-03 07:13:56
-81a71914-a1f3-4138-bfb5-bc41c020475f,Shield Generator,collectible,1.3,2026-12-03 07:13:56
 86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,39,2026-12-03 08:17:33
 2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,48,2026-12-03 08:17:33
 11e39a99-1b1c-4de6-a069-84253e4a7ed9,VeVe Silver Community Award 2026,collectible,9999.99,2026-12-03 08:17:33
@@ -4523,3 +4506,32 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 aee6fb37-95fe-4573-bc42-3e45d46cb950,Vermillion,collectible,2.99,2026-12-10 06:14:38
 e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,2,2026-12-10 06:14:38
 21cee7f5-45bf-4a4c-91ae-1dac1bdafa9b,Low Fidelity Original,collectible,2.53,2026-12-10 06:14:38
+4dc2db11-350d-4c3b-82c9-84fbcaa9d138,Timon and Pumbaa,collectible,14,2026-12-10 07:17:39
+cac60134-17f8-40d5-988f-f911652e1a12,VeVe Common General Admission Ticket - NYCC 2024,collectible,99,2026-12-10 07:17:39
+d5f13331-1547-4e56-994d-073529033c7f,Marvel Iron Man 18”  – Red,collectible,41,2026-12-10 07:17:39
+9e65bdba-e67c-4af1-b1bc-f6bcc60e4bcd,Luke Skywalker's X-wing,collectible,24,2026-12-10 07:17:39
+1b0b3cc2-226d-416c-ab86-875e8268b370,Gold Dragon,collectible,100,2026-12-10 07:17:39
+4ceba0e1-b6d4-48a0-a9ad-da51cb24f16c,"Focus, Please!",collectible,4.25,2026-12-10 07:17:39
+095a1313-ca1e-4f99-a376-0717c0d5b4cf,Headspace Skull - Luke Chueh x Munkyking,collectible,148,2026-12-10 07:17:39
+11bc19eb-ef1b-4fa0-8e0d-1a8281197e90,Ghost-Spider,collectible,3.8,2026-12-10 07:17:39
+0c7a0038-de0d-451b-9e41-242fe05fa593,VeVe Gold & Silver Ticket - NYCC 2024,collectible,99,2026-12-10 07:17:39
+6b921b0c-6764-4e2f-afd8-75deb784e77e,AT-AT - March of the Empire,collectible,12.97,2026-12-10 07:17:39
+37353ee5-47b8-4498-a220-7851c6dd0923,Michelangelo - Classic,collectible,12,2026-12-10 07:17:39
+9c67d52d-1f05-4a9a-abb7-dfb390da50bc,Scout Trooper,collectible,24,2026-12-10 07:17:39
+18fc8809-db68-48a1-b5df-da1318d6c6e0,Chun-Li Battle,collectible,92.3,2026-12-10 07:17:39
+a494f556-ebcd-4252-b4ec-ccd52c331c5c,Mickey,collectible,12,2026-12-10 07:17:39
+db669ae6-e3bc-4f29-a31c-48572a97721e,Mercury Greaper - Sket One,collectible,25,2026-12-10 07:17:39
+7e227ed9-0358-4db4-bdb1-bc0f40644694,Winter Soldier – Silent Sentinel,collectible,11.31,2026-12-10 07:17:39
+fbd13f21-3567-4439-8d64-785c3015b40d,Bork,collectible,91,2026-12-10 07:17:39
+92635283-99b4-4597-ba69-01e39ccba334,Master Splinter - Father Figure,collectible,3.55,2026-12-10 07:17:39
+92aa9444-e4f7-4961-b815-eef04b1313a8,VeVe Christmas Tree - Gold,collectible,1.9,2026-12-10 07:17:39
+af653c3c-f0a0-4e4d-ba6c-7d194a747001,Chi Yan Chi Lin,collectible,3.5,2026-12-10 07:17:39
+a9f17552-12a7-4ada-937d-e1c91ee023c4,Monovader - Shadow Drop,collectible,99,2026-12-10 07:17:39
+f4c0a191-911f-44bb-b52c-a4b805e071cb,Spooky Silhouettes - Bats,collectible,4.52,2026-12-10 07:17:39
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3.5,2026-12-10 07:17:39
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.44,2026-12-10 07:17:39
+708816f9-0027-4e0c-b5b8-48eaf06df734,DJ Big Bot - Gold Rust,collectible,25,2026-12-10 07:17:39
+50aa60fc-4c11-44cc-8975-bb1159eae27f,D&D - Shirts,collectible,9.5,2026-12-10 07:17:39
+6185c05a-15a0-4df0-9b93-17cbd50bca97,Sabochan,collectible,3.5,2026-12-10 07:17:39
+d23fe8eb-7882-40fc-8e4d-16a0f81e1847,B-Rank Essence Stone,collectible,2.29,2026-12-10 07:17:39
+ec0662d8-31d4-4581-a506-5eb500242cc6,Lazy Sunday Afternoon ver. Crystal,collectible,33,2026-12-10 07:17:39
