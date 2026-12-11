@@ -1,19 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,120,2026-12-04 05:35:19
-a23cccf0-e12e-4856-8877-1629e9313ccf,VeVe Logo Gold Silver v2,collectible,160,2026-12-04 05:35:19
-7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,12.85,2026-12-04 05:35:19
-10f278dd-3d5b-425f-b12c-4bdbc7f24b7c,Back to the Future,collectible,10,2026-12-04 05:35:19
-3d1cbbec-65a6-4f2b-9a21-74be61438ad7,Violet,collectible,14.45,2026-12-04 05:35:19
-49462c33-5e64-40bb-a952-f3e660e47baa,UYU & DONKOCAT - Soey Milk,collectible,12,2026-12-04 05:35:19
-7a394bf7-30a5-499c-bc6e-a47b6eaaf713,Lazinger,collectible,11.45,2026-12-04 05:35:19
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,20.5,2026-12-04 05:35:19
-de57d767-0628-4e99-88ec-9ea2ece03cb2,U.S.S. Zheng He,collectible,27.99,2026-12-04 05:35:19
-f13e1d28-20e3-473d-af6b-2d6e12ce8bbe,The Inflatable DJ Octo,collectible,14,2026-12-04 05:35:19
-72f7fdac-47e3-474b-bd9e-d737461e884d,Man-Thing,collectible,6.5,2026-12-04 05:35:19
-d23fe8eb-7882-40fc-8e4d-16a0f81e1847,B-Rank Essence Stone,collectible,3.5,2026-12-04 05:35:19
-b457e18d-c3f7-4e2a-ab85-590ef6f0e59d,Spooky Silhouettes - Black Cat,collectible,2.7,2026-12-04 05:35:19
-6d26c5d3-29f1-4c5f-b3b4-d32fbbab8984,$3.60 Presents Stamp,collectible,3.98,2026-12-04 05:35:19
-c889a878-bc2b-4afe-a9c1-a02ffbe80231,Single 4d 'White Terraces' gummed stamp,collectible,2.59,2026-12-04 05:35:19
 95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1897,2026-12-04 06:39:19
 2d319882-cb74-4383-8d91-31ff8fca91c4,Avengers Logo,collectible,42.5,2026-12-04 06:39:19
 4335c686-74e9-4ce2-91ca-7de7e40bb70f,Mayor of Townsville,collectible,95,2026-12-04 06:39:19
@@ -4938,3 +4923,27 @@ d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,40,20
 2a26bd99-0946-4388-bc53-3e596c3d6d34,JISOO,collectible,14.99,2026-12-11 04:47:28
 030f6a26-a103-4569-8ae5-66f86fde005e,Sung Jinwoo - Aerial Strike Frame,collectible,3,2026-12-11 04:47:28
 31944bea-3443-4497-8387-db84f26750a9,Pyro Machine - Gold Edition,collectible,37,2026-12-11 04:47:28
+acf1aae9-f70c-4782-830d-71cb124fb808,Batman vs. Killer Croc,collectible,33.95,2026-12-11 05:51:46
+aadb24d5-07a5-4630-a937-60af8a8ef08e,Edo,collectible,96.1,2026-12-11 05:51:46
+66bf871d-a8d4-474e-a0f2-b1ceb28c7b94,Millennium Falcon,collectible,85.99,2026-12-11 05:51:46
+4ba2733e-9df3-4ae7-9392-7f8fbe46bcea,Storm – Windrider,collectible,10.99,2026-12-11 05:51:46
+f64f5581-0640-4c33-873d-1d798c086e24,Stormtrooper,collectible,8.85,2026-12-11 05:51:46
+4b811efb-8cfa-45be-a85d-7a66848fa075,Borg Cube (1:1),collectible,9.99,2026-12-11 05:51:46
+e5615970-0219-495f-b302-458da5f69ad4,TMNT - Born Below Silver Diorama,collectible,14.979,2026-12-11 05:51:46
+f4ba3117-9a23-4ab7-b489-2908ccb176c6,Sandman,collectible,26.5,2026-12-11 05:51:46
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,12.9,2026-12-11 05:51:46
+18fc8809-db68-48a1-b5df-da1318d6c6e0,Chun-Li Battle,collectible,92.3,2026-12-11 05:51:46
+98f7d0b0-8373-4037-a49f-2db41b24f168,Sokka,collectible,12,2026-12-11 05:51:46
+d98cd2ce-46f0-46bc-b5ca-72e9737c8a44,E-Rank Hunter - Frame,collectible,350,2026-12-11 05:51:46
+c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,55,2026-12-11 05:51:46
+a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,1000,2026-12-11 05:51:46
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,4.43,2026-12-11 05:51:46
+de494d7c-4df4-4695-a189-a28f88a80550,M.Bison - Battle,collectible,43,2026-12-11 05:51:46
+e7c08aaa-eb11-4af2-8d7e-488bb3df87dc,Spring,collectible,10,2026-12-11 05:51:46
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.74,2026-12-11 05:51:46
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.53,2026-12-11 05:51:46
+1e03369f-9703-4790-a441-23c894baf56d,1938 James K. Polk,collectible,1.99,2026-12-11 05:51:46
+eef9e3ab-a2bd-44ef-b10f-bc58be804cbd,On the Way to Work,collectible,38.99,2026-12-11 05:51:46
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.9,2026-12-11 05:51:46
+a738176f-3b62-4024-bcaf-222086173831,MOUSE Season One Movie Poster,collectible,16.69,2026-12-11 05:51:46
+e12e243b-e88f-4622-b0da-599c54385255,ZAP! - Gold,collectible,49.99,2026-12-11 05:51:46
