@@ -1,13 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,449,2026-12-05 02:41:27
-d605b979-df6b-43fb-a3be-9103dbd33baa,Addams Family Portrait,collectible,95,2026-12-05 02:41:27
-27227527-80c8-4345-849e-cb9b72893c82,A Darling Little Block,collectible,70,2026-12-05 02:41:27
-40dd129c-df8b-4d97-89df-98cc9fa00f7d,Creeping DERO (Shadow) - Jermaine Rogers,collectible,59.69,2026-12-05 02:41:27
-7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,8.99,2026-12-05 02:41:27
-9dd117df-348a-4ade-8f7e-19e3f7963f35,Aang - Waterbender,collectible,9.99,2026-12-05 02:41:27
-c97d900d-5334-45b3-ab56-bafc78e56912,Aang - Earthbender,collectible,9.5,2026-12-05 02:41:27
-5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,8.88,2026-12-05 02:41:27
-0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,13.99,2026-12-05 02:41:27
 d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,120,2026-12-05 04:46:27
 a659bbc2-45cd-4f72-9ca2-7e92a245d05f,#97 Joe Madureira Batman,collectible,38,2026-12-05 04:46:27
 5dbf436a-0525-4a8b-b374-89ea8468273b,Dragon Girl - Silver / Gold,collectible,220,2026-12-05 04:46:27
@@ -5257,3 +5248,31 @@ d94e8823-cfbf-4c7d-b322-5a48c1eb9cb3,You Picked the Wrong Fight,collectible,9,20
 01a4872a-2153-495c-a7d5-30011f312180,Is That All You've Got? - Gold,collectible,55,2026-12-12 02:05:50
 c87d68f0-dbcd-4fb9-b472-bb7fd8381046,Brown Horse Ver.,collectible,2.69,2026-12-12 02:05:50
 acb0c77c-daf3-4c65-98ee-71b12e15fe20,I Regret Everything Immediately,collectible,1.09,2026-12-12 02:05:50
+3433ffd5-0721-4346-b556-8ff18d545c27,Mickey Sorcerer's Hat,collectible,93,2026-12-12 03:09:22
+623d2c10-c843-4de5-9beb-2c74cf5460df,Gambit - Trenchcoat Tactician Special Edition,collectible,15,2026-12-12 03:09:22
+ffabb2e2-810d-4f83-91e7-3d6b80c0f194,Thor - Ultimate Animated,collectible,89.66,2026-12-12 03:09:22
+9c1ba3e2-9e84-4987-8704-0044f03f509b,The Spy Who Loved Me - Hungarian Poster,collectible,707,2026-12-12 03:09:22
+d53f3d33-19f8-4ba7-86c2-1309a7470af9,Episode 11 - A Knight Who Defends an Empty Throne,collectible,45,2026-12-12 03:09:22
+110fad2b-cc84-4b56-9009-88e63f5db981,Swamp Thing,collectible,24,2026-12-12 03:09:22
+169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,13.99,2026-12-12 03:09:22
+17e0ad50-e443-46f9-9016-0f79c5753a7a,Kaiju Tokigold,collectible,82.25,2026-12-12 03:09:22
+aa36484b-4931-42fa-a3aa-c91d10981542,J. Jonah Jameson,collectible,199,2026-12-12 03:09:22
+7a892a43-f3b9-4542-ab17-7fd15022899a,Thunderbird,collectible,9,2026-12-12 03:09:22
+181d1fb6-c7e2-4770-a63c-4e8e2f99ae40,Haunted Mansion Plaque,collectible,7.5,2026-12-12 03:09:22
+7320297f-55bf-4f4d-a6c7-3a4f6e74f64c,Emmeline Pankhurst,collectible,15,2026-12-12 03:09:22
+58ce00bf-e599-453d-ab67-146d84e4803c,Colossus - Secret Wars 1985,collectible,30.99,2026-12-12 03:09:22
+ec460953-de8a-4649-8a68-666bb2f2168b,Weakest Hunter - Frame,collectible,5.99,2026-12-12 03:09:22
+c8f99327-18fb-49fd-beff-52874418cf0e,My Toy - Scarlet Bunny,collectible,17,2026-12-12 03:09:22
+958d85ba-bdfb-4013-89b4-5bd4a7a87daf,Guma - Nine Horse,collectible,35,2026-12-12 03:09:22
+c2230b04-6a0d-4cdd-a80b-76585dd36dc0,1938 Zachary Taylor,collectible,2.99,2026-12-12 03:09:22
+6e5f4b19-fb4d-40c3-8338-f470221f3c25,Lumière,collectible,3.33,2026-12-12 03:09:22
+b8e2a2ee-d61b-4500-9700-e29f9bfdee8e,Facehugger,collectible,2.39,2026-12-12 03:09:22
+419fec31-c22c-4860-a896-6342e69f5c2e,Death Trooper Shoulder Pad,collectible,2.59,2026-12-12 03:09:22
+4aba4d27-5637-49de-a78f-9f83d720e14c,Lad 5,collectible,48.88,2026-12-12 03:09:22
+4d5e1d1b-a183-4efc-84bf-1e469d588395,Lad 7,collectible,47,2026-12-12 03:09:22
+f702b265-e685-4c24-8bf4-d89410d1a2f3,Lad 8,collectible,41.5,2026-12-12 03:09:22
+2d5f3693-930f-48f2-8726-773ea236f1c5,Die or Ride,collectible,6.5,2026-12-12 03:09:22
+90dc4c4d-7177-4fde-9bae-a42dc5ff7e5c,Foster,collectible,4,2026-12-12 03:09:22
+01a4872a-2153-495c-a7d5-30011f312180,Is That All You've Got? - Gold,collectible,45,2026-12-12 03:09:22
+e91527e9-b3fa-4517-be7b-15cde4758203,Kickstand - Black,collectible,2,2026-12-12 03:09:22
+298a2e53-760d-4f50-a19a-3e336b2363ea,You Can't Stop Me! - Gold,collectible,35,2026-12-12 03:09:22
