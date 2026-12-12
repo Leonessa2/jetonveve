@@ -1,30 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,120,2026-12-05 04:46:27
-a659bbc2-45cd-4f72-9ca2-7e92a245d05f,#97 Joe Madureira Batman,collectible,38,2026-12-05 04:46:27
-5dbf436a-0525-4a8b-b374-89ea8468273b,Dragon Girl - Silver / Gold,collectible,220,2026-12-05 04:46:27
-39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,14,2026-12-05 04:46:27
-a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,13,2026-12-05 04:46:27
-68b32df0-5f80-4e31-8a4d-d0d5e8b3c436,1:1 Glider - Animated,collectible,38.8,2026-12-05 04:46:27
-756eaebb-f684-4274-9ab1-63e0844d88eb,Moon Knight 2,collectible,19.1,2026-12-05 04:46:27
-e2cb56f8-d2c6-49a5-b152-9dd2a59445af,Black Panther – Animated,collectible,14.8,2026-12-05 04:46:27
-e4508980-6ec1-4337-9535-c18a494c62d7,Harley Quinn - #18 Guillem March,collectible,28,2026-12-05 04:46:27
-3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,49.99,2026-12-05 04:46:27
-94d57d40-8f63-4ac0-9dd8-86b82da93d79,Title IX - Block of 4,collectible,29.99,2026-12-05 04:46:27
-6c2e0c21-ecec-421d-a15c-6e1e18923f67,M.O.D.O.K.,collectible,19.99,2026-12-05 04:46:27
-469768a2-f73d-48d4-aff7-4cc137fd8fb0,Mr. Incredible,collectible,22,2026-12-05 04:46:27
-b149cbb9-24dd-4c75-845b-2a46dcf15767,Mr. BONES - Boxer and Blocker - Ron the Killer,collectible,43,2026-12-05 04:46:27
-4ee17b37-b704-4f89-87d6-c90f8a9598c4,Lad 0,collectible,200,2026-12-05 04:46:27
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,19.95,2026-12-05 04:46:27
-484dde9a-1cf6-441d-afd8-896155686657,AT-AT,collectible,14.3,2026-12-05 04:46:27
-856227a4-716c-4b50-893c-d16a4fc93e33,Night Trooper Exposed - Unleashed,collectible,27.9,2026-12-05 04:46:27
-9dd117df-348a-4ade-8f7e-19e3f7963f35,Aang - Waterbender,collectible,8,2026-12-05 04:46:27
-c97d900d-5334-45b3-ab56-bafc78e56912,Aang - Earthbender,collectible,7.99,2026-12-05 04:46:27
-f702b265-e685-4c24-8bf4-d89410d1a2f3,Lad 8,collectible,58,2026-12-05 04:46:27
-5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,6.99,2026-12-05 04:46:27
-9fb4f37e-1474-4dea-99b9-aa016d8408e6,Adi Granov Main Cover,collectible,3,2026-12-05 04:46:27
-288b12b5-89ed-4fa0-83cd-ec757334d4dc,Record #1 - Frankenstein - Original,collectible,3.08,2026-12-05 04:46:27
-3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,26.5,2026-12-05 04:46:27
-0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,17.77,2026-12-05 04:46:27
 49c0b910-3dea-4425-bc85-4b11618fc3f9,AMC Blue and Beta,collectible,1975,2026-12-05 05:48:55
 c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,419,2026-12-05 05:48:55
 0bfb1239-b03a-4084-bafe-770796eece82,Wolverine - Blue and Yellow suit,collectible,60,2026-12-05 05:48:55
@@ -5317,3 +5291,41 @@ ec0662d8-31d4-4581-a506-5eb500242cc6,Lazy Sunday Afternoon ver. Crystal,collecti
 e91527e9-b3fa-4517-be7b-15cde4758203,Kickstand - Black,collectible,2.29,2026-12-12 04:11:52
 01a4872a-2153-495c-a7d5-30011f312180,Is That All You've Got? - Gold,collectible,40.88,2026-12-12 04:11:52
 acb0c77c-daf3-4c65-98ee-71b12e15fe20,I Regret Everything Immediately,collectible,1.05,2026-12-12 04:11:52
+eb321892-c7da-4d10-a2c8-1f515f4de5a3,Top Loader - Gold,collectible,1000000,2026-12-12 05:15:39
+28906a0f-8d90-41fb-b193-7e619c906ad0,Harley Quinn (Stanley Lau),collectible,29,2026-12-12 05:15:39
+6edf0436-e37c-4e2f-a811-22e5df176765,Edna Mode: Bold! Dramatic! Heroic!,collectible,13.99,2026-12-12 05:15:39
+2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,2.99,2026-12-12 05:15:39
+882fd08e-05c8-44c4-97d1-98f907cd40b7,Buttercup,collectible,19.5,2026-12-12 05:15:39
+e80b2c89-2182-410a-8fea-eb8c330599f2,Jubilee - Dancefloor Detonator,collectible,199.99,2026-12-12 05:15:39
+df39672c-65a7-4146-af25-e5abeac76b0b,Corsica,collectible,13,2026-12-12 05:15:39
+f5d9089b-cfa3-47b4-8408-35289430f64d,A-Rank Essence Stone,collectible,80,2026-12-12 05:15:39
+8854d1aa-b535-4a8d-9a7f-1392b8581136,John F. Walker,collectible,2.19,2026-12-12 05:15:39
+859a587a-35e0-4f7e-a306-fb67aa97e47a,Wayob,collectible,40,2026-12-12 05:15:39
+f4ba3117-9a23-4ab7-b489-2908ccb176c6,Sandman,collectible,15,2026-12-12 05:15:39
+ab837c48-11e4-4fe9-b99a-0fd17f62e599,Death Trooper - SE-14r Blaster,collectible,2.5,2026-12-12 05:15:39
+a5a669d8-75dc-4efd-b313-72d3cfdc0067,Santa on a Snowy Rooftop,collectible,1.2,2026-12-12 05:15:39
+2dbdb7e3-6f49-4210-a050-a6b812e4caad,Aaron,collectible,1.5,2026-12-12 05:15:39
+64cf903a-bdb0-4bcd-8d1d-f18f362afecd,Darth Vader Samurai - Eyes of the Empire,collectible,19,2026-12-12 05:15:39
+92aa9444-e4f7-4961-b815-eef04b1313a8,VeVe Christmas Tree - Gold,collectible,1.98,2026-12-12 05:15:39
+d8bddc0c-fec2-44e0-a90c-1dde60918fff,Lad 1,collectible,71.16,2026-12-12 05:15:39
+7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,88.88,2026-12-12 05:15:39
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,3,2026-12-12 05:15:39
+91dda20b-2f0d-4010-a9c3-7ccbb3830d31,You Saw Nothing,collectible,44,2026-12-12 05:15:39
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3,2026-12-12 05:15:39
+9968a51e-c7ba-4b11-ace9-4ab3f1e7410c,1938 Andrew Jackson,collectible,1.15,2026-12-12 05:15:39
+72f4f672-c6a5-40f6-b3a5-9a369dd25dee,1938 Andrew Johnson,collectible,1.9,2026-12-12 05:15:39
+438829a3-1ddf-43ef-a849-d05292e7937f,Night Trooper - Marching,collectible,2.2,2026-12-12 05:15:39
+462fc423-9563-415e-aa1c-77c19f7a0650,Shadow Trooper - Running,collectible,2.1,2026-12-12 05:15:39
+235b8120-4c54-4b9c-afa5-414af205002a,Happy New Year! 2026 - Tier 5,collectible,1.65,2026-12-12 05:15:39
+d94e8823-cfbf-4c7d-b322-5a48c1eb9cb3,You Picked the Wrong Fight,collectible,12,2026-12-12 05:15:39
+2b165606-c201-4f80-b10f-b0d7e7d49908,Crimson Trooper - Running,collectible,1.9,2026-12-12 05:15:39
+f6717b76-db8d-48af-bffd-d7016ac4a83d,C-Rank Essence Stone,collectible,1.5,2026-12-12 05:15:39
+3a3f2167-ba4a-4b93-a98b-c45613c3ace4,Draal,collectible,3.3,2026-12-12 05:15:39
+6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,10,2026-12-12 05:15:39
+81a71914-a1f3-4138-bfb5-bc41c020475f,Shield Generator,collectible,1.8,2026-12-12 05:15:39
+acb0c77c-daf3-4c65-98ee-71b12e15fe20,I Regret Everything Immediately,collectible,1.09,2026-12-12 05:15:39
+da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,24.5,2026-12-12 05:15:39
+90fa092d-3660-45ef-b29c-48593766bbc8,I'm Just Getting Started,collectible,1,2026-12-12 05:15:39
+6942f9ef-e20d-4409-8265-8303c1b3bc72,Viva Las Vegas,collectible,1.66,2026-12-12 05:15:39
+298a2e53-760d-4f50-a19a-3e336b2363ea,You Can't Stop Me! - Gold,collectible,32,2026-12-12 05:15:39
+3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1.08,2026-12-12 05:15:39
