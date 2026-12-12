@@ -1,29 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-49c0b910-3dea-4425-bc85-4b11618fc3f9,AMC Blue and Beta,collectible,1975,2026-12-05 05:48:55
-c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,419,2026-12-05 05:48:55
-0bfb1239-b03a-4084-bafe-770796eece82,Wolverine - Blue and Yellow suit,collectible,60,2026-12-05 05:48:55
-806c58f2-0af1-4ebe-860d-a41d6cc4c13d,Time of Your Life,collectible,100,2026-12-05 05:48:55
-39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,13.95,2026-12-05 05:48:55
-2a1fe986-121b-48ab-bd64-1122192a0f31,Ahsoka Tano,collectible,28.95,2026-12-05 05:48:55
-7a736163-6ff5-446d-9a74-c73fa1959e2c,Dragon Girl - Gold,collectible,62.95,2026-12-05 05:48:55
-03fe42ae-a098-4215-b3e1-a014aabddadf,Venom,collectible,124.49,2026-12-05 05:48:55
-a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,12.95,2026-12-05 05:48:55
-79070efd-447e-4e64-9060-e92e30e8a048,Spider-Man,collectible,8.5,2026-12-05 05:48:55
-b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,3.15,2026-12-05 05:48:55
-d920d7d1-8fb4-4f36-b291-e85b09ecebf6,Amazing Nighttime Spectacular,collectible,55,2026-12-05 05:48:55
-f5a393e0-13d2-40a3-8c6f-075709139d24,Daisy Duck,collectible,6.7,2026-12-05 05:48:55
-fe54f61c-cb18-4d85-bd0f-cb9305e4c463,Iron Man - Marvel Metallic Red,collectible,99,2026-12-05 05:48:55
-bb531903-13ab-4806-98c8-fb2b8847e398,1840 Penny Black QB used,collectible,9,2026-12-05 05:48:55
-6c2e0c21-ecec-421d-a15c-6e1e18923f67,M.O.D.O.K.,collectible,14.99,2026-12-05 05:48:55
-b7ea3a29-17e1-47cb-a6ca-2ec419165e3c,“it’s a small world”,collectible,15,2026-12-05 05:48:55
-b33280f4-4d16-49ed-9787-581eee052e2f,Astro,collectible,8,2026-12-05 05:48:55
-b9e782f0-2edd-425f-853f-087ba24e00bc,Gasgano’s Podracer Base,collectible,99,2026-12-05 05:48:55
-6b35e0b7-ade2-41a9-b3fc-bb2182fac771,Carl Fredricksen,collectible,9.99,2026-12-05 05:48:55
-7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,9.95,2026-12-05 05:48:55
-c2e7b8c5-156c-4ed0-9e3a-ad36a86fdfab,Snow White and The Evil Queen,collectible,19.88,2026-12-05 05:48:55
-c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,61.85,2026-12-05 05:48:55
-5c16a772-be12-47f9-ab8a-c9ce025919e1,Aang - Firebender,collectible,7,2026-12-05 05:48:55
-0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,3.1,2026-12-05 05:48:55
 eabb573e-ec85-429a-9616-aec7e282f167,Rabbid Patrol,collectible,58600,2026-12-05 06:51:07
 92398d20-9cf9-4e36-a40e-b5beec443728,Lunar New Year: Snake - Pane of 20,collectible,550,2026-12-05 06:51:07
 5fd09e1f-58f8-467f-9e78-d64f6e3a69b9,R2-D2,collectible,120,2026-12-05 06:51:07
@@ -5329,3 +5304,19 @@ da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible
 6942f9ef-e20d-4409-8265-8303c1b3bc72,Viva Las Vegas,collectible,1.66,2026-12-12 05:15:39
 298a2e53-760d-4f50-a19a-3e336b2363ea,You Can't Stop Me! - Gold,collectible,32,2026-12-12 05:15:39
 3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1.08,2026-12-12 05:15:39
+e7735bff-6de9-45b5-8b33-98a2816ccaf3,CHOICES (Ultraviolet),collectible,14500,2026-12-12 06:19:40
+fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,43.9,2026-12-12 06:19:40
+9c03916b-f57c-43d8-a0b0-7f7dbbbf73d9,Tian Zun Huang Yin,collectible,131.01,2026-12-12 06:19:40
+7010ff0b-16e0-4dc6-a2d7-f969e78c5176,Year of the Tiger,collectible,1.7,2026-12-12 06:19:40
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.99,2026-12-12 06:19:40
+d0b2f4f9-b7e3-445c-9fa5-3c5750564912,1840 Two Penny Blue RJ,collectible,1.55,2026-12-12 06:19:40
+55b3451d-c845-4c98-80b8-28d92c5f8231,1938 Martin Van Buren,collectible,1.92,2026-12-12 06:19:40
+30c99f6d-b603-47d4-a30b-626c9baa0ae2,1938 James Buchanan,collectible,1,2026-12-12 06:19:40
+aa9f9161-b0f9-4203-8694-023ac4feef54,The Sealed Thought of Greed,collectible,8.49,2026-12-12 06:19:40
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3.28,2026-12-12 06:19:40
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.25,2026-12-12 06:19:40
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,2.99,2026-12-12 06:19:40
+877e13bd-423c-4244-b78e-b0a39eeb1df1,Pearlic,collectible,11.99,2026-12-12 06:19:40
+2d968b07-1cde-4d52-8322-d35999fa4647,Mint Horse Ver.,collectible,25,2026-12-12 06:19:40
+07923c5b-a878-483f-a408-2b203b5ff21e,I Regret Everything Immediately - Gold,collectible,25,2026-12-12 06:19:40
+acb0c77c-daf3-4c65-98ee-71b12e15fe20,I Regret Everything Immediately,collectible,1,2026-12-12 06:19:40
