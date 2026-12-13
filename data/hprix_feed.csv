@@ -1,20 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-fde25c18-f029-423b-a295-07de8a210cf9,1:1 Ecto-1 Static,collectible,19,2026-12-06 11:36:30
-a9ae0af3-8c76-45eb-9ef0-cd314ebc4e20,Carnage,collectible,47,2026-12-06 11:36:30
-c74cbe94-dd42-4aa4-99db-6555e5ecc21e,Channel 6 Van,collectible,13,2026-12-06 11:36:30
-ede59e0d-dec5-4dd0-b678-59cda9d65c90,KFC Colonel Sanders - NYCC 24 Edition,collectible,70,2026-12-06 11:36:30
-3164f5e3-044d-477d-8022-0a99dead294d,Leonardo - Classic,collectible,10.7,2026-12-06 11:36:30
-930d65c5-68db-4833-b585-ea9d47b26521,Fat Tony,collectible,5.99,2026-12-06 11:36:30
-7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,205.02,2026-12-06 11:36:30
-b7af07ae-716b-4c4c-b13a-1b3c55b00cf2,Hear More Evil Monkey - Original,collectible,14.72,2026-12-06 11:36:30
-7aeb6394-97db-4268-85ac-7f2cc504687e,With Love and Kisses,collectible,1.99,2026-12-06 11:36:30
-8686b5d4-4c26-42c8-8c79-0963c81754b0,Hear More Evil Monkey - Yellow & Red,collectible,17.58,2026-12-06 11:36:30
-3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,29,2026-12-06 11:36:30
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,6.35,2026-12-06 11:36:30
-2e4e01f7-bf0e-4952-af03-153d14f54ab7,Simon Prades Variant,collectible,5,2026-12-06 11:36:30
-2bfd9dbb-ac7a-4b5e-8dd7-651694dcba17,Dynamite Edition - Homelander Poster,collectible,39.5,2026-12-06 11:36:30
-abd3b4bf-1f93-4fe8-a3f5-721d47dbc331,Biz Wiz,collectible,3,2026-12-06 11:36:30
-a6df862b-5cb3-4014-a6c8-0f7352bd5c24,Finn McWiggles,collectible,2.99,2026-12-06 11:36:30
 68b32df0-5f80-4e31-8a4d-d0d5e8b3c436,1:1 Glider - Animated,collectible,33,2026-12-06 13:43:32
 99cf71f8-8c8b-4782-8b32-b5c55919a939,Classics Forever Souvenir Sheet,collectible,48.95,2026-12-06 13:43:32
 1b80b8da-dcdd-499e-af5b-0a91308d58e2,1860 George Washington (originally 90 cents),collectible,30.4,2026-12-06 13:43:32
@@ -5350,3 +5334,31 @@ a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,999,
 86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,4,2026-12-13 11:23:30
 acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4,2026-12-13 11:23:30
 e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,2,2026-12-13 11:23:30
+5a00c7ae-ce58-4b8e-91e4-62af4baac6e8,Pizza Planet Truck,collectible,37,2026-12-13 12:33:29
+a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,16.99,2026-12-13 12:33:29
+4038f22d-a3a7-4fd2-b59f-ca57fbe81668,Labbit Ornament,collectible,70,2026-12-13 12:33:29
+fed9ccc0-1d4b-4403-8bfd-2c98838a5a52,Murciélago LP670-4 SV Bianco Isis,collectible,59,2026-12-13 12:33:29
+4f992ee1-d183-485d-a9c9-00695bc727de,Jim Lee Batman V3,collectible,3.5,2026-12-13 12:33:29
+922fc0ba-2b30-4fcf-87e5-82c63f54748d,Deadpool,collectible,2.99,2026-12-13 12:33:29
+3380b39e-a974-4f27-89c3-12dc6995fbee,Planet Hulk,collectible,20.8,2026-12-13 12:33:29
+95ab4dde-1a76-433c-a655-980a1e33156d,Headspace Devil - Luke Chueh x Munkyking,collectible,31.5,2026-12-13 12:33:29
+ad62bc36-b967-40cb-8b10-5dd30054dd4e,Russell,collectible,25,2026-12-13 12:33:29
+ba623eaa-2499-424b-8a36-3750ae2e509b,Beast,collectible,9.9,2026-12-13 12:33:29
+bda03b90-7740-4ec4-b011-9e6a7a971d60,Deadpool’s Chimichanga Truck,collectible,4,2026-12-13 12:33:29
+6b35e0b7-ade2-41a9-b3fc-bb2182fac771,Carl Fredricksen,collectible,11.98,2026-12-13 12:33:29
+26734b47-2b6e-42d0-8eac-63ab25d98ac7,Bi Yan Yin Rong,collectible,12,2026-12-13 12:33:29
+c62142c0-cf6b-4d96-92dd-ad0140ab0a41,Miles Morales,collectible,6,2026-12-13 12:33:29
+4a1211b1-0144-4827-8014-2120901a5b91,Bigfoot,collectible,2.1,2026-12-13 12:33:29
+a5fcf837-0263-44f1-bf85-69453bba219f,Super Armor Hiro,collectible,7.85,2026-12-13 12:33:29
+cffaa062-70bf-4ba7-9faa-f54027a8e3d2,Shredder - Boasting,collectible,6.68,2026-12-13 12:33:29
+938f16bd-3671-4422-b7f2-2e724d3480c9,Hawkeye,collectible,5,2026-12-13 12:33:29
+ebd9b520-2cce-4264-ae80-9be777aba80a,Luna,collectible,14.99,2026-12-13 12:33:29
+6f5d6b03-da4c-4121-9024-74221436f214,Shadow Trooper - Crouching,collectible,20,2026-12-13 12:33:29
+a35a6323-40ba-4c70-b65c-99c166f6c507,Dog,collectible,6.99,2026-12-13 12:33:29
+4b64b4f1-66db-4c8e-a003-b8e9e9e823cc,1938 William Henry Harrison,collectible,1.49,2026-12-13 12:33:29
+b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,13.45,2026-12-13 12:33:29
+db32e4a3-e1c7-4f3f-a2c5-ae54ed27c637,1938 Rutherford B. Hayes,collectible,2.62,2026-12-13 12:33:29
+ce2588f1-3e1f-4f82-bd4b-e86b40faa8a0,Monovader - Vinyl Menace,collectible,16.5,2026-12-13 12:33:29
+0045f367-893e-4828-b52e-0a05427076e1,CIARA ver. Painting Completed,collectible,4.5,2026-12-13 12:33:29
+c8f0ded7-7052-4e35-be76-cb7353ad924b,Monovader - Chrome,collectible,3.5,2026-12-13 12:33:29
+aeefbf50-3d0b-47cb-accb-86128d4398ed,DLT-19D Heavy Blaster,collectible,5,2026-12-13 12:33:29
