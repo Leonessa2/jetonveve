@@ -1,76 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,32.95,2026-12-07 22:37:25
-30a9f14d-f5ef-4047-bf97-c2b047190f83,1:6 DeLorean Time Machine - Interactive,collectible,5.99,2026-12-07 22:37:25
-db25d35f-7378-4c88-9d15-71ab97d25c09,The Rancor,collectible,115,2026-12-07 22:37:25
-ffabb2e2-810d-4f83-91e7-3d6b80c0f194,Thor - Ultimate Animated,collectible,119,2026-12-07 22:37:25
-95ea8d6d-886d-4c3c-b171-82d23310d2bf,Woody: Hey Howdy Hey!,collectible,8,2026-12-07 22:37:25
-5547f67d-9450-41c7-b9d2-6c2400f25e50,Jabba the Hutt,collectible,19.99,2026-12-07 22:37:25
-2e35addb-4f9c-4011-be50-aa850270d5f4,Miura - Verde Miura,collectible,789,2026-12-07 22:37:25
-025f038e-f202-4ba9-b64a-aff9ccaf30f2,Maserati MC12 - Victory Blue,collectible,196,2026-12-07 22:37:25
-f24a2d80-0214-46ab-9662-0c6e7b69521d,The House from Up: Adventure Is Out There!,collectible,9,2026-12-07 22:37:25
-3f233a1f-fe67-4d15-b796-f60845ee3d35,Lightning McQueen: Ka-chow!,collectible,7,2026-12-07 22:37:25
-0183c5a4-0480-4d6b-a9db-7e1228124f50,Po,collectible,18,2026-12-07 22:37:25
-bc50774d-b923-4a5c-8e5d-f25608e1e80e,Batgirl,collectible,5,2026-12-07 22:37:25
-52c66175-587f-4df5-92ea-23dd07836d65,Maui,collectible,34.13,2026-12-07 22:37:25
-47dd2556-6be7-4572-a234-453b667cfc8d,Wonder Woman,collectible,4.3,2026-12-07 22:37:25
-a68f4b72-a24f-460f-b702-cee4cc6ebdf3,The Nightwatch,collectible,40,2026-12-07 22:37:25
-8c607c16-1fef-4953-8eba-d0c37b744dc6,Diablo - Yellow,collectible,25,2026-12-07 22:37:25
-9c67d52d-1f05-4a9a-abb7-dfb390da50bc,Scout Trooper,collectible,24.99,2026-12-07 22:37:25
-dc04b2f6-c77b-4997-845d-2a0107c83f21,Gambit - Kinetic Combat Master,collectible,11,2026-12-07 22:37:25
-31e89ed2-c694-41cb-944d-e0636dece312,Belle,collectible,19.99,2026-12-07 22:37:25
-d96c6595-4e49-4055-af0e-50c21356fc94,Lions United,collectible,4,2026-12-07 22:37:25
-57c94f74-1d3c-4bc1-944b-8c5f95634c36,Aladdin,collectible,15.12,2026-12-07 22:37:25
-de9e5e5c-5e00-4db1-be89-69281e8907ae,Peter Pan,collectible,21.27,2026-12-07 22:37:25
-3065cf80-b9c7-4fad-bfe4-5e724baad39f,Faline,collectible,222,2026-12-07 22:37:25
-f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,34.5,2026-12-07 22:37:25
-48d02f31-a339-4cdf-b28d-b5d94cfac577,Beast,collectible,22.99,2026-12-07 22:37:25
-40a5cbc7-3fc7-4441-8b27-96238e7b6310,JISOO Gold/Silver,collectible,72.5,2026-12-07 22:37:25
-83049796-892b-4044-9bbd-667124d07f37,Joy,collectible,10,2026-12-07 22:37:25
-a74f1cdf-2a37-41a5-adeb-ac975ac647b1,Soul Stone,collectible,1.29,2026-12-07 22:37:25
-bda03b90-7740-4ec4-b011-9e6a7a971d60,Deadpool’s Chimichanga Truck,collectible,3.49,2026-12-07 22:37:25
-885c33eb-4869-412b-9015-56039e798c14,IG-11,collectible,96,2026-12-07 22:37:25
-3b60ba90-2786-4fb0-8e59-372423540fe3,Eternal Winter,collectible,18.28,2026-12-07 22:37:25
-f91fbba9-e5f3-4d7d-93b4-91efacbc0b27,Spider-Man 2099 - Genetic Awakening,collectible,8,2026-12-07 22:37:25
-c3c9cf87-6d65-4ad6-8e95-0a32b7bcd9e9,Thanos Copter,collectible,9.95,2026-12-07 22:37:25
-e987d51b-8d5a-4e6e-9ef7-f46d61e0a653,Mjolnir - Thor: Ragnarok,collectible,9.99,2026-12-07 22:37:25
-30b76918-6d75-4985-bd81-70cbf79f9d2a,VeVe Christmas Tree - Diamond,collectible,42,2026-12-07 22:37:25
-de494d7c-4df4-4695-a189-a28f88a80550,M.Bison - Battle,collectible,79,2026-12-07 22:37:25
-9d9643bc-a33f-4a4b-a397-7162e4cff142,Nijiko,collectible,19.99,2026-12-07 22:37:25
-1d71f5c0-ad88-4e70-82b8-cc6be0948f25,VeVe Heart Logo - Black,collectible,3.3,2026-12-07 22:37:25
-05bfaa01-9847-43e5-82ee-8c7999c26aa7,IG-11 - Protector,collectible,6.2,2026-12-07 22:37:25
-d2f007b7-bbd9-45a8-a085-7cb1e5edef9a,Cogsworth,collectible,20,2026-12-07 22:37:25
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,5.99,2026-12-07 22:37:25
-0e0105bd-0e17-4687-9892-9f8d8a0166d9,Trixie,collectible,16.36,2026-12-07 22:37:25
-5c4c9abf-3fd5-4ddd-85fa-2b02fbe8dfdb,Spider-Mobile,collectible,8,2026-12-07 22:37:25
-6185c05a-15a0-4df0-9b93-17cbd50bca97,Sabochan,collectible,8.99,2026-12-07 22:37:25
-ec4e975f-3e4a-4d17-a899-5f5fe5099a33,Faline’s Base,collectible,111,2026-12-07 22:37:25
-d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,49,2026-12-07 22:37:25
-8f9bdba2-d900-41fc-bd7c-f79180e00669,Mos Espa Grand Arena,collectible,24.99,2026-12-07 22:37:25
-7d5a5b43-759e-4052-83dc-905b01533d55,Kitty,collectible,15.38,2026-12-07 22:37:25
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,7.99,2026-12-07 22:37:25
-af618dbe-21ce-4e23-8610-82f447448bf7,Camera Rolling,collectible,17.99,2026-12-07 22:37:25
-8c33d824-cf0e-4db8-848e-9231be25c2e3,Death Trooper E-11D - Running,collectible,2.99,2026-12-07 22:37:25
-ac5bc2af-f67d-46da-bac1-1b404a3dd6d1,H.I.M.,collectible,19.99,2026-12-07 22:37:25
-13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,17.99,2026-12-07 22:37:25
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.92,2026-12-07 22:37:25
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,2.85,2026-12-07 22:37:25
-885d2aab-8a0c-4c32-924a-51323518866e,Mai Mai,collectible,11,2026-12-07 22:37:25
-bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,2.7,2026-12-07 22:37:25
-6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,11.64,2026-12-07 22:37:25
-142c46d4-4a35-4754-a7e8-d2b014006593,Dan of Liberty,collectible,2.59,2026-12-07 22:37:25
-d031f29a-3b9f-4316-b78f-36ba56192bc3,Happy Lunar New Year! - White,collectible,1.29,2026-12-07 22:37:25
-3c3a194e-bbeb-431d-9b34-09d2f4ce632c,Cherry Bomb,collectible,4.5,2026-12-07 22:37:25
-be788d66-d29a-4d20-bd8c-65a1cbc7e1e1,Bubbly,collectible,4.5,2026-12-07 22:37:25
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,2.49,2026-12-07 22:37:25
-956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,2.19,2026-12-07 22:37:25
-e075643b-0f54-43dc-b020-755db00e1b3f,Strobe Light Machine,collectible,1.56,2026-12-07 22:37:25
-cf3f2223-ece8-4b79-8970-8fca656ea481,Smoke Machine,collectible,1.55,2026-12-07 22:37:25
-5a83120d-b4c0-4982-85d7-3046dd7d5f4f,Rain,collectible,1.05,2026-12-07 22:37:25
-4b4eab24-05e9-4401-9591-42c33c8c2cdc,Top Loader - Clear,collectible,1.48,2026-12-07 22:37:25
-d8274b8f-cef0-4e60-989e-795e9644d3ca,Welcome to Vegas,collectible,1.75,2026-12-07 22:37:25
-ef7162f6-67c6-46ed-a8c3-95ba5c61e999,The Organization (3 of 4),collectible,26,2026-12-07 22:37:25
-25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,1.22,2026-12-07 22:37:25
-6942f9ef-e20d-4409-8265-8303c1b3bc72,Viva Las Vegas,collectible,1.15,2026-12-07 22:37:25
 370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,32.89,2026-12-07 23:40:50
 606b52d3-4562-4e3f-b217-e1b60efd6f7d,Chip n’ Dale,collectible,52.89,2026-12-07 23:40:50
 30a9f14d-f5ef-4047-bf97-c2b047190f83,1:6 DeLorean Time Machine - Interactive,collectible,5.4,2026-12-07 23:40:50
@@ -5511,3 +5439,32 @@ d1b6ffd3-6013-48be-8f82-06eb4519a4b2,Petunia,collectible,4,2026-12-14 21:46:12
 53d46f81-5fea-49eb-880c-307ab7ab2be0,NIGHT SHIFT,collectible,12.99,2026-12-14 21:46:12
 379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,3,2026-12-14 21:46:12
 375e383d-9421-43dc-a1de-19703274118f,Snow - Dark,collectible,19.99,2026-12-14 21:46:12
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,360,2026-12-14 22:50:00
+ce1d4fe9-0b3d-463b-a620-942699a650b5,Franken Fat - Gold/Silver,collectible,2222,2026-12-14 22:50:00
+fde25c18-f029-423b-a295-07de8a210cf9,1:1 Ecto-1 Static,collectible,13.999,2026-12-14 22:50:00
+eab7f4a3-ca72-4787-8e07-132180df423a,Power Orb,collectible,77.9,2026-12-14 22:50:00
+24a2244f-2c0c-40f4-9294-b68fd45acdd7,Mr. DNA,collectible,50,2026-12-14 22:50:00
+f642c3f2-965c-4380-8c7f-8e063c25390d,Thor - God of Thunder,collectible,5,2026-12-14 22:50:00
+3cb65b13-935b-465c-b293-828d73cfae4d,“It’s Time To Play” Poster,collectible,25.52,2026-12-14 22:50:00
+31e89ed2-c694-41cb-944d-e0636dece312,Belle,collectible,24.95,2026-12-14 22:50:00
+8c607c16-1fef-4953-8eba-d0c37b744dc6,Diablo - Yellow,collectible,23,2026-12-14 22:50:00
+95c53921-2159-41e8-964d-7b3c7caacd67,Emily Will Leave You in Stitches,collectible,14.99,2026-12-14 22:50:00
+8214e72e-ef1a-449a-97a9-61abfd39f600,One Small Step - 2025 HK DCon Edition Poster,collectible,275,2026-12-14 22:50:00
+3fc07801-dfee-4865-b7a5-3a7f372e77ec,Galactus and Silver Surfer,collectible,49,2026-12-14 22:50:00
+3a8b9d03-9712-4548-ad3b-2364f7ce2a96,‍Mimban Trooper Helmet,collectible,14.41,2026-12-14 22:50:00
+de85c78a-221a-4705-825b-b43ba2031a55,Storm Venomized,collectible,9.99,2026-12-14 22:50:00
+90c5b82b-983f-4417-be09-2c6edd456898,Dark Robin #3,collectible,7.5,2026-12-14 22:50:00
+0a3541a1-dcf7-459f-9850-5569e91eb96d,Maleficent: Vintage Metal Poster,collectible,14.99,2026-12-14 22:50:00
+87efbeeb-f445-4619-8441-e15dd127e875,Foot Soldier - Awaiting Orders Special Edition,collectible,175,2026-12-14 22:50:00
+1a5043f9-62e3-4c12-896d-8fb46ddc6362,Dark Robin #2,collectible,7.89,2026-12-14 22:50:00
+a64718ec-55c2-42f7-a21d-40d732b22236,Mach 5,collectible,14,2026-12-14 22:50:00
+12786e8c-7cd5-4739-8917-9b93e08842b1,Rewind Collective - Flag,collectible,7,2026-12-14 22:50:00
+d6ea47b8-091b-4355-8ff1-a076eb34b8af,Nina Palomba - Howdy Hub,collectible,13.25,2026-12-14 22:50:00
+2d7523a7-e420-448f-acb4-31953c2fe2ea,GHOST,collectible,109.5,2026-12-14 22:50:00
+2f46aeee-bc4c-4500-b115-454d338dbef4,VEVE SYNC,collectible,79.87,2026-12-14 22:50:00
+6f5d6b03-da4c-4121-9024-74221436f214,Shadow Trooper - Crouching,collectible,12.12,2026-12-14 22:50:00
+30c99f6d-b603-47d4-a30b-626c9baa0ae2,1938 James Buchanan,collectible,1.7,2026-12-14 22:50:00
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.5,2026-12-14 22:50:00
+0cb4b46d-a028-4de7-99cd-475145ae10b1,Views of Our Planets - Venus,collectible,1.75,2026-12-14 22:50:00
+8277a9dd-6d14-4e5a-931f-fefb9b121661,BLACK VOLT,collectible,9,2026-12-14 22:50:00
+ee2cc7c4-19c2-4b7f-818c-ed5e3c2d8713,Don’t Use Me as a Prop! (6 of 7),collectible,39.99,2026-12-14 22:50:00
