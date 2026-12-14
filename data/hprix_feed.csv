@@ -1,24 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,34.98,2026-12-07 15:05:03
-7f046b6a-22f0-43c7-901c-1544c39661f9,Lady Rainicorn,collectible,89,2026-12-07 15:05:03
-426396ef-3b30-4c84-aa70-06e932ddde6c,Finn Mertens,collectible,19.99,2026-12-07 15:05:03
-05df9412-ca87-4492-8454-81f73a88c171,MOTOMICHI - Eyes,collectible,9.8,2026-12-07 15:05:03
-0595e315-f9cc-4675-8e9e-cf9d127663a3,Spider-Woman,collectible,4.95,2026-12-07 15:05:03
-62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,350,2026-12-07 15:05:03
-262ca5c3-d806-421d-aa0a-05207e5ea59c,Donatello - IncogNinja,collectible,36.95,2026-12-07 15:05:03
-f578773f-012f-48b5-9156-117545e39739,Black Widow Nesting Doll,collectible,18,2026-12-07 15:05:03
-ab837c48-11e4-4fe9-b99a-0fd17f62e599,Death Trooper - SE-14r Blaster,collectible,1.5,2026-12-07 15:05:03
-0608c4c0-27aa-4b04-ab6f-9fa52bcd0a9f,Coca-Cola Neon Sign - Thirst Quenching,collectible,12,2026-12-07 15:05:03
-55297ef7-e914-4b49-ad89-3ace93941bc6,Die or Ride - Black and White,collectible,229,2026-12-07 15:05:03
-3a3f2167-ba4a-4b93-a98b-c45613c3ace4,Draal,collectible,4.4,2026-12-07 15:05:03
-d324d199-8532-4449-b67b-fdad373da71a,Stormtrooper - Running,collectible,2.2,2026-12-07 15:05:03
-b07a5ea1-421a-44ea-b0cf-1236e057a0d3,The Jellyfish Jaunte,collectible,10,2026-12-07 15:05:03
-8c448663-6552-41cf-8490-1a8c073c38bb,Confetti Machine,collectible,1.89,2026-12-07 15:05:03
-cf3f2223-ece8-4b79-8970-8fca656ea481,Smoke Machine,collectible,1.89,2026-12-07 15:05:03
-f57e1a2b-be41-4007-8d67-7fac23b39b70,Pyro Machine,collectible,1.89,2026-12-07 15:05:03
-b87927b2-6ad2-43ee-ae88-cfd7a2668e15,Bubble Machine,collectible,1.79,2026-12-07 15:05:03
-aee6fb37-95fe-4573-bc42-3e45d46cb950,Vermillion,collectible,1.7,2026-12-07 15:05:03
-21cee7f5-45bf-4a4c-91ae-1dac1bdafa9b,Low Fidelity Original,collectible,2.65,2026-12-07 15:05:03
 e0495ead-2c5a-4c54-9315-6bd01c383d07,P Glow,collectible,220000,2026-12-07 16:07:25
 d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,143,2026-12-07 16:07:25
 370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,34.95,2026-12-07 16:07:25
@@ -5524,3 +5504,32 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,29,2026-12-14 14:16:10
 d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,9.23,2026-12-14 14:16:10
 07923c5b-a878-483f-a408-2b203b5ff21e,I Regret Everything Immediately - Gold,collectible,30,2026-12-14 14:16:10
+77648516-37a8-4cd8-87f4-d0ea832ddb49,Bubbles,collectible,4000,2026-12-14 15:19:43
+9954145f-e85c-462e-b84b-2b50a3e3fbe9,Elsa,collectible,59.99,2026-12-14 15:19:43
+6d8ffc87-c8c7-4d76-8a21-144dcd199a8f,Bad Robot,collectible,1800,2026-12-14 15:19:43
+768e3b9d-2b74-420e-be62-2a375fbd911f,Crowd Favorite,collectible,38,2026-12-14 15:19:43
+169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,13.5,2026-12-14 15:19:43
+ae7c2332-5623-4e84-a8c8-cf14b37bedcc,Ghost-Spider,collectible,12.99,2026-12-14 15:19:43
+8cd80eee-73a2-4ccc-b28b-5b959ef16bd4,Beacon of Kahless,collectible,129,2026-12-14 15:19:43
+399c64b6-d3f0-41ea-9abb-01c59db3d6c6,Katara - The Painted Lady,collectible,79.99,2026-12-14 15:19:43
+7a477b7c-2c2c-49d0-9ed2-755d34df01a8,The Golden P.O. B.O.Y.,collectible,59,2026-12-14 15:19:43
+87efbeeb-f445-4619-8441-e15dd127e875,Foot Soldier - Awaiting Orders Special Edition,collectible,169,2026-12-14 15:19:43
+c2d3f7bb-6897-4a65-b39d-144bbf0ea848,Sung Jinwoo - Aerial Strike,collectible,5.65,2026-12-14 15:19:43
+4efd8e98-10b5-4fc9-a8e5-6e622523e930,Bill Sienkiewicz Original Main Cover,collectible,3.55,2026-12-14 15:19:43
+868fe1f8-cc4a-421a-877c-198bd0262274,Darth Vader Samurai - Crimson Descent,collectible,12.48,2026-12-14 15:19:43
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,45.55,2026-12-14 15:19:43
+ec73d8b6-6012-4460-bbb6-91879c2f9800,Donatello - Astro-Suit,collectible,45.55,2026-12-14 15:19:43
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,5.55,2026-12-14 15:19:43
+04d8f4a0-3ade-4646-9b7e-3470c934e5f2,Peeking Through the Coral,collectible,4.88,2026-12-14 15:19:43
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.99,2026-12-14 15:19:43
+90acdef7-6742-4068-a248-e2263cb07fa9,Lad 4,collectible,41.5,2026-12-14 15:19:43
+4aba4d27-5637-49de-a78f-9f83d720e14c,Lad 5,collectible,41.5,2026-12-14 15:19:43
+13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,14.99,2026-12-14 15:19:43
+f2d30a0b-0bf0-4469-ba36-f35861ba869b,Lad 2,collectible,40,2026-12-14 15:19:43
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4.19,2026-12-14 15:19:43
+6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,11.11,2026-12-14 15:19:43
+877e13bd-423c-4244-b78e-b0a39eeb1df1,Pearlic,collectible,9.99,2026-12-14 15:19:43
+eef9e3ab-a2bd-44ef-b10f-bc58be804cbd,On the Way to Work,collectible,28.27,2026-12-14 15:19:43
+5e4f8a69-f7c3-4060-8eb8-7b34540a36ce,Wendy’s Gift Box,collectible,4.65,2026-12-14 15:19:43
+ec00071b-05f6-4fbd-9b35-cbcbfb88c996,Mr. V,collectible,2.5,2026-12-14 15:19:43
+298a2e53-760d-4f50-a19a-3e336b2363ea,You Can't Stop Me! - Gold,collectible,31.92,2026-12-14 15:19:43
