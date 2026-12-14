@@ -1,15 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,37,2026-12-07 07:43:14
-169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,45,2026-12-07 07:43:14
-41247f91-ce79-4eb3-86c5-17a03d01169a,Boo The Cat - Haunted Edition - Mike Egan,collectible,195,2026-12-07 07:43:14
-1f7f450e-d3af-451c-978b-158aad824e9d,Storm – Mistress of the Elements,collectible,3,2026-12-07 07:43:14
-dbed7372-f79d-4638-a180-1da2e36195f4,Alice,collectible,13,2026-12-07 07:43:14
-5c6a7271-9748-42a7-a5ba-77b1d21945bf,Mad Hatter,collectible,10,2026-12-07 07:43:14
-2bb6e309-e375-44b0-a4a7-8bdf5610ae5b,Snow Much Fun,collectible,14.99,2026-12-07 07:43:14
-b7af07ae-716b-4c4c-b13a-1b3c55b00cf2,Hear More Evil Monkey - Original,collectible,8.99,2026-12-07 07:43:14
-b9e782f0-2edd-425f-853f-087ba24e00bc,Gasgano’s Podracer Base,collectible,24,2026-12-07 07:43:14
-1f38428a-ddfd-4849-99fd-05f411a4cf32,Viva Las Vegas - Special Edition,collectible,60,2026-12-07 07:43:14
-5bba54d8-761e-445e-9976-c28f22ed0ea1,Welcome to Vegas - Special Edition,collectible,59,2026-12-07 07:43:14
 370fff46-9ed2-402c-a981-955b3b0202e1,Donald Duck and Daisy Duck,collectible,34.98,2026-12-07 08:44:50
 d9892b14-8126-4b26-901d-a978d6eb5be8,T. rex Animated 2,collectible,36.95,2026-12-07 08:44:50
 1b0b3cc2-226d-416c-ab86-875e8268b370,Gold Dragon,collectible,129.9,2026-12-07 08:44:50
@@ -5486,3 +5475,36 @@ af9d158d-2149-4212-afd4-d66e6e98721f,Anakin’s Podracer Base,collectible,14.69,
 59b460ed-a0ea-4674-a9b4-7efa47fcc120,1938 Franklin Pierce,collectible,1.25,2026-12-14 06:49:24
 30c99f6d-b603-47d4-a30b-626c9baa0ae2,1938 James Buchanan,collectible,1.1,2026-12-14 06:49:24
 3b17751e-0e79-4a5e-b155-7896078cd1f8,Bob Gnarly,collectible,10,2026-12-14 06:49:24
+5e8f7e71-3285-4977-9f11-77fa35c2dda3,Spider-Man: Miles Morales - Ultimate Spider-Man,collectible,445,2026-12-14 07:53:22
+2db7508c-bd14-4598-b6e3-108619c46c80,Ghostbusters I Logo,collectible,80,2026-12-14 07:53:22
+a676dd9a-bd22-4a67-8233-3df6b0844726,Snow Globe - 4 Coke Bottles,collectible,9.99,2026-12-14 07:53:22
+be660c37-ee7b-4da4-84ba-2138788889cd,Rising Sun Hoverboard,collectible,16.99,2026-12-14 07:53:22
+9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,4.8,2026-12-14 07:53:22
+4804e172-42a2-419f-b1f0-431ece52c00a,Deadpool – Ugly Sweater Party,collectible,5.99,2026-12-14 07:53:22
+e395a1f1-c561-45a2-a13e-f62adb8297a3,Transformative Potion,collectible,85,2026-12-14 07:53:22
+2f5e2be9-0cfa-4ca4-b763-2a0729dc57ff,Inked Stories (Eve),collectible,77,2026-12-14 07:53:22
+119e5750-cb5b-49a3-bb88-f7979ee98480,Blue Animated 1,collectible,13.8,2026-12-14 07:53:22
+47d33114-b974-4393-a3b7-3a66f8772844,Prima Donna,collectible,10.49,2026-12-14 07:53:22
+1f7f450e-d3af-451c-978b-158aad824e9d,Storm – Mistress of the Elements,collectible,2.9,2026-12-14 07:53:22
+641ae92d-1a09-431c-81ad-e708d0bd81e5,Mama Imelda,collectible,35,2026-12-14 07:53:22
+3de45cbc-3a22-433d-92c0-a8099d775e8d,Green Lantern (Hal Jordan),collectible,13.9,2026-12-14 07:53:22
+a31da526-c03e-49b0-8c10-c93a243a9fb5,Blue - Attack Ready,collectible,5.25,2026-12-14 07:53:22
+f20b6280-e9c4-481e-9a67-549fa354bb67,Gambit - Glowing Kinetic Fury,collectible,44,2026-12-14 07:53:22
+cffaa062-70bf-4ba7-9faa-f54027a8e3d2,Shredder - Boasting,collectible,8.2,2026-12-14 07:53:22
+199db622-37b9-4823-b733-aca9ad34d91a,Sports Rabbid,collectible,37,2026-12-14 07:53:22
+349d2928-d6b8-4b90-aa46-c49d76bd4038,Aesthetic (2020),collectible,28,2026-12-14 07:53:22
+846ade66-c4af-4b72-b4bf-433e5d18c28a,War Machine,collectible,5.9,2026-12-14 07:53:22
+ab102136-402e-45b2-a480-7d28da1b3525,The Punisher - Dark Justice,collectible,6.99,2026-12-14 07:53:22
+d8274b8f-cef0-4e60-989e-795e9644d3ca,Welcome to Vegas,collectible,12.99,2026-12-14 07:53:22
+c8a76df1-5979-4917-8189-5ecb4a2e4225,KABOOM,collectible,29,2026-12-14 07:53:22
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,47.5,2026-12-14 07:53:22
+ec73d8b6-6012-4460-bbb6-91879c2f9800,Donatello - Astro-Suit,collectible,47.5,2026-12-14 07:53:22
+39abf2f6-566b-4f0f-bc6c-e81204c1016c,Magneto,collectible,5.8,2026-12-14 07:53:22
+3691034d-3483-4f57-ba9e-8a7e83d2419c,Nijiko,collectible,4.8,2026-12-14 07:53:22
+0352cd90-432a-49f9-bc46-a3f12f8e8d8f,Monovader - Heart of Play,collectible,15.88,2026-12-14 07:53:22
+5aff9179-4f70-4cf3-8539-c3ba7d31dd02,1938 Martha Washington,collectible,1.78,2026-12-14 07:53:22
+ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,13.75,2026-12-14 07:53:22
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.95,2026-12-14 07:53:22
+ce2588f1-3e1f-4f82-bd4b-e86b40faa8a0,Monovader - Vinyl Menace,collectible,19,2026-12-14 07:53:22
+1fdd304a-5e0d-4ca6-9972-ed4b4da02efd,ODDY ver. GREY,collectible,3,2026-12-14 07:53:22
+852880e4-e35c-4d8d-9fde-6e551b6ddb52,Silent Survivor - Ember,collectible,10,2026-12-14 07:53:22
