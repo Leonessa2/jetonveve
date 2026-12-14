@@ -1,22 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d2a2df08-a4f3-4092-8533-04170c33ae55,Eye of Agamotto - Animated,collectible,1888,2026-12-07 09:46:10
-d9892b14-8126-4b26-901d-a978d6eb5be8,T. rex Animated 2,collectible,36.9,2026-12-07 09:46:10
-1b0b3cc2-226d-416c-ab86-875e8268b370,Gold Dragon,collectible,129.95,2026-12-07 09:46:10
-7528dee9-9938-42c1-9561-468154c20a56,Galactus - Cosmic Devourer,collectible,10.99,2026-12-07 09:46:10
-057b0e2b-41e3-4360-8585-dddc69a3f534,Sabretooth - Savage Presence,collectible,9.9,2026-12-07 09:46:10
-22051b59-d148-440f-8d9e-550d1da58555,Marvel Iron Man 18” – Superior,collectible,156,2026-12-07 09:46:10
-f2851bc1-9dad-415a-b90c-cfb60f6e8449,Wolverine - Weapon X,collectible,39,2026-12-07 09:46:10
-ae7c2332-5623-4e84-a8c8-cf14b37bedcc,Ghost-Spider,collectible,14.99,2026-12-07 09:46:10
-f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,38.5,2026-12-07 09:46:10
-6b35e0b7-ade2-41a9-b3fc-bb2182fac771,Carl Fredricksen,collectible,9.99,2026-12-07 09:46:10
-28a1888a-082b-4cd3-9e92-aaec901f84c6,Ghostbear - Blue,collectible,15.48,2026-12-07 09:46:10
-44981b29-3d60-4ec5-b62f-c8679db37eec,M.Bison,collectible,30,2026-12-07 09:46:10
-5a407cb0-e0fb-44a4-aa2c-e37133e01823,Coca-Cola Neon Sign - Ice Cold Refreshment,collectible,18,2026-12-07 09:46:10
-1d76ad1d-e54f-41ac-b83b-eebc714493bc,Love: Puppy (1986),collectible,6.59,2026-12-07 09:46:10
-d422752a-51cf-40da-82a1-257f817eed43,HiKR,collectible,13,2026-12-07 09:46:10
-be788d66-d29a-4d20-bd8c-65a1cbc7e1e1,Bubbly,collectible,4.5,2026-12-07 09:46:10
-3c3a194e-bbeb-431d-9b34-09d2f4ce632c,Cherry Bomb,collectible,4.5,2026-12-07 09:46:10
-1f0a1a89-e8d4-4d4c-a841-3ffa19df4d01,David’s Doo Black,collectible,1.23,2026-12-07 09:46:10
 fd6c3850-436f-4356-a399-ce4b973a0355,Harley Quinn - #08  Babs Tarr,collectible,99,2026-12-07 10:48:53
 169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,42,2026-12-07 10:48:53
 d9892b14-8126-4b26-901d-a978d6eb5be8,T. rex Animated 2,collectible,36.95,2026-12-07 10:48:53
@@ -5525,3 +5507,47 @@ ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,colle
 48c3da1f-c783-45f5-af97-8dbdcdeb74ec,Thought Bubble,collectible,14.99,2026-12-14 08:55:41
 acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.95,2026-12-14 08:55:41
 65746e5e-b2d0-4ea0-acc7-eb7fd60da909,ROSÉ – Natural Confidence,collectible,9.99,2026-12-14 08:55:41
+877dfb81-f781-44c8-a1ce-8d585164cd26,Yoda - One With The Force,collectible,1111,2026-12-14 10:03:14
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,10.5,2026-12-14 10:03:14
+a659bbc2-45cd-4f72-9ca2-7e92a245d05f,#97 Joe Madureira Batman,collectible,33.85,2026-12-14 10:03:14
+987e4869-7dd7-47ed-a417-351d20023d78,#100 Todd McFarlane Batman - Blue & Yellow Variant,collectible,58,2026-12-14 10:03:14
+9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,4.55,2026-12-14 10:03:14
+aab442c6-8b61-485f-b06c-49b9772f7c9b,Imperial Royal Guard,collectible,65,2026-12-14 10:03:14
+df8fec71-7e54-4dfb-b3e4-ea9c83aceca7,Captain America – The Punch,collectible,6.99,2026-12-14 10:03:14
+80f4f105-e741-4e75-82c6-5d7bb395aa71,Doc Ock - Ultimate Animated,collectible,46,2026-12-14 10:03:14
+05df9412-ca87-4492-8454-81f73a88c171,MOTOMICHI - Eyes,collectible,9,2026-12-14 10:03:14
+1f7f450e-d3af-451c-978b-158aad824e9d,Storm – Mistress of the Elements,collectible,2.55,2026-12-14 10:03:14
+270dc2b6-b609-42e9-b074-7a3afc4c821a,Cthulhu Idol - Gold,collectible,20,2026-12-14 10:03:14
+988f4190-a511-487e-b2c4-94f26e80c94d,She-Hulk - Animated,collectible,25,2026-12-14 10:03:14
+4a49549d-9049-4a63-930e-d563e53fb9c2,Rewind Collective Logo,collectible,19,2026-12-14 10:03:14
+95ab4dde-1a76-433c-a655-980a1e33156d,Headspace Devil - Luke Chueh x Munkyking,collectible,31.5,2026-12-14 10:03:14
+611ca783-461f-4b52-8eb3-d9aeb29613ca,Kate Bishop,collectible,45,2026-12-14 10:03:14
+a201228d-cd3c-4d7d-a4de-271e75d0698d,Marvel Iron Man 18” – Silver,collectible,39,2026-12-14 10:03:14
+f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,33.95,2026-12-14 10:03:14
+1d0fbe2c-0db4-4185-a84e-32d0ba6b344d,Ballroom,collectible,25,2026-12-14 10:03:14
+94bcc472-9ecb-41f0-b8bf-f5b0b4e85e37,Gambit - Trenchcoat Tactician,collectible,4.7,2026-12-14 10:03:14
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,9,2026-12-14 10:03:14
+d0a26d72-a119-430d-aa7a-8b3af766cb76,Rafiki,collectible,9,2026-12-14 10:03:14
+c25b31a3-3c1a-4df2-ae11-67b55e881380,Gouki Story,collectible,88.88,2026-12-14 10:03:14
+98f7d0b0-8373-4037-a49f-2db41b24f168,Sokka,collectible,8,2026-12-14 10:03:14
+47a11216-ce55-463c-96eb-10ffb467d289,Ultraman  - Energy Blade,collectible,30,2026-12-14 10:03:14
+8f796085-6c23-43e4-af28-f0df9cace79f,Sakura,collectible,59.95,2026-12-14 10:03:14
+a92e79b9-e6c5-41cf-88ad-0f3490f9dce0,Calm Mint CANVAS PRINT,collectible,47,2026-12-14 10:03:14
+8e44819a-8fb7-418b-ab94-a8e231137962,1938 Abraham Lincoln,collectible,4,2026-12-14 10:03:14
+1a19bf3c-7efc-49a3-a4ff-4d4b709f853f,1938 Ulysses S. Grant,collectible,4.99,2026-12-14 10:03:14
+ab102136-402e-45b2-a480-7d28da1b3525,The Punisher - Dark Justice,collectible,5.99,2026-12-14 10:03:14
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,45.99,2026-12-14 10:03:14
+ec73d8b6-6012-4460-bbb6-91879c2f9800,Donatello - Astro-Suit,collectible,45.99,2026-12-14 10:03:14
+26734b47-2b6e-42d0-8eac-63ab25d98ac7,Bi Yan Yin Rong,collectible,4.5,2026-12-14 10:03:14
+631b1b44-11b1-4151-abe0-7d91805057c4,1938 John Quincy Adams,collectible,1.69,2026-12-14 10:03:14
+46359177-0a0a-4148-aac9-7875a76aaa91,Toph,collectible,4,2026-12-14 10:03:14
+7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,80.8,2026-12-14 10:03:14
+4ee17b37-b704-4f89-87d6-c90f8a9598c4,Lad 0,collectible,51.61,2026-12-14 10:03:14
+b5c014a8-3ab8-41a5-95e9-ead8e63896d1,Die Another Day - UK Quad,collectible,5,2026-12-14 10:03:14
+209d240e-c9a7-45e8-b0e1-2975e4b01452,Bambi’s Forest Base,collectible,7,2026-12-14 10:03:14
+c2230b04-6a0d-4cdd-a80b-76585dd36dc0,1938 Zachary Taylor,collectible,1.29,2026-12-14 10:03:14
+3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,21.37,2026-12-14 10:03:14
+956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,1.99,2026-12-14 10:03:14
+36530d3b-a434-4fd4-b548-7ea92aed808a,BLACKPINK - Behind the Beat,collectible,15,2026-12-14 10:03:14
+da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,25,2026-12-14 10:03:14
+a41b032c-1fa3-4973-b2d7-d2d3a49f1120,Don’t You Think That’s a Little Obvious? (4 of 7),collectible,20,2026-12-14 10:03:14
