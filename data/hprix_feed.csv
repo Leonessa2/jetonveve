@@ -1,35 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,189,2026-12-08 01:46:46
-ad039541-890c-4277-8c04-b6ab6a19f656,Elsa,collectible,209.99,2026-12-08 01:46:46
-0cc92d82-9a02-4e3d-90b4-bb82965877fa,Night Trooper Helmet,collectible,250,2026-12-08 01:46:46
-6a029c43-2d73-42e2-bff4-8e0c919bea6a,Wednesday,collectible,48,2026-12-08 01:46:46
-ac5bc2af-f67d-46da-bac1-1b404a3dd6d1,H.I.M.,collectible,333.33,2026-12-08 01:46:46
-df0af6e7-a1e6-4565-9e50-9b34b922a553,Metallo,collectible,38.99,2026-12-08 01:46:46
-c01b071c-962a-48d4-9a6a-9a5e73d40abd,Obi-Wan Kenobi,collectible,20,2026-12-08 01:46:46
-169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,22.99,2026-12-08 01:46:46
-22bf0636-cdd4-4b6a-8072-54fd92ea07e8,Mandalore,collectible,19.95,2026-12-08 01:46:46
-a8e88f46-106f-4792-a9be-b511c776084a,Atlas Ready,collectible,10,2026-12-08 01:46:46
-0952a89b-b570-4e2f-acf7-63f6174c6a92,Mandalorian,collectible,50,2026-12-08 01:46:46
-c6785ff7-d2d1-404a-a1f0-7a5104e73009,‍The Armorer,collectible,25,2026-12-08 01:46:46
-5de77082-bc76-411a-bdaf-20287f7f0867,R5-D4,collectible,30,2026-12-08 01:46:46
-ca048ce7-e56d-48ba-b1ed-fe3aba790176,ZOFFY,collectible,7.99,2026-12-08 01:46:46
-7c6ae06f-0c37-4d39-9129-4ae99b28d93d,Magik - Uncanny X-Men 2013,collectible,55,2026-12-08 01:46:46
-99e6d495-9b37-462f-a6cb-440a6ce73a47,USS Discovery,collectible,35,2026-12-08 01:46:46
-e89c9a52-2ea0-4b70-a5da-0781b07776c6,Flounder,collectible,49,2026-12-08 01:46:46
-2c4fd7ba-1122-4ece-8b4e-330383ef6e14,Get the Shot,collectible,95,2026-12-08 01:46:46
-2b095c6b-6106-41f7-9d10-85c8d4b73c3c,JISOO Pink Venom 2,collectible,20.9,2026-12-08 01:46:46
-275c860b-24ce-44da-a389-f6761b9c298d,Thought Factory,collectible,20.5,2026-12-08 01:46:46
-b8e9332e-cd45-45a2-9638-7fb3783b835e,Butterfly - Gray,collectible,115,2026-12-08 01:46:46
-d520b2b7-44a6-4289-888b-646a22563149,Foot Soldier - Chain Kama,collectible,45.99,2026-12-08 01:46:46
-da55201f-e728-493b-aaf4-611a18fcfcc5,Vulcan Cruiser,collectible,15,2026-12-08 01:46:46
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3.6,2026-12-08 01:46:46
-185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,3.5,2026-12-08 01:46:46
-b8e2a2ee-d61b-4500-9700-e29f9bfdee8e,Facehugger,collectible,2,2026-12-08 01:46:46
-be788d66-d29a-4d20-bd8c-65a1cbc7e1e1,Bubbly,collectible,13,2026-12-08 01:46:46
-3c3a194e-bbeb-431d-9b34-09d2f4ce632c,Cherry Bomb,collectible,12,2026-12-08 01:46:46
-47a56835-3d0e-44c8-b636-987bf484f9c2,Romulan - Bird of Prey,collectible,14,2026-12-08 01:46:46
-fdf183e2-42ac-4cdb-b760-5e54a92a31c4,GLOSS LORD - Tristan Eaton,collectible,4.7,2026-12-08 01:46:46
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.3,2026-12-08 01:46:46
 5ab59120-1b5b-473c-9c80-3144d9a6e1d5,"All Together, Now!",collectible,115,2026-12-08 02:49:26
 e6e5683f-5b64-4842-8f74-912a0fc919ba,Homer & Bart,collectible,35,2026-12-08 02:49:26
 cc9837df-83e2-4394-bac5-eda08eb0041e,#24 Brian Bolland Penguin,collectible,100,2026-12-08 02:49:26
@@ -5493,3 +5462,31 @@ eef9e3ab-a2bd-44ef-b10f-bc58be804cbd,On the Way to Work,collectible,24,2026-12-1
 25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,1.22,2026-12-15 01:03:33
 852880e4-e35c-4d8d-9fde-6e551b6ddb52,Silent Survivor - Ember,collectible,8,2026-12-15 01:03:33
 375e383d-9421-43dc-a1de-19703274118f,Snow - Dark,collectible,15,2026-12-15 01:03:33
+58b28cd3-fe7e-42d4-99c7-92dbb28cbd87,ULTRAMAN ACE,collectible,48.5,2026-12-15 02:09:00
+83e94f86-f495-4002-a3b1-1123fda8864e,Sleeping Beauty Castle,collectible,43.99,2026-12-15 02:09:00
+967e6313-09df-458c-9d97-ef05de184ee8,House of Cards (2019),collectible,125,2026-12-15 02:09:00
+1a7a521f-21a0-4468-b6ce-be8e55823815,Thanos - Philosopher,collectible,14.9,2026-12-15 02:09:00
+22331401-5e57-4de1-9cc3-6571d63c6f86,The Amazing Stan Lee,collectible,14.9,2026-12-15 02:09:00
+a13d3ffd-24cb-4b53-8902-43ea34515a0c,Jubilee - Full Charge,collectible,26.66,2026-12-15 02:09:00
+565e7106-f8a4-475a-a5c3-b99564cdbe60,Star Wars: Episode VI Return of the Jedi - Exploding Vader Helmet (Poland),collectible,61.61,2026-12-15 02:09:00
+b97ceb11-7da0-43de-be46-53583f036a4d,Jawa 02,collectible,144,2026-12-15 02:09:00
+f5d9089b-cfa3-47b4-8408-35289430f64d,A-Rank Essence Stone,collectible,60,2026-12-15 02:09:00
+0f658da6-d65d-49c3-b144-9f5e354a863d,Bert & Ernie - Gold,collectible,104,2026-12-15 02:09:00
+fe0f996e-9621-4a5d-939e-e79032a631db,Maestro,collectible,8.99,2026-12-15 02:09:00
+8283c167-a79d-4308-853a-bdb08368eb5a,Fastball Special,collectible,66,2026-12-15 02:09:00
+885c33eb-4869-412b-9015-56039e798c14,IG-11,collectible,77.66,2026-12-15 02:09:00
+6cc8ae1d-836a-4297-b929-fa901bb5c5d3,Brian Rood Variant,collectible,120.55,2026-12-15 02:09:00
+a218120e-106b-4761-9cce-21f4485d53a0,Raphael - IncogNinja,collectible,29,2026-12-15 02:09:00
+d629f709-d1b4-4e1d-803d-542a6b00ea9a,VeVe Heart Logo - Pink,collectible,4.7,2026-12-15 02:09:00
+3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,33,2026-12-15 02:09:00
+2d7523a7-e420-448f-acb4-31953c2fe2ea,GHOST,collectible,99,2026-12-15 02:09:00
+ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,9.99,2026-12-15 02:09:00
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.2,2026-12-15 02:09:00
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,3,2026-12-15 02:09:00
+0045f367-893e-4828-b52e-0a05427076e1,CIARA ver. Painting Completed,collectible,5.99,2026-12-15 02:09:00
+a05e5e16-5e63-4d0c-a429-d67d5bb05e71,Dharma Tiger,collectible,1.54,2026-12-15 02:09:00
+379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,3.14,2026-12-15 02:09:00
+72f4f672-c6a5-40f6-b3a5-9a369dd25dee,1938 Andrew Johnson,collectible,1,2026-12-15 02:09:00
+d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,7.5,2026-12-15 02:09:00
+8277a9dd-6d14-4e5a-931f-fefb9b121661,BLACK VOLT,collectible,9.5,2026-12-15 02:09:00
+3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1.26,2026-12-15 02:09:00
