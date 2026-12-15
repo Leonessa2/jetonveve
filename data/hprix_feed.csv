@@ -1,16 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-f24a2d80-0214-46ab-9662-0c6e7b69521d,The House from Up: Adventure Is Out There!,collectible,8.95,2026-12-08 11:19:59
-73e1e322-b59c-4a65-983d-9d58c7b10434,Coca-Cola Holiday Caravan,collectible,15.5,2026-12-08 11:19:59
-8e561f57-6f16-49d2-b6f1-06fa9576feec,Gaze,collectible,360,2026-12-08 11:19:59
-ca53cfe6-6753-4f74-a62e-26b1eee26c79,Robocop: Jetpack,collectible,24.99,2026-12-08 11:19:59
-5f63b00e-88e9-4784-8600-856dd951e06d,U.S.S. Enterprise-D (1:1000),collectible,3.5,2026-12-08 11:19:59
-a74f1cdf-2a37-41a5-adeb-ac975ac647b1,Soul Stone,collectible,1.26,2026-12-08 11:19:59
-8826bec7-dd6c-4abd-8f45-20b6dad90ef3,Samurai Rabbid,collectible,13.99,2026-12-08 11:19:59
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,8,2026-12-08 11:19:59
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3.6,2026-12-08 11:19:59
-af653c3c-f0a0-4e4d-ba6c-7d194a747001,Chi Yan Chi Lin,collectible,3,2026-12-08 11:19:59
-bd9f38e8-78b4-4eb1-84ed-a6e3ed560d63,Sam Wilson - Heart of a Hero,collectible,2.99,2026-12-08 11:19:59
-16e0d43f-4821-4e27-b2d6-09e48466ab3e,WHAM!,collectible,1.19,2026-12-08 11:19:59
 fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,44,2026-12-08 14:33:05
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,154,2026-12-08 14:33:05
 d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,140,2026-12-08 14:33:05
@@ -5304,3 +5292,46 @@ f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,26,2026-12-15 10:43:54
 4ee17b37-b704-4f89-87d6-c90f8a9598c4,Lad 0,collectible,140,2026-12-15 10:43:54
 438c51d8-63a8-40c1-85e0-3f73a8af9c7c,Shredder - Fighting Stance,collectible,8.95,2026-12-15 10:43:54
 5815ba10-688c-446a-9822-91cc3f8aa67a,Ovomorph,collectible,2.2,2026-12-15 10:43:54
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,350,2026-12-15 11:47:54
+14331e28-1127-4b22-9d9b-002bb92ac957,Stan Lee Fine Art Collectible - Bill Sienkiewicz,collectible,350,2026-12-15 11:47:54
+11f2b172-e206-4644-8256-e51fd7298af2,Winnie the Pooh and Piglet,collectible,34.99,2026-12-15 11:47:54
+2bc35402-179f-41b5-912c-f5ae9aae2fee,Wolverine - Primal Strike,collectible,3000,2026-12-15 11:47:54
+6b20478c-310f-4e68-85ef-80b6748cbace,KFC Colonel Sanders - NYCC 24 Special Edition,collectible,1800,2026-12-15 11:47:54
+e7735bff-6de9-45b5-8b33-98a2816ccaf3,CHOICES (Ultraviolet),collectible,2000,2026-12-15 11:47:54
+5157866e-cbb9-4563-abda-56217b75b4b9,VeVe,collectible,900,2026-12-15 11:47:54
+588dc2e5-abeb-40cb-913f-98331318cb58,Bert Special Edition,collectible,3000,2026-12-15 11:47:54
+af02ad4f-100c-4995-810f-376c6854b00e,Disney D,collectible,24.99,2026-12-15 11:47:54
+a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,16.99,2026-12-15 11:47:54
+1a3052a5-729e-4d52-865d-8a6adcfe33fa,Aratech 74-Z Speeder Bike – Patrol Division (Snow),collectible,1100,2026-12-15 11:47:54
+20552ba5-e0b2-4168-9760-4d00b5866b7c,Little Friends Gold,collectible,297,2026-12-15 11:47:54
+2486b5b9-9d27-4d2d-9977-45678ea9405a,1938 Calvin Coolidge,collectible,600,2026-12-15 11:47:54
+709e78fe-b3bf-4c65-a97a-42d82c28f7f0,1840 Penny Black BE-CF mint block,collectible,900,2026-12-15 11:47:54
+987e4869-7dd7-47ed-a417-351d20023d78,#100 Todd McFarlane Batman - Blue & Yellow Variant,collectible,49,2026-12-15 11:47:54
+c420311a-2c0c-434c-9c76-9d294e6cc304,Spider-Man 2099 - Temporal Vanguard,collectible,400,2026-12-15 11:47:54
+11bc19eb-ef1b-4fa0-8e0d-1a8281197e90,Ghost-Spider,collectible,8,2026-12-15 11:47:54
+ecf76de9-38aa-47b0-be70-9cc382a800bb,Howard the Duck - Duckworldian,collectible,275,2026-12-15 11:47:54
+0cc92d82-9a02-4e3d-90b4-bb82965877fa,Night Trooper Helmet,collectible,210,2026-12-15 11:47:54
+8b48c674-fb99-4797-a8f3-997ec02b6ae2,‘Nuff Said!,collectible,94.4,2026-12-15 11:47:54
+0bc64cce-45bd-46de-b08b-a80e1c00773c,Jade Dragon,collectible,50,2026-12-15 11:47:54
+3a24545f-3e4d-45d7-916f-817a50c7f1b2,No Time To Die  - Triumph Motorcycle,collectible,9.99,2026-12-15 11:47:54
+28669aff-cb86-421e-a2c7-1cc4f6bd4e89,Sentinel - Purple,collectible,700,2026-12-15 11:47:54
+58b28cd3-fe7e-42d4-99c7-92dbb28cbd87,ULTRAMAN ACE,collectible,39.5,2026-12-15 11:47:54
+63d685af-c084-48fa-955c-271b0fe8b6e7,Star Wars Episode V: The Empire Strikes Back,collectible,5.2,2026-12-15 11:47:54
+070d3269-79d6-4aaa-8d7d-95cb1218499c,Tamed Rancor,collectible,345,2026-12-15 11:47:54
+611e0cfc-0999-4e43-87c8-ad558380393c,Star Wars Episode VI: Return of the Jedi,collectible,11,2026-12-15 11:47:54
+0c733e42-6f3a-4411-a1df-e6795a3ae291,Ursula: I Get What I Want,collectible,3,2026-12-15 11:47:54
+a494f556-ebcd-4252-b4ec-ccd52c331c5c,Mickey,collectible,13.45,2026-12-15 11:47:54
+f53a28ee-991b-4401-ab56-c434c96c9453,Chun-Li,collectible,33.9,2026-12-15 11:47:54
+4de77349-9d1f-44c8-a0a4-59341e52f52a,America Chavez - Miss America,collectible,49,2026-12-15 11:47:54
+6bd27e97-4c19-476e-9f48-1778d135e4ab,Camille Rose Garcia - Vultura Macabra (Black Jack),collectible,10.99,2026-12-15 11:47:54
+0764efd5-2967-4f8e-89c5-e5839123f198,Chewbacca And Family Wish You a Happy Holiday,collectible,17.69,2026-12-15 11:47:54
+21431496-7022-4b15-bac6-8a6754ad818c,America Chavez - Animated,collectible,11,2026-12-15 11:47:54
+5aee81f5-9c15-4825-85bf-5dfda4cda7cb,Zuko,collectible,6.1,2026-12-15 11:47:54
+283eb154-2c8c-4ebb-92ce-50548e63983b,Torch Dragon,collectible,3.08,2026-12-15 11:47:54
+7b15830f-cafc-4945-a78b-bae80162d788,Groot,collectible,2.45,2026-12-15 11:47:54
+5815ba10-688c-446a-9822-91cc3f8aa67a,Ovomorph,collectible,2,2026-12-15 11:47:54
+c85f636d-05bf-4cb2-983c-22ae671ee6b4,Record #9 - Everyone is Jealous of Me - Platinum,collectible,39,2026-12-15 11:47:54
+92aa9444-e4f7-4961-b815-eef04b1313a8,VeVe Christmas Tree - Gold,collectible,1.5,2026-12-15 11:47:54
+42883b04-d4ae-43da-81ea-b80fc7075234,Drop Incoming!,collectible,2.2,2026-12-15 11:47:54
+d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,8.49,2026-12-15 11:47:54
+0cd501ce-cfc2-4d7c-9afc-c5fa41dfbfc9,Davidcula,collectible,14.95,2026-12-15 11:47:54
