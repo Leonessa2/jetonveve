@@ -43,7 +43,12 @@ BURN_SINK = "0x39e3816a8c549ec22cd1a34a8cf7034b3941d8b1"
 DISTRIB = ("0x7be178ba43a9828c22997a3ec3640497d88d2fd3",   # VeveCollection (hub)
            "0xdb721de5f825fcb3d2dbe3a4778e34e43ae7c095",   # admin transferts
            "0xc4817870a6a75704985be4f9933643a27739afc1")   # VeveStore
-SYS_LIST = "('" + "','".join((ZERO, ESCROW, BURN_SINK) + DISTRIB) + "')"
+# Source systeme du re-mint de migration (28/01) : liste HISTORIQUE, inchangee.
+SYS_REMINT = "('" + "','".join((ZERO, ESCROW, BURN_SINK) + DISTRIB) + "')"
+# 17/12/2026 (go de Preda, CONTRAT inchange) : + comptes VeVe et editeurs de la
+# liste officielle (scrapeur-veve data/comptes_veve.csv) -> jamais collectionneurs.
+from scraper.comptes_veve import charger as _charger_comptes, liste_sql as _liste_sql
+SYS_LIST = _liste_sql({ZERO, ESCROW, BURN_SINK, *DISTRIB} | _charger_comptes())
 DISTRIB_LIST = "('" + "','".join(DISTRIB) + "')"
 MIGRATION_DAY = "2026-01-28"          # re-mint de masse IMX -> CollectChain
 
@@ -126,7 +131,7 @@ def main() -> None:
             SELECT dst, ts_utc FROM read_parquet('{pq}')
               WHERE dst IS NOT NULL AND dst<>'' AND dst NOT IN {SYS_LIST}
                 AND NOT (date_pt = DATE '{MIGRATION_DAY}'
-                         AND (frm IS NULL OR frm='' OR frm IN {SYS_LIST}))
+                         AND (frm IS NULL OR frm='' OR frm IN {SYS_REMINT}))
           ) GROUP BY wallet)""")
     print(f"profils wallets : {time.time() - t2:.0f}s")
 

@@ -40,7 +40,12 @@ DISTRIB = ("0x7be178ba43a9828c22997a3ec3640497d88d2fd3",
            "0xdb721de5f825fcb3d2dbe3a4778e34e43ae7c095",
            "0xc4817870a6a75704985be4f9933643a27739afc1")
 DIST_L = "('" + "','".join(DISTRIB) + "')"
-SYS_L = "('" + "','".join((ZERO, ESCROW, BURN_SINK) + DISTRIB) + "')"
+# Source systeme du re-mint de migration (28/01) : liste HISTORIQUE, inchangee.
+SYS_REMINT = "('" + "','".join((ZERO, ESCROW, BURN_SINK) + DISTRIB) + "')"
+# 17/12/2026 (go de Preda, CONTRAT inchange) : + comptes VeVe et editeurs de la
+# liste officielle (scrapeur-veve data/comptes_veve.csv) -> jamais collectionneurs.
+from scraper.comptes_veve import charger as _charger_comptes, liste_sql as _liste_sql
+SYS_L = _liste_sql({ZERO, ESCROW, BURN_SINK, *DISTRIB} | _charger_comptes())
 MIG = "2026-01-28"
 
 SCORES = ["Diamond-Hands", "Serious Collector", "Collector", "Trader",
@@ -280,7 +285,7 @@ def step_engagement(con):
         INSERT INTO engagement
         WITH ev AS (
           SELECT date_pt AS d, unnest([frm, dst]) AS w,
-                 (date_pt = DATE '{MIG}' AND (frm IS NULL OR frm = '' OR frm IN {SYS_L})) AS remint
+                 (date_pt = DATE '{MIG}' AND (frm IS NULL OR frm = '' OR frm IN {SYS_REMINT})) AS remint
           FROM pqv
         )
         SELECT w, min(d), max(d) FILTER (NOT remint),
