@@ -1,19 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-47dd2556-6be7-4572-a234-453b667cfc8d,Wonder Woman,collectible,11,2026-12-13 02:53:03
-15399c5e-7cd8-46c3-9240-9db5794ceea3,Human Torch,collectible,3.99,2026-12-13 02:53:03
-057b0e2b-41e3-4360-8585-dddc69a3f534,Sabretooth - Savage Presence,collectible,9,2026-12-13 02:53:03
-52106634-c0eb-445c-a09e-7aa34e05e8d1,Emma Frost - Uncanny 1980,collectible,45,2026-12-13 02:53:03
-959b92ba-3a19-41a8-85ff-329e543c12c4,Sabochan,collectible,47,2026-12-13 02:53:03
-4aba4d27-5637-49de-a78f-9f83d720e14c,Lad 5,collectible,89.99,2026-12-13 02:53:03
-a64718ec-55c2-42f7-a21d-40d732b22236,Mach 5,collectible,10.45,2026-12-13 02:53:03
-d37184af-298d-4b47-ae13-819fb234b80d,Episode 12 - Arise,collectible,4.95,2026-12-13 02:53:03
-ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,13,2026-12-13 02:53:03
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,4,2026-12-13 02:53:03
-4d5e1d1b-a183-4efc-84bf-1e469d588395,Lad 7,collectible,47,2026-12-13 02:53:03
-030f6a26-a103-4569-8ae5-66f86fde005e,Sung Jinwoo - Aerial Strike Frame,collectible,2.73,2026-12-13 02:53:03
-9968a51e-c7ba-4b11-ace9-4ab3f1e7410c,1938 Andrew Jackson,collectible,1,2026-12-13 02:53:03
-0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,8,2026-12-13 02:53:03
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4,2026-12-13 02:53:03
 a638063f-a295-48b5-8f4f-23de759f5fec,Mrs. Potts & Chip,collectible,2400,2026-12-13 03:56:05
 a605b45c-c809-40d4-a98b-b5daa200a696,Black Panther – Ultimate Animated,collectible,159,2026-12-13 03:56:05
 2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,14.85,2026-12-13 03:56:05
@@ -4178,3 +4163,23 @@ ec460953-de8a-4649-8a68-666bb2f2168b,Weakest Hunter - Frame,collectible,3,2026-1
 81cb0032-6589-41e2-ad05-f12815a5fba9,David - Golden Path,collectible,9.5,2026-12-20 02:20:43
 c2230b04-6a0d-4cdd-a80b-76585dd36dc0,1938 Zachary Taylor,collectible,1.5,2026-12-20 02:20:43
 53d46f81-5fea-49eb-880c-307ab7ab2be0,NIGHT SHIFT,collectible,8,2026-12-20 02:20:43
+ac6b2087-e417-421f-8599-d486eb5881e2,DCon Mascot - Space Edition - Scott Tolleson,collectible,4500,2026-12-20 03:24:07
+63664689-b387-43f7-aad4-0c847658cd37,Tricky the Obese Bunny - Gold,collectible,175,2026-12-20 03:24:07
+4804e172-42a2-419f-b1f0-431ece52c00a,Deadpool – Ugly Sweater Party,collectible,5.48,2026-12-20 03:24:07
+0988f04a-e678-4797-9652-0142e3a37f8b,Just-Us (color),collectible,65,2026-12-20 03:24:07
+f7bdf140-2637-495b-b06d-27ad204db53d,Fuwarin,collectible,50,2026-12-20 03:24:07
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.99,2026-12-20 03:24:07
+55809cba-774b-48c7-905b-6ccdee05ffe3,The Genie,collectible,9.9,2026-12-20 03:24:07
+f11b589e-3e77-4f15-a585-655f6bba96a2,Shredder - Lunging Blades First,collectible,75,2026-12-20 03:24:07
+0bac7de6-9b48-456e-961b-f0337cfea21c,Klingon Cleave Starship,collectible,40,2026-12-20 03:24:07
+87efbeeb-f445-4619-8441-e15dd127e875,Foot Soldier - Awaiting Orders Special Edition,collectible,120,2026-12-20 03:24:07
+ca53cfe6-6753-4f74-a62e-26b1eee26c79,Robocop: Jetpack,collectible,7.88,2026-12-20 03:24:07
+438c51d8-63a8-40c1-85e0-3f73a8af9c7c,Shredder - Fighting Stance,collectible,10,2026-12-20 03:24:07
+ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,10.5,2026-12-20 03:24:07
+a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,299,2026-12-20 03:24:07
+2d7523a7-e420-448f-acb4-31953c2fe2ea,GHOST,collectible,46.5,2026-12-20 03:24:07
+1e03369f-9703-4790-a441-23c894baf56d,1938 James K. Polk,collectible,1.25,2026-12-20 03:24:07
+0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,3,2026-12-20 03:24:07
+379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,2.19,2026-12-20 03:24:07
+b5d881ee-489b-4b13-8a1d-7785c7862818,Monovader - Lord of the Boom,collectible,1.99,2026-12-20 03:24:07
+e5e96992-f142-4a39-8346-8d6f6c4b68f7,TRIPLE X-RAY,collectible,20,2026-12-20 03:24:07
