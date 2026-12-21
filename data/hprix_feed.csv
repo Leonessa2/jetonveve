@@ -1,4 +1,26 @@
 uuid,name,categorie,floor_usd,ts
+17258a03-cd19-4f5a-b355-bf6a0b4eea07,The Galactica (BS-75),collectible,57.9,2026-12-14 00:19:31
+42004604-ef70-4d00-bedf-65e361acf531,Sam Wilson - Rise of the Hero,collectible,555,2026-12-14 00:19:31
+ed0b5426-051d-476a-ab2c-9cb671cfe32b,Elmo - Gold,collectible,325,2026-12-14 00:19:31
+49c0b910-3dea-4425-bc85-4b11618fc3f9,AMC Blue and Beta,collectible,13.5,2026-12-14 00:19:31
+af494590-5225-4a94-b610-eb9ee550da94,Brian Rood Variant,collectible,150,2026-12-14 00:19:31
+cb2ff32d-8327-46db-a8cb-9fe976a23c96,Frank Miller The Joker,collectible,26,2026-12-14 00:19:31
+94fca606-1fa5-4af3-b106-e284692a9457,Shredder - Black & White Variant,collectible,435,2026-12-14 00:19:31
+97a369cd-f9db-45b3-aedb-87aaf31a64e4,Lightning McQueen Base,collectible,20.9,2026-12-14 00:19:31
+95ab4dde-1a76-433c-a655-980a1e33156d,Headspace Devil - Luke Chueh x Munkyking,collectible,25,2026-12-14 00:19:31
+4441daf9-d0e2-4e2e-9616-b8d4b52c3033,VeveMagic - Blue Metallic,collectible,280,2026-12-14 00:19:31
+3ba43c69-7849-4b63-8663-f95d84e06343,The Writer,collectible,49.98,2026-12-14 00:19:31
+90c5b82b-983f-4417-be09-2c6edd456898,Dark Robin #3,collectible,7.5,2026-12-14 00:19:31
+7a394bf7-30a5-499c-bc6e-a47b6eaaf713,Lazinger,collectible,12.11,2026-12-14 00:19:31
+527a3b5d-28c0-430c-bd5b-06c0bbbf8a10,Wet Head,collectible,86.3,2026-12-14 00:19:31
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,49.99,2026-12-14 00:19:31
+af9d158d-2149-4212-afd4-d66e6e98721f,Anakin’s Podracer Base,collectible,15.99,2026-12-14 00:19:31
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3.99,2026-12-14 00:19:31
+dc303066-ec4c-4051-bbd3-afd668481051,1938 Millard Fillmore,collectible,3,2026-12-14 00:19:31
+59b460ed-a0ea-4674-a9b4-7efa47fcc120,1938 Franklin Pierce,collectible,1.25,2026-12-14 00:19:31
+3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,23.45,2026-12-14 00:19:31
+3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1.5,2026-12-14 00:19:31
+e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,1.41,2026-12-14 00:19:31
 ad039541-890c-4277-8c04-b6ab6a19f656,Elsa,collectible,224.99,2026-12-14 01:24:24
 72fb80f0-9a51-422d-97c0-d09d84de0738,Wonder Woman,collectible,11.49,2026-12-14 01:24:24
 756eaebb-f684-4274-9ab1-63e0844d88eb,Moon Knight 2,collectible,19.1,2026-12-14 01:24:24
@@ -3909,21 +3931,3 @@ cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,36.66,2026-12-20 23:3
 9f2eea80-00a1-4aa5-a548-8d21aa1b9387,Pucker Up,collectible,6.54,2026-12-20 23:39:43
 860260bd-b5dc-444a-a56e-946b4a0e5dac,Dankenstein - Gold,collectible,99,2026-12-20 23:39:43
 48d08649-7df6-46da-b4b4-c222723a68df,Comeback Tour - Special Edition,collectible,15,2026-12-20 23:39:43
-a71212b1-46e9-4c0e-8953-8d1c7c88616f,#06 Batman,collectible,118,2026-12-21 00:44:11
-eeb7939b-babf-4b2d-a078-36a40321043a,Ultraman Ace,collectible,56.98,2026-12-21 00:44:11
-a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,14.95,2026-12-21 00:44:11
-107f52b8-4494-4251-9193-ae32264f76fc,Ready For Action,collectible,6,2026-12-21 00:44:11
-cb2ff32d-8327-46db-a8cb-9fe976a23c96,Frank Miller The Joker,collectible,39,2026-12-21 00:44:11
-f3d92fbc-8d5f-431a-a042-3e8bc1effc0a,Year of the Ox,collectible,22,2026-12-21 00:44:11
-fe54f61c-cb18-4d85-bd0f-cb9305e4c463,Iron Man - Marvel Metallic Red,collectible,55,2026-12-21 00:44:11
-f17a4cb5-feaa-4a2c-9535-548901496591,Valdo’s Case,collectible,3.9,2026-12-21 00:44:11
-8197f403-df07-45d8-9435-e4b30465250c,Fantasma,collectible,4.15,2026-12-21 00:44:11
-242fa477-1e0d-4ea7-bcad-e523bc2ae977,Transport Module,collectible,6.88,2026-12-21 00:44:11
-f4434ef5-ee33-4aa1-a039-cee7071fcb6b,The Haunted Window,collectible,31.67,2026-12-21 00:44:11
-f4ba3117-9a23-4ab7-b489-2908ccb176c6,Sandman,collectible,5.99,2026-12-21 00:44:11
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.99,2026-12-21 00:44:11
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,2.99,2026-12-21 00:44:11
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3.82,2026-12-21 00:44:11
-90dc4c4d-7177-4fde-9bae-a42dc5ff7e5c,Foster,collectible,3.9,2026-12-21 00:44:11
-438829a3-1ddf-43ef-a849-d05292e7937f,Night Trooper - Marching,collectible,1.45,2026-12-21 00:44:11
-0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,2.48,2026-12-21 00:44:11
