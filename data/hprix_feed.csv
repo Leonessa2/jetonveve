@@ -1,34 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,420.51,2026-12-14 14:16:10
-5e793266-6490-4e0f-8178-f9cfd02e3292,Darth Vader’s TIE Fighter,collectible,12,2026-12-14 14:16:10
-110fad2b-cc84-4b56-9009-88e63f5db981,Swamp Thing,collectible,37.19,2026-12-14 14:16:10
-9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,4.4,2026-12-14 14:16:10
-aab442c6-8b61-485f-b06c-49b9772f7c9b,Imperial Royal Guard,collectible,60,2026-12-14 14:16:10
-fe54f61c-cb18-4d85-bd0f-cb9305e4c463,Iron Man - Marvel Metallic Red,collectible,88,2026-12-14 14:16:10
-2af5a235-d387-495e-b01c-b90ca6f71e48,Simba,collectible,18,2026-12-14 14:16:10
-a512f767-6f55-42d5-b489-a5dfaf7b0cc3,"Lights, Camera, Hijinks!",collectible,8.53,2026-12-14 14:16:10
-31e89ed2-c694-41cb-944d-e0636dece312,Belle,collectible,25.5,2026-12-14 14:16:10
-319f7e96-0519-416f-b180-7b3fc4ecb240,Doug Mahnke Batman,collectible,3,2026-12-14 14:16:10
-c74cbe94-dd42-4aa4-99db-6555e5ecc21e,Channel 6 Van,collectible,12.75,2026-12-14 14:16:10
-859a587a-35e0-4f7e-a306-fb67aa97e47a,Wayob,collectible,45.44,2026-12-14 14:16:10
-40dd129c-df8b-4d97-89df-98cc9fa00f7d,Creeping DERO (Shadow) - Jermaine Rogers,collectible,50,2026-12-14 14:16:10
-1d0fbe2c-0db4-4185-a84e-32d0ba6b344d,Ballroom,collectible,22.99,2026-12-14 14:16:10
-94bcc472-9ecb-41f0-b8bf-f5b0b4e85e37,Gambit - Trenchcoat Tactician,collectible,4.9,2026-12-14 14:16:10
-c62142c0-cf6b-4d96-92dd-ad0140ab0a41,Miles Morales,collectible,6,2026-12-14 14:16:10
-a64718ec-55c2-42f7-a21d-40d732b22236,Mach 5,collectible,17.95,2026-12-14 14:16:10
-f64bf297-8a18-4e49-a539-d99f19fd5350,Mister Sinister,collectible,13.99,2026-12-14 14:16:10
-ebe1fc47-b2f3-40f2-af67-f445492a3a47,Sung Jinwoo - Shadow Monarch,collectible,29,2026-12-14 14:16:10
-c6199052-036f-4dff-a5df-41601754adf6,Queen Ramonda,collectible,3.2,2026-12-14 14:16:10
-527a3b5d-28c0-430c-bd5b-06c0bbbf8a10,Wet Head,collectible,80,2026-12-14 14:16:10
-7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,80,2026-12-14 14:16:10
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,6.35,2026-12-14 14:16:10
-4ee17b37-b704-4f89-87d6-c90f8a9598c4,Lad 0,collectible,50,2026-12-14 14:16:10
-3dafcc8b-8d34-4083-a700-4b094303b241,Sung Jinwoo - Shadow Monarch Frame,collectible,10.9,2026-12-14 14:16:10
-26734b47-2b6e-42d0-8eac-63ab25d98ac7,Bi Yan Yin Rong,collectible,3.1,2026-12-14 14:16:10
-bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,3,2026-12-14 14:16:10
-3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,29,2026-12-14 14:16:10
-d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,9.23,2026-12-14 14:16:10
-07923c5b-a878-483f-a408-2b203b5ff21e,I Regret Everything Immediately - Gold,collectible,30,2026-12-14 14:16:10
 77648516-37a8-4cd8-87f4-d0ea832ddb49,Bubbles,collectible,4000,2026-12-14 15:19:43
 9954145f-e85c-462e-b84b-2b50a3e3fbe9,Elsa,collectible,59.99,2026-12-14 15:19:43
 6d8ffc87-c8c7-4d76-8a21-144dcd199a8f,Bad Robot,collectible,1800,2026-12-14 15:19:43
@@ -3785,3 +3755,12 @@ b72f0788-948e-4e0a-8c22-3e067e35634f,The Rabbbits Jukebox,collectible,1.5,2026-1
 30c99f6d-b603-47d4-a30b-626c9baa0ae2,1938 James Buchanan,collectible,1,2026-12-21 13:38:13
 d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,8.4,2026-12-21 13:38:13
 df4040f2-18a2-42d7-b67b-ede12c684102,BLAM!,collectible,1.2,2026-12-21 13:38:13
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,418,2026-12-21 14:42:23
+ac6b2087-e417-421f-8599-d486eb5881e2,DCon Mascot - Space Edition - Scott Tolleson,collectible,4440,2026-12-21 14:42:23
+0bfb1239-b03a-4084-bafe-770796eece82,Wolverine - Blue and Yellow suit,collectible,58,2026-12-21 14:42:23
+732ebe6c-ff00-404f-9f83-c94c32f8b6a5,Low Fidelity Chrome,collectible,4000,2026-12-21 14:42:23
+107f52b8-4494-4251-9193-ae32264f76fc,Ready For Action,collectible,5.5,2026-12-21 14:42:23
+6b480765-2dde-44e1-b6e6-d5dd4fef0c0e,A Close Call,collectible,30,2026-12-21 14:42:23
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,17.45,2026-12-21 14:42:23
+378f29fe-ba48-4e71-98d6-c84ab93ab4c7,Happy Lunar New Year! - Red,collectible,8.95,2026-12-21 14:42:23
+1e03369f-9703-4790-a441-23c894baf56d,1938 James K. Polk,collectible,1.05,2026-12-21 14:42:23
