@@ -1,22 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-d2a2df08-a4f3-4092-8533-04170c33ae55,Eye of Agamotto - Animated,collectible,1490.5,2026-12-16 10:19:48
-8854d1aa-b535-4a8d-9a7f-1392b8581136,John F. Walker,collectible,18.99,2026-12-16 10:19:48
-ba6c92e5-c8a0-406c-ad7c-9087858c1bb2,Infinity Gauntlet - Animated,collectible,75,2026-12-16 10:19:48
-ac501a79-5852-499a-9a0d-ec318ae7f249,Snow Globe - Neon Sign,collectible,8.5,2026-12-16 10:19:48
-31232a5e-f1b3-43a9-bb8b-94c3c36b406e,Day of the Dead Father,collectible,6.95,2026-12-16 10:19:48
-922fc0ba-2b30-4fcf-87e5-82c63f54748d,Deadpool,collectible,2.19,2026-12-16 10:19:48
-e151b717-14fd-4937-8a37-c9b24f9c5466,X-Men Deadpool,collectible,3.44,2026-12-16 10:19:48
-930d65c5-68db-4833-b585-ea9d47b26521,Fat Tony,collectible,5.99,2026-12-16 10:19:48
-36d4a1e9-2398-4262-ad35-251d5a868865,Kingpin,collectible,33,2026-12-16 10:19:48
-1a5043f9-62e3-4c12-896d-8fb46ddc6362,Dark Robin #2,collectible,9,2026-12-16 10:19:48
-2db2e5c8-17f0-4187-9006-c60d9d3c87a4,Darth Vader Bust - White Marble,collectible,16.5,2026-12-16 10:19:48
-57da1dfd-058b-48db-ab9a-f4fa82eb4db6,Death Trooper Helmet,collectible,2.99,2026-12-16 10:19:48
-07aa6fbe-d527-4b4d-bb19-cd3eb81ba3e1,Lounging Toby,collectible,1.22,2026-12-16 10:19:48
-2f46aeee-bc4c-4500-b115-454d338dbef4,VEVE SYNC,collectible,55,2026-12-16 10:19:48
-2f604b4d-fddf-4120-8dac-8dc4e80db3e3,Crimson Trooper - Crouching,collectible,9.9,2026-12-16 10:19:48
-ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,9,2026-12-16 10:19:48
-61fa958d-8683-41b5-8421-446732676d8e,Kahalo ver. Original,collectible,1.66,2026-12-16 10:19:48
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,3,2026-12-16 10:19:48
 ae29242b-05c3-4ddd-a03e-1f8da4f404f3,The Genesis Key,collectible,99000,2026-12-16 11:24:05
 3433ffd5-0721-4346-b556-8ff18d545c27,Mickey Sorcerer's Hat,collectible,104.5,2026-12-16 11:24:05
 041684b3-6516-4b47-878e-491604b36b26,Millennium Falcon Holodisk,collectible,5200,2026-12-16 11:24:05
@@ -3325,3 +3307,19 @@ ed14d888-8124-41c3-9200-f66b92c4a42a,Service is Success,collectible,8.58,2026-12
 7b970f74-5f79-47a6-b234-3816f2a40e3d,Record #1 - Living In Delusionville - Gold,collectible,8,2026-12-23 09:38:10
 4b64b4f1-66db-4c8e-a003-b8e9e9e823cc,1938 William Henry Harrison,collectible,1,2026-12-23 09:38:10
 4935dbdc-9f7c-4212-9662-3c2cd0e288fe,Josh Divine - Biting Vase - Teething Plant,collectible,4,2026-12-23 09:38:10
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,405,2026-12-23 10:41:50
+5a00c7ae-ce58-4b8e-91e4-62af4baac6e8,Pizza Planet Truck,collectible,39,2026-12-23 10:41:50
+2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,2.8,2026-12-23 10:41:50
+ab37308f-a1f8-4c67-8664-2ed76b13f914,The Thing,collectible,2.4,2026-12-23 10:41:50
+15399c5e-7cd8-46c3-9240-9db5794ceea3,Human Torch,collectible,3.9,2026-12-23 10:41:50
+4a8e584e-4cd0-47e8-8954-af74c52d90fe,Invisible Woman,collectible,2.1,2026-12-23 10:41:50
+d0003c1e-2e42-499e-9eb9-a9b002000071,T-47 Airspeeder - Black,collectible,500,2026-12-23 10:41:50
+bd16e6f6-1138-4083-8c0f-8e312c3c9450,Santa Comes Down the Chimney,collectible,4.99,2026-12-23 10:41:50
+36e21c12-b1a1-4f88-89d6-06a37e5cf604,Hoggle,collectible,2.75,2026-12-23 10:41:50
+12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,15.99,2026-12-23 10:41:50
+2d7523a7-e420-448f-acb4-31953c2fe2ea,GHOST,collectible,89.99,2026-12-23 10:41:50
+f675174d-d5da-42a1-9db1-7fb59a20fb91,Doctor Octopus,collectible,15.5,2026-12-23 10:41:50
+39c48ec7-93ac-4659-a351-cf46f5238b11,Edward - Roped Ascent,collectible,25,2026-12-23 10:41:50
+55297ef7-e914-4b49-ad89-3ace93941bc6,Die or Ride - Black and White,collectible,199,2026-12-23 10:41:50
+3825e36e-bc51-4ac0-83e1-7fdf2880ace1,Low Fidelity Veve Blue,collectible,30,2026-12-23 10:41:50
+b5ee952e-4674-41a1-a985-17664336e905,"Good Food, Good Fortune",collectible,2.45,2026-12-23 10:41:50
