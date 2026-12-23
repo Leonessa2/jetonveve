@@ -1,4 +1,36 @@
 uuid,name,categorie,floor_usd,ts
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,405,2026-12-16 21:08:28
+3433ffd5-0721-4346-b556-8ff18d545c27,Mickey Sorcerer's Hat,collectible,104.45,2026-12-16 21:08:28
+01d0a2d6-acf0-457d-9382-2705811f68d8,#21 Jim Lee The Joker,collectible,30,2026-12-16 21:08:28
+a642596a-72cb-4e46-97ce-2f2798a3412a,Cogsworth and Lumiere,collectible,15.51,2026-12-16 21:08:28
+0b56408b-874b-4fbb-a571-0f412cdccca5,Deadpool – Animated,collectible,34.99,2026-12-16 21:08:28
+8c984d73-0718-427e-870e-f558b01a653f,Spider-Man: Symbiote Suit,collectible,48.48,2026-12-16 21:08:28
+2e1dc20a-de45-4824-a3f2-e7a0874ee701,Johnny Storm - Classic Blue,collectible,15.51,2026-12-16 21:08:28
+f968c5ea-9b9f-4fd8-ad1b-db994db7e076,Valfré Zodiac Girls - Fire Signs – Aries,collectible,24,2026-12-16 21:08:28
+a5a669d8-75dc-4efd-b313-72d3cfdc0067,Santa on a Snowy Rooftop,collectible,3,2026-12-16 21:08:28
+c26e57d3-9613-470f-a2d8-6f448d76ec57,Crimson Trooper Helmet,collectible,15.55,2026-12-16 21:08:28
+ae7c2332-5623-4e84-a8c8-cf14b37bedcc,Ghost-Spider,collectible,9.99,2026-12-16 21:08:28
+f6894d7e-b148-4f5a-a848-b366a5edaa29,Edward - Pirate’s Rest,collectible,15.51,2026-12-16 21:08:28
+77fe6eff-5fb9-40d8-ac9c-42e23eb64863,Jawa 01,collectible,3,2026-12-16 21:08:28
+24a2244f-2c0c-40f4-9294-b68fd45acdd7,Mr. DNA,collectible,11.95,2026-12-16 21:08:28
+59f12148-7812-4565-a181-2d6cf0def697,Nebula,collectible,6.2,2026-12-16 21:08:28
+f4ba3117-9a23-4ab7-b489-2908ccb176c6,Sandman,collectible,11.99,2026-12-16 21:08:28
+debd6259-e153-491d-8448-f080aa20d36d,Mina,collectible,43.64,2026-12-16 21:08:28
+438c51d8-63a8-40c1-85e0-3f73a8af9c7c,Shredder - Fighting Stance,collectible,9.95,2026-12-16 21:08:28
+70005252-4f58-49b4-962d-e099f64cf57c,Record #2 - Fame Finds The Village Idiot - Gold,collectible,15.51,2026-12-16 21:08:28
+f04b6773-5813-4792-b3ae-8b2b33cefc04,VeVe Maintenance,collectible,17,2026-12-16 21:08:28
+ee7aea83-c0c1-4346-b4a6-a482d6aca04a,King Triton’s Palace Grounds,collectible,5,2026-12-16 21:08:28
+f578773f-012f-48b5-9156-117545e39739,Black Widow Nesting Doll,collectible,12,2026-12-16 21:08:28
+e1743ae5-27f8-4e49-975d-88b0d9674711,Toothy,collectible,3.5,2026-12-16 21:08:28
+d0122a89-aac8-4527-a413-7267041c59be,VeVe Reveal,collectible,13,2026-12-16 21:08:28
+30c99f6d-b603-47d4-a30b-626c9baa0ae2,1938 James Buchanan,collectible,1.5,2026-12-16 21:08:28
+030f6a26-a103-4569-8ae5-66f86fde005e,Sung Jinwoo - Aerial Strike Frame,collectible,1.95,2026-12-16 21:08:28
+383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.98,2026-12-16 21:08:28
+db32e4a3-e1c7-4f3f-a2c5-ae54ed27c637,1938 Rutherford B. Hayes,collectible,1.98,2026-12-16 21:08:28
+6185c05a-15a0-4df0-9b93-17cbd50bca97,Sabochan,collectible,3,2026-12-16 21:08:28
+cb514393-4ab4-4042-afcf-33e6083341ed,Collectors at Heart - Vinyl Pressing,collectible,1.24,2026-12-16 21:08:28
+f9b0cd1a-7796-43c4-afcf-ac938ba83f71,Jolene McBean,collectible,1.9,2026-12-16 21:08:28
+ef7162f6-67c6-46ed-a8c3-95ba5c61e999,The Organization (3 of 4),collectible,24,2026-12-16 21:08:28
 e5e96992-f142-4a39-8346-8d6f6c4b68f7,TRIPLE X-RAY,collectible,500000,2026-12-16 22:12:39
 ce1d4fe9-0b3d-463b-a620-942699a650b5,Franken Fat - Gold/Silver,collectible,1100,2026-12-16 22:12:39
 6d8ffc87-c8c7-4d76-8a21-144dcd199a8f,Bad Robot,collectible,1650,2026-12-16 22:12:39
@@ -3216,36 +3248,17 @@ dc1a93ca-1bd8-4465-bd88-d14066e78867,Holiday Elves - Elf with Teddy Bear,collect
 25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,2.49,2026-12-23 19:10:14
 b5d881ee-489b-4b13-8a1d-7785c7862818,Monovader - Lord of the Boom,collectible,2,2026-12-23 19:10:14
 2c3b5185-c87d-440e-a040-902aacc1d57d,Monovader - Blue Mic Theory,collectible,2.5,2026-12-23 19:10:14
-4b3b200b-8469-43a2-aa68-114a4d9e0306,Spider-Man – Jump into Action,collectible,62,2026-12-23 21:18:49
-4e358881-d6e6-41a0-ad3c-8b3021128af0,Luke Skywalker: Jedi,collectible,240,2026-12-23 21:18:49
-3a867661-d468-4559-884f-777a86ec8eda,Pluto,collectible,24.95,2026-12-23 21:18:49
-bb17655f-b0d9-408a-8fd8-f30368943bc1,CHOICES (Underbrush),collectible,1150,2026-12-23 21:18:49
-aa9e9b2e-32f5-4ba1-8aa9-67c3446bbb61,Moonraker - UK Quad Poster,collectible,170,2026-12-23 21:18:49
-a3823ed6-2f7b-4fbc-8647-7a20f161c3a0,Stitch Poster,collectible,450,2026-12-23 21:18:49
-66b61c70-1953-48c0-9557-281671cd3d29,Coca-Cola Creations Footprint,collectible,15,2026-12-23 21:18:49
-ebf0810d-353d-49d2-9fd8-032aaae61f6a,Magic Lamp from Aladdin,collectible,11.9,2026-12-23 21:18:49
-462c5fbb-fc0d-4aec-b7e8-856dea8b4963,Kylo Ren,collectible,6.35,2026-12-23 21:18:49
-b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,2.65,2026-12-23 21:18:49
-4fa83d2a-09a2-47a9-a476-79ae00362be4,Star Wars Episode IV: A New Hope - Luke and Vader,collectible,65,2026-12-23 21:18:49
-7528dee9-9938-42c1-9561-468154c20a56,Galactus - Cosmic Devourer,collectible,8.95,2026-12-23 21:18:49
-73e1e322-b59c-4a65-983d-9d58c7b10434,Coca-Cola Holiday Caravan,collectible,9.65,2026-12-23 21:18:49
-9d3783e8-05f7-4e20-b1f7-2c3b520ab3ee,Mr. Toad's Wild Ride,collectible,29.99,2026-12-23 21:18:49
-0b9cbb5a-7c04-4b6c-ab53-e401c6096618,Lunar New Year: Snake,collectible,5,2026-12-23 21:18:49
-b583108d-f77c-4399-a91e-0fb59ccbba47,Big Bird - Animated Gold,collectible,66,2026-12-23 21:18:49
-6ce1c832-7253-4dd3-b0e9-d8292fcb4462,Always Somewhere Else - Roji,collectible,36.95,2026-12-23 21:18:49
-6deecf7a-a87b-4994-9c15-97c8b9e9c01c,Safin's Lair,collectible,5.74,2026-12-23 21:18:49
-32a83155-0ef9-4262-85c7-874bb4782017,Surfs Up,collectible,13.75,2026-12-23 21:18:49
-94f72775-7b61-4e82-9f93-58e03cf89d2e,Her Majesty Special Edition,collectible,199,2026-12-23 21:18:49
-c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,52.5,2026-12-23 21:18:49
-336b962c-792c-487d-bf8b-f8868302f8d6,MYO - Blue,collectible,47.5,2026-12-23 21:18:49
-0764efd5-2967-4f8e-89c5-e5839123f198,Chewbacca And Family Wish You a Happy Holiday,collectible,14,2026-12-23 21:18:49
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,6.5,2026-12-23 21:18:49
-4d18f169-e8d4-4a10-a783-a53db7363f6f,Female Eivor - Flame of the Fjord,collectible,10.99,2026-12-23 21:18:49
-438c51d8-63a8-40c1-85e0-3f73a8af9c7c,Shredder - Fighting Stance,collectible,8.99,2026-12-23 21:18:49
-af618dbe-21ce-4e23-8610-82f447448bf7,Camera Rolling,collectible,19.99,2026-12-23 21:18:49
-7dba3b40-2198-4e9a-92dc-4f4874c30e39,Night Trooper - Unleashed,collectible,19.75,2026-12-23 21:18:49
-ec460953-de8a-4649-8a68-666bb2f2168b,Weakest Hunter - Frame,collectible,2.8,2026-12-23 21:18:49
-2f604b4d-fddf-4120-8dac-8dc4e80db3e3,Crimson Trooper - Crouching,collectible,8.95,2026-12-23 21:18:49
-30700600-f3ad-4f78-a775-c84e7b056abe,Graffi ver. Green,collectible,9.9,2026-12-23 21:18:49
-860260bd-b5dc-444a-a56e-946b4a0e5dac,Dankenstein - Gold,collectible,95.55,2026-12-23 21:18:49
-73255fe7-c9e7-489a-a3bd-547b9b87a8a5,Ash,collectible,3.45,2026-12-23 21:18:49
+62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,899,2026-12-23 20:14:25
+5cd65143-b35b-4757-bb7a-275775e39eb0,Nostromo Corridor,collectible,167.71,2026-12-23 20:14:25
+d4a983b5-07d5-4b85-afbf-23df999abe11,You Ain't Seen Nothin' Yet!,collectible,50,2026-12-23 20:14:25
+c74cbe94-dd42-4aa4-99db-6555e5ecc21e,Channel 6 Van,collectible,10.5,2026-12-23 20:14:25
+3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,7,2026-12-23 20:14:25
+6db92658-cab4-4bcf-a57b-0e0f9f6750fb,‍‍Mimban Trooper,collectible,2.21,2026-12-23 20:14:25
+785c098f-b182-4056-a5cf-cc7ca15237ab,Snow Globes - Block of Four,collectible,35,2026-12-23 20:14:25
+d80a3c0c-9bea-494e-8f0f-e1154f78f11a,D&D Big Apple,collectible,37,2026-12-23 20:14:25
+12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,14.99,2026-12-23 20:14:25
+af618dbe-21ce-4e23-8610-82f447448bf7,Camera Rolling,collectible,17.5,2026-12-23 20:14:25
+90acdef7-6742-4068-a248-e2263cb07fa9,Lad 4,collectible,45.67,2026-12-23 20:14:25
+d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,8.7,2026-12-23 20:14:25
+da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,22.5,2026-12-23 20:14:25
+99d54be9-655c-439a-9414-f723c611aaac,Transport Module - Battle Worn,collectible,20,2026-12-23 20:14:25
