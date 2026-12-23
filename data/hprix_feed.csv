@@ -1,15 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-ad039541-890c-4277-8c04-b6ab6a19f656,Elsa,collectible,208,2026-12-16 18:54:11
-68b32df0-5f80-4e31-8a4d-d0d5e8b3c436,1:1 Glider - Animated,collectible,31.5,2026-12-16 18:54:11
-91c62af2-5b60-4a7c-a14d-9ec8eee3e013,Snow White,collectible,11,2026-12-16 18:54:11
-930c5cc0-0f57-4394-bbb5-3ef5c39cea62,Johnny Storm - Controlled Burn,collectible,98,2026-12-16 18:54:11
-3b60ba90-2786-4fb0-8e59-372423540fe3,Eternal Winter,collectible,14.99,2026-12-16 18:54:11
-ca048ce7-e56d-48ba-b1ed-fe3aba790176,ZOFFY,collectible,4.1,2026-12-16 18:54:11
-457030d3-4f72-450c-ba2c-70c6aa10b366,Ezio Auditore da Firenze,collectible,6.99,2026-12-16 18:54:11
-fdf192f7-c406-41db-86c4-fcf5c8451b71,Ant-Man,collectible,5.1,2026-12-16 18:54:11
-158cf956-dbe3-48f4-9d41-68fa97acf97e,Kaiju Tokimon,collectible,4.45,2026-12-16 18:54:11
-ebb6a9d6-fdce-4bba-bcb2-ba30d20fd890,Alert,collectible,3,2026-12-16 18:54:11
-ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,10.5,2026-12-16 18:54:11
 cd22d5da-11d3-4dd9-b441-3656340d3948,The King of Cameos - Gold & Silver Edition,collectible,80,2026-12-16 20:04:04
 9df59b34-4aa2-44c5-9ba8-101f9f31bff8,S3LF MADE - Brett Crawford,collectible,1700,2026-12-16 20:04:04
 5c20a964-f305-4297-a8f0-2ced4d52dc46,Stan Lee Fine Art Collectible - Burton Morris,collectible,89,2026-12-16 20:04:04
@@ -3269,3 +3258,27 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 84964212-3fb9-4248-a0e5-012e5a104609,Snow Globes - Christmas tree,collectible,5,2026-12-23 18:07:32
 d2e7d889-d5d5-43c1-a133-58e58514a272,Chestburster,collectible,10,2026-12-23 18:07:32
 c2230b04-6a0d-4cdd-a80b-76585dd36dc0,1938 Zachary Taylor,collectible,1.5,2026-12-23 18:07:32
+75f29aa3-0cb9-49a7-822b-c0805d5eb76c,Chucky: Bloody Valentine,collectible,444,2026-12-23 19:10:14
+606b52d3-4562-4e3f-b217-e1b60efd6f7d,Chip n’ Dale,collectible,48,2026-12-23 19:10:14
+af02ad4f-100c-4995-810f-376c6854b00e,Disney D,collectible,22,2026-12-23 19:10:14
+0b9cbb5a-7c04-4b6c-ab53-e401c6096618,Lunar New Year: Snake,collectible,20,2026-12-23 19:10:14
+6c1095fe-1a9d-49db-8215-2335a9808f63,Joan Of Arc,collectible,89,2026-12-23 19:10:14
+119e5750-cb5b-49a3-bb88-f7979ee98480,Blue Animated 1,collectible,18,2026-12-23 19:10:14
+9200fc5a-9913-45cd-addf-5c17bdd006b3,Starlight Orb,collectible,6.29,2026-12-23 19:10:14
+e84cb947-3c97-486c-9b6b-f299af4cc6b9,Cookie Monster - Gold,collectible,14.99,2026-12-23 19:10:14
+b66fc49c-1b29-409f-aa7c-241b9932c23a,Doctor Doom - Original,collectible,549,2026-12-23 19:10:14
+a226b4ca-a314-4665-8021-953622add643,Dave Pressler - Shut Up And Paint!,collectible,30,2026-12-23 19:10:14
+0c6af189-3d90-4fdd-b28b-a60c8d42ec7b,Rushing Toby,collectible,2.4,2026-12-23 19:10:14
+9e0ec309-fc0b-4286-b116-a607ee2e7cc3,Holiday Elves - Block of Four,collectible,8.5,2026-12-23 19:10:14
+785c098f-b182-4056-a5cf-cc7ca15237ab,Snow Globes - Block of Four,collectible,34,2026-12-23 19:10:14
+193323d3-79fe-4b42-b144-ef1c227aaca1,Death Trooper - E-11D Blaster Rifle,collectible,2.49,2026-12-23 19:10:14
+b028d187-a551-4fca-a606-61b81a39dca8,Specimen #72,collectible,2.9,2026-12-23 19:10:14
+b7caf1f1-8199-4ecf-806a-7f7078e01305,Edo Stormtrooper,collectible,6,2026-12-23 19:10:14
+dc1a93ca-1bd8-4465-bd88-d14066e78867,Holiday Elves - Elf with Teddy Bear,collectible,1.48,2026-12-23 19:10:14
+84964212-3fb9-4248-a0e5-012e5a104609,Snow Globes - Christmas tree,collectible,4.95,2026-12-23 19:10:14
+81cb0032-6589-41e2-ad05-f12815a5fba9,David - Golden Path,collectible,9,2026-12-23 19:10:14
+46d1d512-9e49-4db2-8f1e-8a2c239ec66d,Snow Globes - Santa Claus,collectible,2.2,2026-12-23 19:10:14
+36870fc2-0fa9-47f8-937c-b56eb1288ad2,Single 5s 'Mount Cook' gummed stamp,collectible,2.93,2026-12-23 19:10:14
+25e356b1-4ec9-42c0-8f8d-f26c22aaa31a,Kickstand - Clear,collectible,2.49,2026-12-23 19:10:14
+b5d881ee-489b-4b13-8a1d-7785c7862818,Monovader - Lord of the Boom,collectible,2,2026-12-23 19:10:14
+2c3b5185-c87d-440e-a040-902aacc1d57d,Monovader - Blue Mic Theory,collectible,2.5,2026-12-23 19:10:14
