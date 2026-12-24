@@ -1,24 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,165,2026-12-17 06:52:13
-e6e5683f-5b64-4842-8f74-912a0fc919ba,Homer & Bart,collectible,57,2026-12-17 06:52:13
-eb321892-c7da-4d10-a2c8-1f515f4de5a3,Top Loader - Gold,collectible,44444,2026-12-17 06:52:13
-cccc8176-f806-490d-be7a-5fe3e7ea0e4b,Green Goblin,collectible,57.5,2026-12-17 06:52:13
-62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,899,2026-12-17 06:52:13
-b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,2.9,2026-12-17 06:52:13
-7384abab-ff07-4cf8-8d3e-2085e4945f75,#76 Robin,collectible,5,2026-12-17 06:52:13
-beeb8c8f-662e-4cf4-878f-9276d60b8c08,Let’s Begin!,collectible,3.3,2026-12-17 06:52:13
-f89af751-7576-4091-a27c-9b7bb767096b,Mysterio - Master of Illusions,collectible,11.85,2026-12-17 06:52:13
-f9f80a96-fd46-4967-aef2-3571369639f7,Mr. Knight 2,collectible,5.5,2026-12-17 06:52:13
-d3773a79-cb8e-4071-a607-c3e5caae15b1,Christmas with the Super Heroes,collectible,22,2026-12-17 06:52:13
-a0a401e5-86ce-4522-80f5-f342bb554582,Peter Quill,collectible,5,2026-12-17 06:52:13
-2dbdb7e3-6f49-4210-a050-a6b812e4caad,Aaron,collectible,1.9,2026-12-17 06:52:13
-f87f1feb-a221-4003-b34a-664fd6878396,Mariachi - Guitar Player,collectible,2.5,2026-12-17 06:52:13
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,6.35,2026-12-17 06:52:13
-7b609421-a92f-42c7-963f-ce3514a8a07d,Emily & The Strangers,collectible,6,2026-12-17 06:52:13
-4836f896-a3b1-4539-a79f-1b0a26bd5a25,Rat,collectible,2.6,2026-12-17 06:52:13
-a4264762-972a-42de-9bca-4a980e0e6573,Foot Soldier - Laser Rifle,collectible,299,2026-12-17 06:52:13
-9098e401-a9f0-4351-8160-110afd85c06b,Lazy Sunday Afternoon ver. Original,collectible,1.18,2026-12-17 06:52:13
-1f0a1a89-e8d4-4d4c-a841-3ffa19df4d01,David’s Doo Black,collectible,1.68,2026-12-17 06:52:13
 6d0d3e7e-502d-4e49-abf5-e7e5ed978e1d,Goblin Knight,collectible,78,2026-12-17 07:53:35
 a046c872-8c13-4877-b705-7eb3a09bf8ee,Snow Globe - Coke Bottle,collectible,60,2026-12-17 07:53:35
 3d38c822-050f-42bf-a382-f209819911e4,Deadpool – Deck The Halls,collectible,4,2026-12-17 07:53:35
@@ -3192,3 +3172,23 @@ cac60134-17f8-40d5-988f-f911652e1a12,VeVe Common General Admission Ticket - NYCC
 4ed555bb-e861-4923-b047-95006e7526e5,Views of Our Planets - Mars,collectible,3.2,2026-12-24 05:51:53
 86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.19,2026-12-24 05:51:53
 b07a5ea1-421a-44ea-b0cf-1236e057a0d3,The Jellyfish Jaunte,collectible,7,2026-12-24 05:51:53
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,411,2026-12-24 06:55:37
+85c100df-a1e0-42e7-91b2-cb953340fef6,C-3PO,collectible,983.61,2026-12-24 06:55:37
+75e96af3-d4c4-4823-91ed-ea5fe3b7dcf2,Starfire,collectible,150,2026-12-24 06:55:37
+cce8fa78-6f6c-4289-a314-0fcf5f8d64f7,Training Cyclops,collectible,2500,2026-12-24 06:55:37
+0b129e4e-3a34-464d-8f6f-6ec4334909dc,Black Panther – Vibranium Warrior,collectible,13.9,2026-12-24 06:55:37
+75677539-6781-4d04-9361-54a43fd8ad17,The Skywalker Lightsaber,collectible,5.5,2026-12-24 06:55:37
+28ed3953-b326-4d02-aa27-d472e939f213,One Above All,collectible,199,2026-12-24 06:55:37
+12f57d47-86bc-440e-a88a-2b44337ac54b,The Punisher - Armored Vigilante,collectible,219.99,2026-12-24 06:55:37
+7a6ca21e-6cfa-4cc7-8836-d2614578c960,Powdered Toast,collectible,1950,2026-12-24 06:55:37
+17e0ad50-e443-46f9-9016-0f79c5753a7a,Kaiju Tokigold,collectible,86.15,2026-12-24 06:55:37
+31572cb5-b90f-47cc-82e9-c8751ccf0a70,Buzz Lightyear – Galactic Guardian,collectible,10.99,2026-12-24 06:55:37
+2130c3b0-6f36-4c74-8f08-b738e4dda147,Flying Balloons Girl (Black Edition),collectible,58.99,2026-12-24 06:55:37
+e6df8654-5245-4b6d-83b0-f5f80f1a6f61,ILLAZILLAZ (Earth Element) - TNES,collectible,11.99,2026-12-24 06:55:37
+6e5f4b19-fb4d-40c3-8338-f470221f3c25,Lumière,collectible,3.45,2026-12-24 06:55:37
+582171b4-047f-4d3e-8c41-987fe0f9f7f4,Learner Jake,collectible,4.99,2026-12-24 06:55:37
+e093ba4f-4811-4b7c-aa10-f999e216f844,Speedy The Racing Snail,collectible,4.99,2026-12-24 06:55:37
+46d1d512-9e49-4db2-8f1e-8a2c239ec66d,Snow Globes - Santa Claus,collectible,1.5,2026-12-24 06:55:37
+225ca2b6-d7d0-4c47-b618-4bf0e8e2ce42,Matt Murdock - The Vigilant Defender Special Edition,collectible,20,2026-12-24 06:55:37
+623d2c10-c843-4de5-9beb-2c74cf5460df,Gambit - Trenchcoat Tactician Special Edition,collectible,15,2026-12-24 06:55:37
+b983ef4c-8054-46c2-97b0-89b153e8f1cc,Views of Our Planets - Neptune,collectible,6,2026-12-24 06:55:37
