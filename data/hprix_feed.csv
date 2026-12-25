@@ -1,22 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1599,2026-12-18 10:43:29
-e6e5683f-5b64-4842-8f74-912a0fc919ba,Homer & Bart,collectible,49,2026-12-18 10:43:29
-77648516-37a8-4cd8-87f4-d0ea832ddb49,Bubbles,collectible,429,2026-12-18 10:43:29
-c7ee25ad-cc35-4124-860b-778d53ad156c,Mojo Jojo,collectible,38,2026-12-18 10:43:29
-cb508977-583e-48b0-9459-019fb07752d6,Mariachi Souvenir Sheet,collectible,99.99,2026-12-18 10:43:29
-1f7f450e-d3af-451c-978b-158aad824e9d,Storm – Mistress of the Elements,collectible,5,2026-12-18 10:43:29
-c61291f1-af7e-4016-ba93-708ade3c1eaf,Professor X,collectible,71.05,2026-12-18 10:43:29
-e342f3a5-9c98-4ec3-ad2d-2112b6bf3c0f,Deadpool the Duck,collectible,34,2026-12-18 10:43:29
-2f5e2be9-0cfa-4ca4-b763-2a0729dc57ff,Inked Stories (Eve),collectible,69,2026-12-18 10:43:29
-ad631f86-3ea0-4e6b-8e24-0f96c66a0f85,1938 The White House,collectible,29.8,2026-12-18 10:43:29
-a74f1cdf-2a37-41a5-adeb-ac975ac647b1,Soul Stone,collectible,2,2026-12-18 10:43:29
-616429e9-1288-45a4-b7ac-ea8af9431c19,Beta the New Kid in Town,collectible,4.35,2026-12-18 10:43:29
-f20b6280-e9c4-481e-9a67-549fa354bb67,Gambit - Glowing Kinetic Fury,collectible,29.99,2026-12-18 10:43:29
-0117f97c-9fe1-4735-b850-47dcb0b44d44,Rogue - Legacy Heroine,collectible,20,2026-12-18 10:43:29
-46d1d512-9e49-4db2-8f1e-8a2c239ec66d,Snow Globes - Santa Claus,collectible,3.24,2026-12-18 10:43:29
-b78505b5-9cdd-414b-b43e-c73a1f6191df,Creepshow Tombstone - Vol. 2 Issue 2,collectible,4,2026-12-18 10:43:29
-18b6eb36-7d7e-4172-ac60-2d155b4d5f2e,Tent Stand - Black,collectible,2,2026-12-18 10:43:29
-f9b0cd1a-7796-43c4-afcf-ac938ba83f71,Jolene McBean,collectible,1.9,2026-12-18 10:43:29
 107572e7-d947-4cc0-b8dc-af5e16233566,Bucky Barnes - On Guard,collectible,40,2026-12-18 11:49:44
 4335c686-74e9-4ce2-91ca-7de7e40bb70f,Mayor of Townsville,collectible,88,2026-12-18 11:49:44
 b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,2.7,2026-12-18 11:49:44
@@ -3152,25 +3134,21 @@ c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,24,2026-12-25 08
 30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,4.5,2026-12-25 08:36:26
 c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.25,2026-12-25 08:36:26
 c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2.19,2026-12-25 08:36:26
-31e89ed2-c694-41cb-944d-e0636dece312,Belle,collectible,22.5,2026-12-25 09:39:49
-3d1cbbec-65a6-4f2b-9a21-74be61438ad7,Violet,collectible,24.25,2026-12-25 09:39:49
-90c5b82b-983f-4417-be09-2c6edd456898,Dark Robin #3,collectible,6.25,2026-12-25 09:39:49
-ed1533cd-1a17-4968-b8d6-9a8f57e052ee,Boba Fett’s Chest Plate,collectible,9.95,2026-12-25 09:39:49
-f19b84e8-7d86-46a6-b180-ed0edd777e5c,Edo Imperial Royal Guard - Pierce Through,collectible,24.9,2026-12-25 09:39:49
-d23fe8eb-7882-40fc-8e4d-16a0f81e1847,B-Rank Essence Stone,collectible,2.9,2026-12-25 09:39:49
-185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,3,2026-12-25 09:39:49
-3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,129,2026-12-25 09:39:49
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.2,2026-12-25 09:39:49
-c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,24.99,2026-12-25 09:39:49
-51405ddc-4d53-4814-be00-9a99581ab6ed,Hammerhead Shark Car,collectible,2.39,2026-12-25 09:39:49
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,4.9,2026-12-25 09:39:49
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.8,2026-12-25 09:39:49
-5be986cb-ce39-4d19-9f99-9b9c7dfbb15a,Hear More Evil Monkey - Gold,collectible,685,2026-12-25 10:43:06
-2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,6.49,2026-12-25 10:43:06
-53057d99-ac36-4dd2-b28a-8aa22d9f0b51,Ben Reilly - Acrobatic Arachnid,collectible,23,2026-12-25 10:43:06
-8126c77c-ac97-4851-83be-4f95e29b9ec4,Year of the Rat,collectible,90,2026-12-25 10:43:06
-2851a4fe-65d5-4421-a406-a6dd778c3fa6,Invisible Woman – Animated,collectible,17,2026-12-25 10:43:06
-3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,99,2026-12-25 10:43:06
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,5,2026-12-25 10:43:06
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.49,2026-12-25 10:43:06
-c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2.5,2026-12-25 10:43:06
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,412,2026-12-25 11:47:20
+a605b45c-c809-40d4-a98b-b5daa200a696,Black Panther – Ultimate Animated,collectible,99,2026-12-25 11:47:20
+258379d9-b2e1-48c4-8641-6c98771a6ebe,Master Splinter - Zen Pose,collectible,8888,2026-12-25 11:47:20
+6c1095fe-1a9d-49db-8215-2335a9808f63,Joan Of Arc,collectible,48,2026-12-25 11:47:20
+d97c812f-9410-4adf-8afc-0100a42cd7bc,Ralph,collectible,32.1,2026-12-25 11:47:20
+5789d5e0-4f21-4ee9-8872-827e22cafeed,Smorkin’ Labbit - Red,collectible,11.44,2026-12-25 11:47:20
+4ee198eb-1dd7-435c-9967-63297f2eb4e0,Count Calorie,collectible,17.45,2026-12-25 11:47:20
+1a5043f9-62e3-4c12-896d-8fb46ddc6362,Dark Robin #2,collectible,8.7,2026-12-25 11:47:20
+6535d69a-ac95-4da3-bd1a-4245808e4b21,Fantastic Four Holiday Card,collectible,24.99,2026-12-25 11:47:20
+58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,21.6,2026-12-25 11:47:20
+545f8c91-7a0e-4bd4-83d5-c806fe2d832b,Foam Machine,collectible,8.7,2026-12-25 11:47:20
+dc44e59b-0a09-4de3-8e03-c9265e6ea1a7,Kickstand - Chrome,collectible,18,2026-12-25 11:47:20
+4c293774-3508-46ca-a187-f388fa3cd939,You Picked the Wrong Fight - Gold,collectible,150,2026-12-25 11:47:20
+6349dfe7-562a-4fe7-ab8d-0723494f114c,Bandy,collectible,10.9,2026-12-25 11:47:20
+91dda20b-2f0d-4010-a9c3-7ccbb3830d31,You Saw Nothing,collectible,16,2026-12-25 11:47:20
+30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,4.9,2026-12-25 11:47:20
+e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,2,2026-12-25 11:47:20
+3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1,2026-12-25 11:47:20
