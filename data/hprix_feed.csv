@@ -1,19 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-5fd09e1f-58f8-467f-9e78-d64f6e3a69b9,R2-D2,collectible,120,2026-12-18 23:41:31
-08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,186,2026-12-18 23:41:31
-ad039541-890c-4277-8c04-b6ab6a19f656,Elsa,collectible,238,2026-12-18 23:41:31
-101b30a5-9ace-4261-b419-fc3e0518e384,Human Torch - Flame On,collectible,238,2026-12-18 23:41:31
-cdce3d25-b015-4565-8097-81bbfc524e54,Daredevil,collectible,19.99,2026-12-18 23:41:31
-2ff8504e-a8f3-4ea6-aa7e-5652c6645796,Dumbo,collectible,43.78,2026-12-18 23:41:31
-f11b589e-3e77-4f15-a585-655f6bba96a2,Shredder - Lunging Blades First,collectible,115,2026-12-18 23:41:31
-800c6f1b-387c-4225-8852-2b53e07c30e3,The Golden Minion,collectible,300,2026-12-18 23:41:31
-80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,12.98,2026-12-18 23:41:31
-37a67fd7-bc6f-4902-b73e-9d175399bd03,Wolverine - Battle Ready,collectible,8.99,2026-12-18 23:41:31
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,4,2026-12-18 23:41:31
-13ed820e-e940-4713-9c60-640586c5f6c9,Buta,collectible,13.5,2026-12-18 23:41:31
-bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,2.99,2026-12-18 23:41:31
-b78505b5-9cdd-414b-b43e-c73a1f6191df,Creepshow Tombstone - Vol. 2 Issue 2,collectible,6.6,2026-12-18 23:41:31
-258379d9-b2e1-48c4-8641-6c98771a6ebe,Master Splinter - Zen Pose,collectible,40,2026-12-18 23:41:31
 9df59b34-4aa2-44c5-9ba8-101f9f31bff8,S3LF MADE - Brett Crawford,collectible,1500,2026-12-19 02:54:20
 2d980362-7129-4c34-96e2-e939f5e89318,Hooverville Labbit - Rubberleg Colorway,collectible,48,2026-12-19 02:54:20
 cb508977-583e-48b0-9459-019fb07752d6,Mariachi Souvenir Sheet,collectible,75,2026-12-19 02:54:20
@@ -2895,3 +2880,20 @@ e89f25d1-f0ce-4700-9ea2-b0055470ac5b,Kamakaze,collectible,19.99,2026-12-25 23:40
 74ffff21-4447-4ce3-a62f-610747e8afdf,Snow Globes - Snowman,collectible,1.5,2026-12-25 23:40:01
 383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.19,2026-12-25 23:40:01
 01a4872a-2153-495c-a7d5-30011f312180,Is That All You've Got? - Gold,collectible,39,2026-12-25 23:40:01
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,8.66,2026-12-26 00:43:59
+f5a393e0-13d2-40a3-8c6f-075709139d24,Daisy Duck,collectible,7.5,2026-12-26 00:43:59
+cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,29.99,2026-12-26 00:43:59
+47bc3ff2-0185-4ae6-9ce8-94c0c5c56195,Record #7 - Bunnny's Rap - Gold,collectible,77,2026-12-26 00:43:59
+5497ea9d-fe33-40c2-9522-e69ebcec2bd2,Super Grover,collectible,26,2026-12-26 00:43:59
+62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,289,2026-12-26 00:43:59
+d8a1dc4b-e648-4227-8392-1d8974b32fd1,Baby Velociraptor in egg,collectible,16,2026-12-26 00:43:59
+242fa477-1e0d-4ea7-bcad-e523bc2ae977,Transport Module,collectible,4.99,2026-12-26 00:43:59
+99d54be9-655c-439a-9414-f723c611aaac,Transport Module - Battle Worn,collectible,849,2026-12-26 00:43:59
+77857a70-edf2-4401-9798-93f63b941d60,Vulture,collectible,11.5,2026-12-26 00:43:59
+938f16bd-3671-4422-b7f2-2e724d3480c9,Hawkeye,collectible,4.5,2026-12-26 00:43:59
+fa602ce7-8fb5-4907-ae1f-d290e852b5b3,$3.30 Garden of Prosperity Stamp,collectible,6,2026-12-26 00:43:59
+ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,10.9,2026-12-26 00:43:59
+f1de663b-7b08-41a4-8ff9-6e21de97cd36,Giving and Receiving,collectible,1.8,2026-12-26 00:43:59
+c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.1,2026-12-26 00:43:59
+30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,3,2026-12-26 00:43:59
+c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2,2026-12-26 00:43:59
