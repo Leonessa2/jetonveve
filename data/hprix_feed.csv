@@ -1,21 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-39caa0d4-acd8-4b57-8c74-77f777370153,Dark Lord of the Sith,collectible,20,2026-12-20 00:14:10
-5e793266-6490-4e0f-8178-f9cfd02e3292,Darth Vader’s TIE Fighter,collectible,11.99,2026-12-20 00:14:10
-546d39b0-c7e7-4bef-b2ba-8bca695397a0,Nightcrawler,collectible,19.99,2026-12-20 00:14:10
-8e9682fc-9d88-4dad-a61e-74d743da57e7,#71 Batman,collectible,10,2026-12-20 00:14:10
-4038f22d-a3a7-4fd2-b59f-ca57fbe81668,Labbit Ornament,collectible,74.99,2026-12-20 00:14:10
-fdf96808-8a2a-4ff8-b5d9-a395c1b37d00,VeVe Flags - Portugal - 2025,collectible,99,2026-12-20 00:14:10
-80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.5,2026-12-20 00:14:10
-74724746-c601-48f3-bb7a-3b6e060d1e24,Flo Base,collectible,80,2026-12-20 00:14:10
-92635283-99b4-4597-ba69-01e39ccba334,Master Splinter - Father Figure,collectible,4,2026-12-20 00:14:10
-bae065cc-84f3-43a8-b9b3-27e6776b9274,Death Trooper - DLT-19D Heavy Blaster Rifle,collectible,2.48,2026-12-20 00:14:10
-fe41c4ee-59ac-421f-8919-4e119eb29825,Holiday Elves - Elf with Model Rocket,collectible,2,2026-12-20 00:14:10
-9c93d4b4-2dab-4c9d-b5e2-0f29e791bd39,Electro,collectible,6,2026-12-20 00:14:10
-185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,2.99,2026-12-20 00:14:10
-379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,2.39,2026-12-20 00:14:10
-53d46f81-5fea-49eb-880c-307ab7ab2be0,NIGHT SHIFT,collectible,7.39,2026-12-20 00:14:10
-e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,1.99,2026-12-20 00:14:10
-3417f555-0e00-463e-a4b6-d0a596240456,Is That All You've Got?,collectible,1,2026-12-20 00:14:10
 6a772acf-4006-4dd2-b325-882f6b2fca2e,WALL•E,collectible,32.5,2026-12-20 01:17:23
 714686f5-ea2a-41ae-b2c5-b09b79ea69b2,UCI Italy Blue and Beta,collectible,149,2026-12-20 01:17:23
 a046c872-8c13-4877-b705-7eb3a09bf8ee,Snow Globe - Coke Bottle,collectible,44.98,2026-12-20 01:17:23
@@ -2812,48 +2795,18 @@ d5eab56b-ce0b-4db6-a4a5-f8edf5a1e5df,Grawlix,collectible,9.77,2026-12-26 22:04:2
 0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,5.99,2026-12-26 22:04:29
 cb514393-4ab4-4042-afcf-33e6083341ed,Collectors at Heart - Vinyl Pressing,collectible,1.29,2026-12-26 22:04:29
 09db976a-224c-4288-a903-dd0246eb200b,Thor - Action,collectible,6,2026-12-26 22:04:29
-01d0a2d6-acf0-457d-9382-2705811f68d8,#21 Jim Lee The Joker,collectible,30,2026-12-26 23:08:28
-da4f0ab8-00be-498e-8784-bde7d0d105e2,#56 Bruce Timm Harley Quinn,collectible,24.95,2026-12-26 23:08:28
-2574a367-7ea1-4f57-be52-f226c2ed6e70,#89 Batman,collectible,9.99,2026-12-26 23:08:28
-fa0b161c-5a8d-42ed-9baa-1848c7e1a7da,Marvel Logo,collectible,42.5,2026-12-26 23:08:28
-79267624-235e-4256-803d-c20f7090695d,Batgirl,collectible,5.15,2026-12-26 23:08:28
-687ad0c0-c8b5-48a7-9ac9-792b8ef95981,Raphael - Classic (Special Edition),collectible,800,2026-12-26 23:08:28
-967e6313-09df-458c-9d97-ef05de184ee8,House of Cards (2019),collectible,141,2026-12-26 23:08:28
-a22b283f-496d-4c65-92e1-bfa709ff8cb5,King Triton,collectible,35.5,2026-12-26 23:08:28
-c62142c0-cf6b-4d96-92dd-ad0140ab0a41,Miles Morales,collectible,12.29,2026-12-26 23:08:28
-1ee4fd46-a2ab-4326-ba7b-917dd5985afe,Rewind Collective - Heart,collectible,17.68,2026-12-26 23:08:28
-ff13b7ac-7bfe-4bfb-9efa-1902fdc9a4ba,Kenneth Rocafort Batman,collectible,4.9,2026-12-26 23:08:28
-3f2c02a2-c2ef-45e0-bae2-4d509fb119f9,VeVe Heart Logo - VeVeVerse,collectible,48.5,2026-12-26 23:08:28
-4fedbd43-ba8e-45ec-8359-3d235ea17e60,Kingo,collectible,1.28,2026-12-26 23:08:28
-1394a278-329b-493f-8921-42e7a47463d3,Dark Robin #1,collectible,17.49,2026-12-26 23:08:28
-58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,29.99,2026-12-26 23:08:28
-242fa477-1e0d-4ea7-bcad-e523bc2ae977,Transport Module,collectible,4.5,2026-12-26 23:08:28
-98ca2db3-3319-4cd5-b814-b0cdbc070d1f,Coca-Cola – 1900 Bottle,collectible,5.75,2026-12-26 23:08:28
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,4.5,2026-12-26 23:08:28
-f19b84e8-7d86-46a6-b180-ed0edd777e5c,Edo Imperial Royal Guard - Pierce Through,collectible,19,2026-12-26 23:08:28
-ad8035ba-b971-4dc1-ba50-e5e0939adff2,Top Loader - Chrome,collectible,19,2026-12-26 23:08:28
-80c189c5-f4dd-47a7-96d3-c7febc37164a,Minion,collectible,24.99,2026-12-26 23:08:28
-91dda20b-2f0d-4010-a9c3-7ccbb3830d31,You Saw Nothing,collectible,23,2026-12-26 23:08:28
-c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,24.83,2026-12-26 23:08:28
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,1.99,2026-12-26 23:08:28
-c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,1.99,2026-12-26 23:08:28
-d042924f-2db9-4180-8d16-38bf4c9e5b9d,R2-D2,collectible,118.03,2026-12-27 00:12:01
-ac6b2087-e417-421f-8599-d486eb5881e2,DCon Mascot - Space Edition - Scott Tolleson,collectible,2500,2026-12-27 00:12:01
-3a179b42-be8c-4239-86a0-3bd5674cf304,ROSÉ – Open Heart,collectible,999,2026-12-27 00:12:01
-19c55785-624d-4d2f-95b0-c4a0b0c42f28,Elektra – Ultimate Animated,collectible,34.99,2026-12-27 00:12:01
-b52b5f5a-0420-44aa-8207-7401b180d120,The Man With The Golden Gun - Swedish Poster,collectible,85,2026-12-27 00:12:01
-47dd2556-6be7-4572-a234-453b667cfc8d,Wonder Woman,collectible,7,2026-12-27 00:12:01
-3aef8b4f-fe03-4fc9-aa77-cea709ec5988,All Aboard!,collectible,79,2026-12-27 00:12:01
-802a7639-0f8b-45f7-a828-64ae49727d38,Harley Quinn (John Timms),collectible,13.5,2026-12-27 00:12:01
-0bb3e894-aaec-417b-9038-9c87e0a99200,Forever,collectible,69,2026-12-27 00:12:01
-59b92dd6-4633-4da0-9d28-fa5349107513,Hank Pym,collectible,5.6,2026-12-27 00:12:01
-09081c27-09ed-4245-9521-5d864831e0bc,Winking Santa,collectible,2,2026-12-27 00:12:01
-916a3f70-ea93-468a-bd64-9c1db9200111,Janet Van Dyne,collectible,5,2026-12-27 00:12:01
-155b8332-6f29-42d3-bd68-f258b7bced30,Crimson Trooper - Shooting,collectible,149.99,2026-12-27 00:12:01
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,4.99,2026-12-27 00:12:01
-90acdef7-6742-4068-a248-e2263cb07fa9,Lad 4,collectible,55.9,2026-12-27 00:12:01
-185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,2.5,2026-12-27 00:12:01
-d1b6ffd3-6013-48be-8f82-06eb4519a4b2,Petunia,collectible,2.75,2026-12-27 00:12:01
-379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,2.5,2026-12-27 00:12:01
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,2.9,2026-12-27 00:12:01
-c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2.25,2026-12-27 00:12:01
+d605b979-df6b-43fb-a3be-9103dbd33baa,Addams Family Portrait,collectible,300,2026-12-27 01:16:43
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,13.85,2026-12-27 01:16:43
+df101af2-42fe-4af4-bc51-f8826a6022aa,I Have You In My Sights,collectible,38.5,2026-12-27 01:16:43
+a512f767-6f55-42d5-b489-a5dfaf7b0cc3,"Lights, Camera, Hijinks!",collectible,12,2026-12-27 01:16:43
+169bbc94-56cf-4f71-8891-354b05b0782f,AT-ST,collectible,16.49,2026-12-27 01:16:43
+6b496024-0a09-49be-b7f7-4ee655b38eea,Dogpool,collectible,17.99,2026-12-27 01:16:43
+b66fc49c-1b29-409f-aa7c-241b9932c23a,Doctor Doom - Original,collectible,579,2026-12-27 01:16:43
+d6188453-4f85-4b50-b20e-1c2e80efc5b0,Cora,collectible,3.9,2026-12-27 01:16:43
+c74cbe94-dd42-4aa4-99db-6555e5ecc21e,Channel 6 Van,collectible,10.99,2026-12-27 01:16:43
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.95,2026-12-27 01:16:43
+0eefeae3-c26a-4c95-b1a5-bd6803d4aeee,Lunar New Year: Dragon,collectible,2.89,2026-12-27 01:16:43
+db669ae6-e3bc-4f29-a31c-48572a97721e,Mercury Greaper - Sket One,collectible,19.99,2026-12-27 01:16:43
+2e4b12b2-09b9-438e-8561-0294a9ff3cfb,Shiny Caramel Rush,collectible,19.95,2026-12-27 01:16:43
+e207a244-bb16-4332-b081-997083f704d6,Santa's Sleigh - Gold,collectible,475,2026-12-27 01:16:43
+c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,24.82,2026-12-27 01:16:43
