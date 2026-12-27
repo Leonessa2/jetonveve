@@ -1,27 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-82ce36a6-ace4-4ce6-ba59-68307d0c217b,Professor Utonium,collectible,3200,2026-12-20 02:20:43
-eeb7939b-babf-4b2d-a078-36a40321043a,Ultraman Ace,collectible,57,2026-12-20 02:20:43
-3a867661-d468-4559-884f-777a86ec8eda,Pluto,collectible,25.75,2026-12-20 02:20:43
-de3f0581-210c-4866-a4eb-84112f8475ad,Yucky Charmer - Gold,collectible,222,2026-12-20 02:20:43
-63664689-b387-43f7-aad4-0c847658cd37,Tricky the Obese Bunny - Gold,collectible,195,2026-12-20 02:20:43
-d6012097-18c4-488b-8133-44b575447270,Mr. Mischief the Monkey Grin - Gold,collectible,95,2026-12-20 02:20:43
-0988f04a-e678-4797-9652-0142e3a37f8b,Just-Us (color),collectible,64,2026-12-20 02:20:43
-b66fc49c-1b29-409f-aa7c-241b9932c23a,Doctor Doom - Original,collectible,599,2026-12-20 02:20:43
-0606f20c-c5c0-45af-a49a-6d25e3d5ee96,Gambit - Kinetic Assault,collectible,120.22,2026-12-20 02:20:43
-f20b6280-e9c4-481e-9a67-549fa354bb67,Gambit - Glowing Kinetic Fury,collectible,65,2026-12-20 02:20:43
-e2786ce4-3883-457b-b8d4-7ac1a0748d67,Grenade Gold Edition,collectible,95,2026-12-20 02:20:43
-80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,14.14,2026-12-20 02:20:43
-55809cba-774b-48c7-905b-6ccdee05ffe3,The Genie,collectible,10,2026-12-20 02:20:43
-57c94f74-1d3c-4bc1-944b-8c5f95634c36,Aladdin,collectible,10,2026-12-20 02:20:43
-59b92dd6-4633-4da0-9d28-fa5349107513,Hank Pym,collectible,5.69,2026-12-20 02:20:43
-800c6f1b-387c-4225-8852-2b53e07c30e3,The Golden Minion,collectible,159,2026-12-20 02:20:43
-3f12e502-76f5-44bc-abe8-8aa06da72152,Scarlet Witch,collectible,6,2026-12-20 02:20:43
-5815ba10-688c-446a-9822-91cc3f8aa67a,Ovomorph,collectible,2.99,2026-12-20 02:20:43
-ec460953-de8a-4649-8a68-666bb2f2168b,Weakest Hunter - Frame,collectible,3,2026-12-20 02:20:43
-80c189c5-f4dd-47a7-96d3-c7febc37164a,Minion,collectible,24.99,2026-12-20 02:20:43
-81cb0032-6589-41e2-ad05-f12815a5fba9,David - Golden Path,collectible,9.5,2026-12-20 02:20:43
-c2230b04-6a0d-4cdd-a80b-76585dd36dc0,1938 Zachary Taylor,collectible,1.5,2026-12-20 02:20:43
-53d46f81-5fea-49eb-880c-307ab7ab2be0,NIGHT SHIFT,collectible,8,2026-12-20 02:20:43
 ac6b2087-e417-421f-8599-d486eb5881e2,DCon Mascot - Space Edition - Scott Tolleson,collectible,4500,2026-12-20 03:24:07
 63664689-b387-43f7-aad4-0c847658cd37,Tricky the Obese Bunny - Gold,collectible,175,2026-12-20 03:24:07
 4804e172-42a2-419f-b1f0-431ece52c00a,Deadpool – Ugly Sweater Party,collectible,5.48,2026-12-20 03:24:07
@@ -2816,3 +2793,31 @@ f1de663b-7b08-41a4-8ff9-6e21de97cd36,Giving and Receiving,collectible,1.99,2026-
 906fe78e-60ab-4d7e-bd1d-70d70fe10ba0,Lucky Peach,collectible,1.05,2026-12-27 02:20:04
 da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,29,2026-12-27 02:20:04
 c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,3.5,2026-12-27 02:20:04
+95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1590,2026-12-27 03:23:53
+cd22d5da-11d3-4dd9-b441-3656340d3948,The King of Cameos - Gold & Silver Edition,collectible,80,2026-12-27 03:23:53
+bc637552-5c39-4cf4-a5ae-164043df435b,Ride the Lightning Board,collectible,2100,2026-12-27 03:23:53
+5c20a964-f305-4297-a8f0-2ced4d52dc46,Stan Lee Fine Art Collectible - Burton Morris,collectible,95,2026-12-27 03:23:53
+219d14ac-23e9-4a1d-a9cb-ec009b31ebb1,A Happy Whistle,collectible,8,2026-12-27 03:23:53
+5b809323-f1c9-4297-ab7f-605bb398b246,Sung Jinwoo - Relentless Assault Frame,collectible,3000,2026-12-27 03:23:53
+1c2c833d-3e70-4e7e-b589-0c24832a58cd,Katara,collectible,23,2026-12-27 03:23:53
+b66fc49c-1b29-409f-aa7c-241b9932c23a,Doctor Doom - Original,collectible,650,2026-12-27 03:23:53
+94f72775-7b61-4e82-9f93-58e03cf89d2e,Her Majesty Special Edition,collectible,375,2026-12-27 03:23:53
+d4a983b5-07d5-4b85-afbf-23df999abe11,You Ain't Seen Nothin' Yet!,collectible,39,2026-12-27 03:23:53
+cbe550c6-847b-47ea-a5b4-89187cd8ef99,Sam Wilson - Action,collectible,9.23,2026-12-27 03:23:53
+576ad8fb-45f2-47aa-9b94-54fd80871aa0,Thanos - Marvel Metallic Red,collectible,49.99,2026-12-27 03:23:53
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,12.99,2026-12-27 03:23:53
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,10.75,2026-12-27 03:23:53
+800c6f1b-387c-4225-8852-2b53e07c30e3,The Golden Minion,collectible,199,2026-12-27 03:23:53
+58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,34.79,2026-12-27 03:23:53
+6363c45d-4e07-485a-ad8e-1bb4e22b3fff,Tanksy,collectible,719.5,2026-12-27 03:23:53
+8f2e4472-e04f-4113-ab71-106112df43cb,Wolverine - Old Man Logan,collectible,24,2026-12-27 03:23:53
+3b17751e-0e79-4a5e-b155-7896078cd1f8,Bob Gnarly,collectible,39,2026-12-27 03:23:53
+6535d69a-ac95-4da3-bd1a-4245808e4b21,Fantastic Four Holiday Card,collectible,17.49,2026-12-27 03:23:53
+d9c90e56-3022-460f-a6a9-ad3356c5668e,Creepshow Graveyard,collectible,36,2026-12-27 03:23:53
+ae2e5ac2-3158-49ea-8a0a-c498768625ff,Ghost Spider - Action,collectible,16,2026-12-27 03:23:53
+3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,4,2026-12-27 03:23:53
+e1bfbd3e-584f-40ef-b986-4fb4b7bf79e2,Grenade Orange,collectible,39,2026-12-27 03:23:53
+ad19dd92-4d70-4eed-9caf-6acfcbe026d1,The Blue One,collectible,20,2026-12-27 03:23:53
+9f84960d-a2da-4c16-9e55-5dfb799e88cb,Mimban Trooper - Running,collectible,2.95,2026-12-27 03:23:53
+82a6d503-2189-4014-86bb-c0f8f5900f8e,DCon Mascot – U.K. Edition,collectible,2,2026-12-27 03:23:53
+4b4323d3-9f00-48c6-a7c7-3bd1927b9bdb,Headspace Black Bear - Luke Chueh x Munkyking,collectible,2.55,2026-12-27 03:23:53
