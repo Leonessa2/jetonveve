@@ -1,25 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-aaf1a9b0-19b7-4226-9501-b42ef4bb8525,UCI Italy Dilophosaurus,collectible,17000,2026-12-23 04:18:01
-cce8fa78-6f6c-4289-a314-0fcf5f8d64f7,Training Cyclops,collectible,1799.99,2026-12-23 04:18:01
-52c36b99-b76b-4073-bfb7-49628c0ada34,Star Wars Episode IV: A New Hope,collectible,12.5,2026-12-23 04:18:01
-66b61c70-1953-48c0-9557-281671cd3d29,Coca-Cola Creations Footprint,collectible,7.99,2026-12-23 04:18:01
-19861993-902b-4a5a-a7d7-bd90a8cc5849,Honey Butt the Obese,collectible,26.5,2026-12-23 04:18:01
-c7ee25ad-cc35-4124-860b-778d53ad156c,Mojo Jojo,collectible,18.99,2026-12-23 04:18:01
-12f57d47-86bc-440e-a88a-2b44337ac54b,The Punisher - Armored Vigilante,collectible,177,2026-12-23 04:18:01
-3d38c822-050f-42bf-a382-f209819911e4,Deadpool – Deck The Halls,collectible,2.35,2026-12-23 04:18:01
-590afe3a-120d-4ff3-a983-0213765d6e45,GNK Power Droid,collectible,45,2026-12-23 04:18:01
-c3cf7f7b-4d3b-4372-aeb3-309f5d7d91db,Donatello - Laboratory Lounge,collectible,8.5,2026-12-23 04:18:01
-9cfdb320-2b4e-40b3-8552-f94e98fc2350,kozyndan - The Bunnies Fall,collectible,17.5,2026-12-23 04:18:01
-94e3db13-8cbc-4673-92c0-c75c2d627aa2,Holiday Groot – Ultimate Animated,collectible,3,2026-12-23 04:18:01
-9d96e142-74e5-452f-a068-fad6d338124e,Spider-Man Noir - City of Shadows,collectible,27.28,2026-12-23 04:18:01
-ad11c67d-5365-48b9-80e9-00c4a0e67f91,"""It Wasn't Me!""",collectible,8.5,2026-12-23 04:18:01
-8e9ff45c-7ea8-4aea-8dc5-9259985c4d87,Elmo,collectible,12.99,2026-12-23 04:18:01
-242fa477-1e0d-4ea7-bcad-e523bc2ae977,Transport Module,collectible,4.5,2026-12-23 04:18:01
-0764efd5-2967-4f8e-89c5-e5839123f198,Chewbacca And Family Wish You a Happy Holiday,collectible,8.99,2026-12-23 04:18:01
-62cbb927-bee0-46fd-a852-9cbc06d5bb26,Spider-Man - Action,collectible,14.5,2026-12-23 04:18:01
-91dda20b-2f0d-4010-a9c3-7ccbb3830d31,You Saw Nothing,collectible,29,2026-12-23 04:18:01
-e275a076-f41f-46dc-a288-a56126bf716c,You Can't Stop Me!,collectible,2.98,2026-12-23 04:18:01
-f55262b2-53a9-4ee9-b55c-c8635a3ae308,Sometimes I Think I Don’t Know You Anymore (3 of 7),collectible,27.5,2026-12-23 04:18:01
 5ae11bce-aa5e-4f24-91d2-2f4a8031be44,Black Panther: Wakanda Forever - Poster,collectible,276000,2026-12-23 05:21:56
 c7ee25ad-cc35-4124-860b-778d53ad156c,Mojo Jojo,collectible,38,2026-12-23 05:21:56
 3d38c822-050f-42bf-a382-f209819911e4,Deadpool – Deck The Halls,collectible,4.7,2026-12-23 05:21:56
@@ -3238,3 +3217,34 @@ ae8d76a8-88d6-4a0e-ac02-f7c0e260de9b,Winter Whimsy - Tan,collectible,2.99,2026-1
 86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.2,2026-12-30 03:53:49
 cf3f2223-ece8-4b79-8970-8fca656ea481,Smoke Machine,collectible,2.31,2026-12-30 03:53:49
 225ca2b6-d7d0-4c47-b618-4bf0e8e2ce42,Matt Murdock - The Vigilant Defender Special Edition,collectible,20,2026-12-30 03:53:49
+20ccbff8-c2b0-4298-a254-ef9ae0f1de2b,Thor - The Worthy,collectible,6.5,2026-12-30 05:03:54
+d4432421-d5cc-4a1d-9f0d-d98ac39ee597,Cartenon Temple Diorama,collectible,27.95,2026-12-30 05:03:54
+c81ac9ff-1954-4ba5-8194-9b83ecdd3228,Sunflower Grin - Special Mission - Gold,collectible,4,2026-12-30 05:03:54
+dc95f612-2180-42fe-bb03-e955a6644aa0,Delusionville Record S6 “Last Place is First Place” - Original,collectible,18,2026-12-30 05:03:54
+f0ccdd0b-c4ae-41e9-b853-5133d7a813bc,Predator - Seasoned Hunter,collectible,14,2026-12-30 05:03:54
+bb531903-13ab-4806-98c8-fb2b8847e398,1840 Penny Black QB used,collectible,5,2026-12-30 05:03:54
+99ef7ea3-9f79-45f1-9152-42837ad5282b,MARBLE LORD - Tristan Eaton,collectible,35,2026-12-30 05:03:54
+57cc6578-d821-4ea1-a709-521905ed5838,Sunflower Grin - Special Mission - Silver,collectible,3.33,2026-12-30 05:03:54
+c531cc49-cda0-4657-9f03-b1a156c1acfa,FOREST LORD - Tristan Eaton,collectible,30,2026-12-30 05:03:54
+1144cd66-d492-437d-9490-e3ca5cfb6baf,Cruz Base,collectible,16.5,2026-12-30 05:03:54
+89edabe9-89ed-47c0-85c1-a0e01e948a15,Top Loader - Black,collectible,7.99,2026-12-30 05:03:54
+df3027cc-2f9f-4cac-a583-d62792578d10,Coral Reef,collectible,3.75,2026-12-30 05:03:54
+8e44819a-8fb7-418b-ab94-a8e231137962,1938 Abraham Lincoln,collectible,2.95,2026-12-30 05:03:54
+ebb6a9d6-fdce-4bba-bcb2-ba30d20fd890,Alert,collectible,3.3,2026-12-30 05:03:54
+1e6de8a0-49ab-4967-a802-5e24b22e92f2,$2.30 Hakeke Harvest Stamp,collectible,2.89,2026-12-30 05:03:54
+bae97a80-9bc7-432c-aa31-899e5fd44101,Winter Whimsy - Teal,collectible,3.89,2026-12-30 05:03:54
+1e033ca4-e213-4960-8862-78fc4ca41aeb,Potball BB,collectible,6,2026-12-30 05:03:54
+15bae0a8-1f0c-46b6-bd3c-be44b169e73f,Songhak - The Pine and the Crane,collectible,6,2026-12-30 05:03:54
+f041f000-c80f-424b-b9db-5a77eb477714,‍‍Sebulba’s Podracer Base,collectible,13.88,2026-12-30 05:03:54
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.5,2026-12-30 05:03:54
+2f8b8f16-4378-4fa3-a5e5-223170716c6c,Ocean Coral #1,collectible,3.58,2026-12-30 05:03:54
+36a6dc80-3015-42c7-ad2a-c900e12e170b,Golden Issue,collectible,3.99,2026-12-30 05:03:54
+4b4eab24-05e9-4401-9591-42c33c8c2cdc,Top Loader - Clear,collectible,2.99,2026-12-30 05:03:54
+9de0fd51-f57e-4888-8fdc-ce7674a9b06a,1938 Benjamin Harrison,collectible,1.48,2026-12-30 05:03:54
+54d56b34-9b8e-4f52-90df-185eb9935a2d,Felix – Distant Flame,collectible,3.99,2026-12-30 05:03:54
+acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,2.98,2026-12-30 05:03:54
+906fe78e-60ab-4d7e-bd1d-70d70fe10ba0,Lucky Peach,collectible,1.25,2026-12-30 05:03:54
+268094d3-23be-4dc3-9f23-8dd0c5e98c1b,Corey,collectible,2.55,2026-12-30 05:03:54
+379af0bc-5819-4e9b-99a1-f87d5830abef,REDLINE,collectible,2.25,2026-12-30 05:03:54
+a017670a-cfa3-480d-900a-c8355d4a3a27,RUNNING MON ver. SASQUATCH,collectible,2.95,2026-12-30 05:03:54
+3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,45,2026-12-30 05:03:54
