@@ -1,29 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,380,2026-12-24 19:48:01
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,145,2026-12-24 19:48:01
-3e628ba1-7c41-4d53-8ae7-ecc2aa09512a,Michelangelo - IncogNinja,collectible,330,2026-12-24 19:48:01
-d920d7d1-8fb4-4f36-b291-e85b09ecebf6,Amazing Nighttime Spectacular,collectible,50,2026-12-24 19:48:01
-4f992ee1-d183-485d-a9c9-00695bc727de,Jim Lee Batman V3,collectible,3.5,2026-12-24 19:48:01
-7528dee9-9938-42c1-9561-468154c20a56,Galactus - Cosmic Devourer,collectible,7.99,2026-12-24 19:48:01
-64e007ea-99fe-4a29-a561-22d0343f4beb,Donutella,collectible,29.95,2026-12-24 19:48:01
-0b9cbb5a-7c04-4b6c-ab53-e401c6096618,Lunar New Year: Snake,collectible,4.97,2026-12-24 19:48:01
-3fb9a95f-7c9f-4f4d-858d-4a87c4813206,Dan - Blue Metallic,collectible,299,2026-12-24 19:48:01
-e3c58965-57b1-40a7-b091-2ba227c4c284,ROSÉ - Animated,collectible,60,2026-12-24 19:48:01
-bb7c9e52-5efe-4a11-b8de-56c41c66ae7b,kozyndan - Gray Hares,collectible,19,2026-12-24 19:48:01
-8fc5ef65-80b8-4b61-9cad-3a8de0cc472a,Nessie,collectible,2.33,2026-12-24 19:48:01
-09081c27-09ed-4245-9521-5d864831e0bc,Winking Santa,collectible,2.57,2026-12-24 19:48:01
-3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,250,2026-12-24 19:48:01
-ab70a02f-6486-4747-a224-c9cedebd2552,Shooting Star,collectible,6.35,2026-12-24 19:48:01
-1d76ad1d-e54f-41ac-b83b-eebc714493bc,Love: Puppy (1986),collectible,4.9,2026-12-24 19:48:01
-383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.94,2026-12-24 19:48:01
-f57e1a2b-be41-4007-8d67-7fac23b39b70,Pyro Machine,collectible,2,2026-12-24 19:48:01
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,5,2026-12-24 19:48:01
-2cf09235-f140-422e-a800-d0b049fbaff0,C-3PO,collectible,54,2026-12-24 20:51:45
-cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,49.88,2026-12-24 20:51:45
-94fca606-1fa5-4af3-b106-e284692a9457,Shredder - Black & White Variant,collectible,333,2026-12-24 20:51:45
-46973084-cb60-41e2-b7cc-ba112976255d,Snowflake Labbit,collectible,9,2026-12-24 20:51:45
-87efbeeb-f445-4619-8441-e15dd127e875,Foot Soldier - Awaiting Orders Special Edition,collectible,160,2026-12-24 20:51:45
-3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,21.5,2026-12-24 20:51:45
 c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,412,2026-12-24 22:59:01
 af02ad4f-100c-4995-810f-376c6854b00e,Disney D,collectible,22,2026-12-24 22:59:01
 53057d99-ac36-4dd2-b28a-8aa22d9f0b51,Ben Reilly - Acrobatic Arachnid,collectible,21,2026-12-24 22:59:01
@@ -3436,3 +3411,35 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.8,2026-12-31 19:44:50
 0341545a-5b06-4214-83e9-0fd97f49c3e8,You Saw Nothing - Gold,collectible,100,2026-12-31 19:44:50
 cce8fa78-6f6c-4289-a314-0fcf5f8d64f7,Training Cyclops,collectible,30,2026-12-31 19:44:50
+6a01e536-cd0d-4122-afea-1654ce59472c,Star Wars: Episode V The Empire Strikes Back - Vader's Helmet,collectible,3000,2026-12-31 21:51:33
+75f29aa3-0cb9-49a7-822b-c0805d5eb76c,Chucky: Bloody Valentine,collectible,99,2026-12-31 21:51:33
+92acb92c-a257-4dc0-abb2-3647b2a310a2,Lucky Rosso Gold,collectible,890,2026-12-31 21:51:33
+aedde9a9-f444-40f5-b1db-0199f84e5c3f,Minnie Mouse,collectible,5,2026-12-31 21:51:33
+28ed3953-b326-4d02-aa27-d472e939f213,One Above All,collectible,195,2026-12-31 21:51:33
+399cf35d-73a6-4156-b17c-6ca2adea7e04,Sersi,collectible,2.95,2026-12-31 21:51:33
+0952a89b-b570-4e2f-acf7-63f6174c6a92,Mandalorian,collectible,39.5,2026-12-31 21:51:33
+d084bb59-86fd-4d73-a680-af5502f9fef2,Year of the Snake Miniature sheet,collectible,80,2026-12-31 21:51:33
+5db46da0-550e-4380-8025-caf68aa0256e,Spider-Ham,collectible,15,2026-12-31 21:51:33
+ed1bdbf0-17f4-470e-b85a-494194f71b94,Master Splinter - Black & White Variant,collectible,299.5,2026-12-31 21:51:33
+efce0615-f0e6-43ba-8e30-e3eb8f56d37f,Sam Wilson - Marvel Metallic Red,collectible,43.99,2026-12-31 21:51:33
+8a23cfee-33f5-4a13-8cff-504d63681262,Trilad,collectible,27.5,2026-12-31 21:51:33
+bfbb5341-6a35-4ecb-b3a7-896bf6eb870c,Year of the Horse - Pane of 20,collectible,21,2026-12-31 21:51:33
+ad11c67d-5365-48b9-80e9-00c4a0e67f91,"""It Wasn't Me!""",collectible,5.5,2026-12-31 21:51:33
+ad27095f-7d99-4bab-9dc9-91b6d7d438f5,Speed Racer - Logo,collectible,16.99,2026-12-31 21:51:33
+1a5043f9-62e3-4c12-896d-8fb46ddc6362,Dark Robin #2,collectible,7.99,2026-12-31 21:51:33
+d8bddc0c-fec2-44e0-a90c-1dde60918fff,Lad 1,collectible,99,2026-12-31 21:51:33
+2a1c126f-df51-4957-8f5c-db0b9375ecf8,Shadow Trooper - Squad Leader,collectible,1.89,2026-12-31 21:51:33
+92635283-99b4-4597-ba69-01e39ccba334,Master Splinter - Father Figure,collectible,3.6,2026-12-31 21:51:33
+05bfaa01-9847-43e5-82ee-8c7999c26aa7,IG-11 - Protector,collectible,4.5,2026-12-31 21:51:33
+f03984f1-f566-45e7-9ff4-aeedc23523bc,David Yu,collectible,9.9,2026-12-31 21:51:33
+a35a6323-40ba-4c70-b65c-99c166f6c507,Dog,collectible,7.5,2026-12-31 21:51:33
+90dc4c4d-7177-4fde-9bae-a42dc5ff7e5c,Foster,collectible,9.99,2026-12-31 21:51:33
+7ed317cf-5b82-47fa-94ca-69d85591d1e8,Hapjeong Dungeon Key,collectible,7.5,2026-12-31 21:51:33
+1bacdd79-a711-4a24-9bfa-c0927e871e9a,Chris Robots Will Kill - SUYE Special Sky Blue,collectible,15.5,2026-12-31 21:51:33
+fcaf92c1-1f34-4042-87ee-b5cc02345977,Chris Robots Will Kill - Landscape,collectible,14.5,2026-12-31 21:51:33
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.5,2026-12-31 21:51:33
+d13ba790-5805-47ea-a351-b96647b21c7a,Potball 8,collectible,2,2026-12-31 21:51:33
+087f1d36-ca76-4674-88a9-e182acbe0a4a,BLAM! - Gold,collectible,66.5,2026-12-31 21:51:33
+f6e15150-641b-4d8e-b7cc-19027a019d1f,Chris Robots Will Kill - OG,collectible,9.5,2026-12-31 21:51:33
+db6dbd09-d264-4afd-8b2b-030e09e6dcd8,Marco from Queens,collectible,4.75,2026-12-31 21:51:33
+8277a9dd-6d14-4e5a-931f-fefb9b121661,BLACK VOLT,collectible,7.5,2026-12-31 21:51:33
