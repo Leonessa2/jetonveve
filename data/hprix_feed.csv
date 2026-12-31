@@ -1,4 +1,26 @@
 uuid,name,categorie,floor_usd,ts
+3a592c07-aca1-43c8-9788-632462579e7b,The Emperor's Fist,collectible,175,2026-12-24 03:44:03
+ac6b2087-e417-421f-8599-d486eb5881e2,DCon Mascot - Space Edition - Scott Tolleson,collectible,2900,2026-12-24 03:44:03
+6c1095fe-1a9d-49db-8215-2335a9808f63,Joan Of Arc,collectible,85,2026-12-24 03:44:03
+fe5be1bb-4c44-4ca3-985a-0d5a2e2c4a30,Dragon Girl - Silver / Black,collectible,14,2026-12-24 03:44:03
+1c2c833d-3e70-4e7e-b589-0c24832a58cd,Katara,collectible,29.99,2026-12-24 03:44:03
+aa427c53-ab3f-48f7-ace3-519c7f210141,Predator - Unguided Wrath,collectible,328,2026-12-24 03:44:03
+a5a669d8-75dc-4efd-b313-72d3cfdc0067,Santa on a Snowy Rooftop,collectible,2.5,2026-12-24 03:44:03
+7aefc64f-2a8f-4412-800d-25f1e3699c90,Aang - Airbender,collectible,10.5,2026-12-24 03:44:03
+d3773a79-cb8e-4071-a607-c3e5caae15b1,Christmas with the Super Heroes,collectible,18,2026-12-24 03:44:03
+f675174d-d5da-42a1-9db1-7fb59a20fb91,Doctor Octopus,collectible,37,2026-12-24 03:44:03
+3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,5.95,2026-12-24 03:44:03
+2862ba93-6f99-4ede-85c4-40a673530753,Holiday Elves - Elf with Model Car,collectible,2.5,2026-12-24 03:44:03
+f19b84e8-7d86-46a6-b180-ed0edd777e5c,Edo Imperial Royal Guard - Pierce Through,collectible,23,2026-12-24 03:44:03
+b50ccbbe-29a4-416f-ba70-94b3739985c0,Low-Down Mouser,collectible,19.5,2026-12-24 03:44:03
+bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,5,2026-12-24 03:44:03
+6b2703b5-0e05-4f2c-8ac7-14a8b1cae24c,Holiday Elves - Elf with Package,collectible,1.3,2026-12-24 03:44:03
+4630596f-7c97-4356-a89c-ab458a3f0fca,Groot Thor,collectible,3.5,2026-12-24 03:44:03
+ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,11.5,2026-12-24 03:44:03
+185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,2.5,2026-12-24 03:44:03
+86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,2.2,2026-12-24 03:44:03
+edd220d2-6a16-41df-98c9-9c65ceae9077,Record #5 - Ronnnie Rabbbit - Original,collectible,2.25,2026-12-24 03:44:03
+0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,2.5,2026-12-24 03:44:03
 4b3b200b-8469-43a2-aa68-114a4d9e0306,Spider-Man – Jump into Action,collectible,64,2026-12-24 04:47:51
 967e6313-09df-458c-9d97-ef05de184ee8,House of Cards (2019),collectible,249.99,2026-12-24 04:47:51
 99cf71f8-8c8b-4782-8b32-b5c55919a939,Classics Forever Souvenir Sheet,collectible,47.5,2026-12-24 04:47:51
@@ -3355,34 +3377,13 @@ c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,3,2026-12-
 30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,2.98,2026-12-31 02:33:48
 c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,1.99,2026-12-31 02:33:48
 99d54be9-655c-439a-9414-f723c611aaac,Transport Module - Battle Worn,collectible,20,2026-12-31 02:33:48
-e6fe7bb8-ecf0-4dbe-a9d5-2f24451a0a16,"Laser Gun from Moonraker, 1979",collectible,99,2026-12-31 04:42:05
-ad68e422-4e87-41f7-8155-39002803685c,VeVe Flags - UK - 2025,collectible,329,2026-12-31 04:42:05
-65746e5e-b2d0-4ea0-acc7-eb7fd60da909,ROSÉ – Natural Confidence,collectible,499,2026-12-31 04:42:05
-967e6313-09df-458c-9d97-ef05de184ee8,House of Cards (2019),collectible,143.01,2026-12-31 04:42:05
-89f1561b-78b1-4a9f-9aaf-09543d007bd0,Maserati MC12 - Stradale,collectible,31,2026-12-31 04:42:05
-87f6a7f3-98fc-4c51-bddd-6946a509f760,Too Much Magic!,collectible,5.99,2026-12-31 04:42:05
-7acdd5c6-566d-4711-a46e-32df7e76cf1e,Dash,collectible,69,2026-12-31 04:42:05
-ed1bdbf0-17f4-470e-b85a-494194f71b94,Master Splinter - Black & White Variant,collectible,399.5,2026-12-31 04:42:05
-d6188453-4f85-4b50-b20e-1c2e80efc5b0,Cora,collectible,3.75,2026-12-31 04:42:05
-1e6cc040-882f-4288-8b0d-0ad4226be991,The Pink Panther - Animated,collectible,8.95,2026-12-31 04:42:05
-12753baa-1c77-49aa-bd6d-5c0b9bfb6eac,Emi - Fierce,collectible,99,2026-12-31 04:42:05
-5d80846e-6d59-45d1-8a1d-03492e5134db,Darth Vader Samurai - Shadow of the Shogun,collectible,11.38,2026-12-31 04:42:05
-57cc6578-d821-4ea1-a709-521905ed5838,Sunflower Grin - Special Mission - Silver,collectible,3.95,2026-12-31 04:42:05
-9d96e142-74e5-452f-a068-fad6d338124e,Spider-Man Noir - City of Shadows,collectible,19.99,2026-12-31 04:42:05
-856227a4-716c-4b50-893c-d16a4fc93e33,Night Trooper Exposed - Unleashed,collectible,44.36,2026-12-31 04:42:05
-f722b975-b19f-4ec4-bfa8-4752c02fa902,Kraven,collectible,3.8,2026-12-31 04:42:05
-9f776158-1f55-414a-8f3f-b14dff8939dd,Gambit - The X-Men Ace,collectible,19,2026-12-31 04:42:05
-60decdb0-2864-4979-85ef-714261cbdb2d,Edo Scout Trooper,collectible,6.9,2026-12-31 04:42:05
-ac2d7f15-df6b-4177-a427-ffa286085d39,VeVe Lisbon VIP Entry Ticket,collectible,10,2026-12-31 04:42:05
-d4ec084d-812b-4a3c-958f-d691f0060ff9,Master Splinter - Battle Ready,collectible,29.5,2026-12-31 04:42:05
-6c589db7-e673-4a1a-b87a-af1d0e7da650,Haunted Mansion Poster,collectible,9.99,2026-12-31 04:42:05
-a18440b9-4f7e-4136-986a-c8801a8b981b,VeVe Christmas Tree - Platinum,collectible,3.9,2026-12-31 04:42:05
-11e39a99-1b1c-4de6-a069-84253e4a7ed9,VeVe Silver Community Award 2026,collectible,250,2026-12-31 04:42:05
-0b8d397c-e991-4302-b019-16a0e67f96a3,Target Spotted,collectible,7,2026-12-31 04:42:05
-15a83e17-250c-4063-ae84-6aeea8660af6,Jackson Storm Base,collectible,8,2026-12-31 04:42:05
-c1011494-65d4-4563-8640-ed793f32fce8,Scanner Box,collectible,4,2026-12-31 04:42:05
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,1.99,2026-12-31 04:42:05
-c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,20.85,2026-12-31 04:42:05
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,2.73,2026-12-31 04:42:05
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,3.8,2026-12-31 04:42:05
-8277a9dd-6d14-4e5a-931f-fefb9b121661,BLACK VOLT,collectible,6.7,2026-12-31 04:42:05
+85c100df-a1e0-42e7-91b2-cb953340fef6,C-3PO,collectible,750,2026-12-31 03:37:27
+2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,10.2,2026-12-31 03:37:27
+58b28cd3-fe7e-42d4-99c7-92dbb28cbd87,ULTRAMAN ACE,collectible,39,2026-12-31 03:37:27
+20ccbff8-c2b0-4298-a254-ef9ae0f1de2b,Thor - The Worthy,collectible,5.99,2026-12-31 03:37:27
+a23cccf0-e12e-4856-8877-1629e9313ccf,VeVe Logo Gold Silver v2,collectible,100,2026-12-31 03:37:27
+68649d9c-b610-4ac0-a07a-f14a1fca6585,Raphael - Classic,collectible,8.95,2026-12-31 03:37:27
+3b43ff0a-b0ae-4df8-a9d2-f19cada64cd5,Cheshire Cat,collectible,19.29,2026-12-31 03:37:27
+b409ff1e-7859-493d-af23-a66ea2e5a7ef,Ultimate Warrior Jake,collectible,25,2026-12-31 03:37:27
+d13ba790-5805-47ea-a351-b96647b21c7a,Potball 8,collectible,2.45,2026-12-31 03:37:27
+20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,2,2026-12-31 03:37:27
