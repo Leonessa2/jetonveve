@@ -1,4 +1,21 @@
 uuid,name,categorie,floor_usd,ts
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,408,2026-12-24 12:18:39
+c7ee25ad-cc35-4124-860b-778d53ad156c,Mojo Jojo,collectible,85,2026-12-24 12:18:39
+cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,33,2026-12-24 12:18:39
+c61291f1-af7e-4016-ba93-708ade3c1eaf,Professor X,collectible,49.99,2026-12-24 12:18:39
+f8b0814e-80ca-4758-99c2-5b19784fa308,Jack-Jack,collectible,17.5,2026-12-24 12:18:39
+b583108d-f77c-4399-a91e-0fb59ccbba47,Big Bird - Animated Gold,collectible,75,2026-12-24 12:18:39
+4f866f13-3e6e-435d-ab50-7fb9ee57b734,Hitchin’ A Ride,collectible,10.24,2026-12-24 12:18:39
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.99,2026-12-24 12:18:39
+f20b6280-e9c4-481e-9a67-549fa354bb67,Gambit - Glowing Kinetic Fury,collectible,49.99,2026-12-24 12:18:39
+12901d40-475f-4dd3-86a1-328e108583d6,Wreck-It Ralph Pencil,collectible,10,2026-12-24 12:18:39
+58c7fc91-059b-439e-98e8-32e4b3d67957,Aang - Avatar State,collectible,21.48,2026-12-24 12:18:39
+0c7b5608-1fb4-4ec4-a55d-f1199de26a2c,Homestead,collectible,6.5,2026-12-24 12:18:39
+bf1488a9-8f48-4a2f-86c0-1b6a67e0cd0e,The Slimey SurgeonFeesh,collectible,42.5,2026-12-24 12:18:39
+ba7a841a-2dbd-4368-b082-4bbf1ffdc8bf,Michelangelo - Astro-Suit,collectible,32,2026-12-24 12:18:39
+63f8050d-d06c-44ae-8035-cec4efa28fab,The Park Sign,collectible,17.5,2026-12-24 12:18:39
+74ffff21-4447-4ce3-a62f-610747e8afdf,Snow Globes - Snowman,collectible,1.5,2026-12-24 12:18:39
+383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.2,2026-12-24 12:18:39
 ffabb2e2-810d-4f83-91e7-3d6b80c0f194,Thor - Ultimate Animated,collectible,127.9,2026-12-24 13:21:53
 f772a5b4-03af-444d-a608-c2c271def046,Deadpool – Ultimate Animated,collectible,150,2026-12-24 13:21:53
 4d1972b6-b15f-4c98-ab98-cec603aa58de,Ritmo,collectible,110,2026-12-24 13:21:53
@@ -3383,22 +3400,23 @@ a5fcf837-0263-44f1-bf85-69453bba219f,Super Armor Hiro,collectible,6,2026-12-31 1
 975dad48-3fe0-476b-b518-78706b1073ab,1840 Penny Black Ol mint,collectible,1.92,2026-12-31 11:12:30
 860260bd-b5dc-444a-a56e-946b4a0e5dac,Dankenstein - Gold,collectible,111,2026-12-31 11:12:30
 30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,2.98,2026-12-31 11:12:30
-fc943f7c-7e87-4f6e-b38e-8bc02c6cf7a6,Spider-Man – The Amazing Spider-Man,collectible,39.99,2026-12-31 13:20:58
-53057d99-ac36-4dd2-b28a-8aa22d9f0b51,Ben Reilly - Acrobatic Arachnid,collectible,35,2026-12-31 13:20:58
-9cccbffd-e907-44b4-9e2e-b285f090292d,Zombie Hunter Spider-Man #1,collectible,8.69,2026-12-31 13:20:58
-f35e3e0b-dc86-462d-b06b-9c0abe74b924,ECOMI Logo Red Circle,collectible,9.95,2026-12-31 13:20:58
-f64f5581-0640-4c33-873d-1d798c086e24,Stormtrooper,collectible,8.5,2026-12-31 13:20:58
-eae3ce49-4a7c-483e-9c99-46b4d650ddcc,Tara McPherson - Gold Bunny Rider,collectible,600,2026-12-31 13:20:58
-8a03f0f9-49ef-476f-8597-c76736f7b5e6,Labbicorn,collectible,13.95,2026-12-31 13:20:58
-ca649d00-5d67-405d-829c-afa85411c1fc,#12 Harley Quinn,collectible,9,2026-12-31 13:20:58
-e6fe7bb8-ecf0-4dbe-a9d5-2f24451a0a16,"Laser Gun from Moonraker, 1979",collectible,39.1,2026-12-31 13:20:58
-ed1bdbf0-17f4-470e-b85a-494194f71b94,Master Splinter - Black & White Variant,collectible,349,2026-12-31 13:20:58
-3fc07801-dfee-4865-b7a5-3a7f372e77ec,Galactus and Silver Surfer,collectible,53.99,2026-12-31 13:20:58
-4534fba7-37ee-471f-8c9a-7c5f3c4bddeb,Star Wars Episode IV: A New Hope - Heroes and Villains,collectible,20,2026-12-31 13:20:58
-fbd13f21-3567-4439-8d64-785c3015b40d,Bork,collectible,138,2026-12-31 13:20:58
-9ef89b68-dba0-4ecf-933b-b04cb70cf87a,Scepter,collectible,6.45,2026-12-31 13:20:58
-2e35addb-4f9c-4011-be50-aa850270d5f4,Miura - Verde Miura,collectible,70,2026-12-31 13:20:58
-12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,15.95,2026-12-31 13:20:58
-3c89b9b1-b836-49c4-99f8-da6b7603e071,Eagle Eyes,collectible,2.9,2026-12-31 13:20:58
-182d55b2-23c7-4270-8f44-16682cc07eec,Record #2 - Fame Finds The Village Idiot - Original,collectible,1.99,2026-12-31 13:20:58
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4,2026-12-31 13:20:58
+c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,554,2026-12-31 12:16:47
+dfce2c78-6a36-42d6-9dab-53ae88a852e6,Ultraman Seven,collectible,37.95,2026-12-31 12:16:47
+f9f80a96-fd46-4967-aef2-3571369639f7,Mr. Knight 2,collectible,14.99,2026-12-31 12:16:47
+6b921b0c-6764-4e2f-afd8-75deb784e77e,AT-AT - March of the Empire,collectible,20.99,2026-12-31 12:16:47
+e6fe7bb8-ecf0-4dbe-a9d5-2f24451a0a16,"Laser Gun from Moonraker, 1979",collectible,55,2026-12-31 12:16:47
+4217662c-612d-4081-b088-9384c94f0d2a,Mr. Robot,collectible,27.33,2026-12-31 12:16:47
+6b9b6046-7fbd-43e1-bfe0-54a5f4ddeb0b,Rogue - Southern Powerhouse,collectible,8,2026-12-31 12:16:47
+c60d426e-48ad-4e6b-b162-b6edd0e6e76d,Ebony,collectible,50,2026-12-31 12:16:47
+fe8b6115-0f8f-4ecf-b957-f36a24b0759a,Moon Knight,collectible,8.8,2026-12-31 12:16:47
+785c098f-b182-4056-a5cf-cc7ca15237ab,Snow Globes - Block of Four,collectible,38,2026-12-31 12:16:47
+28d775c0-7d11-4dba-ba79-cb8cea2ee31d,Her Majesty,collectible,6.95,2026-12-31 12:16:47
+a35a6323-40ba-4c70-b65c-99c166f6c507,Dog,collectible,8,2026-12-31 12:16:47
+4efd8e98-10b5-4fc9-a8e5-6e622523e930,Bill Sienkiewicz Original Main Cover,collectible,2.85,2026-12-31 12:16:47
+d4ec084d-812b-4a3c-958f-d691f0060ff9,Master Splinter - Battle Ready,collectible,29.5,2026-12-31 12:16:47
+79f49f24-d6f3-4ba0-9253-599d05699a35,Single 1s 'Kea and Kaka' gummed stamp,collectible,15,2026-12-31 12:16:47
+50aa60fc-4c11-44cc-8975-bb1159eae27f,D&D - Shirts,collectible,15.95,2026-12-31 12:16:47
+511147ad-2ed3-4d8c-b811-828355f61f35,Single 3d 'Huia' gummed stamp,collectible,15,2026-12-31 12:16:47
+7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,75.31,2026-12-31 12:16:47
+12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,9.99,2026-12-31 12:16:47
+fbc51b96-8996-4dad-bd2e-0e24d9dc68ea,Monovader - Full Resin Mode,collectible,17.99,2026-12-31 12:16:47
