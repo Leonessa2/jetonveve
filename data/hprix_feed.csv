@@ -1,36 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,155,2026-12-25 19:20:11
-e6e5683f-5b64-4842-8f74-912a0fc919ba,Homer & Bart,collectible,54,2026-12-25 19:20:11
-3433ffd5-0721-4346-b556-8ff18d545c27,Mickey Sorcerer's Hat,collectible,103.5,2026-12-25 19:20:11
-4b3b200b-8469-43a2-aa68-114a4d9e0306,Spider-Man – Jump into Action,collectible,63,2026-12-25 19:20:11
-2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,39,2026-12-25 19:20:11
-aae6ca8f-ecdb-47e6-9ce9-d6ae87c82507,#86 - Becky Cloonan Batman,collectible,130,2026-12-25 19:20:11
-2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,10.5,2026-12-25 19:20:11
-01d0a2d6-acf0-457d-9382-2705811f68d8,#21 Jim Lee The Joker,collectible,29.95,2026-12-25 19:20:11
-da4f0ab8-00be-498e-8784-bde7d0d105e2,#56 Bruce Timm Harley Quinn,collectible,20,2026-12-25 19:20:11
-219d14ac-23e9-4a1d-a9cb-ec009b31ebb1,A Happy Whistle,collectible,8,2026-12-25 19:20:11
-58b28cd3-fe7e-42d4-99c7-92dbb28cbd87,ULTRAMAN ACE,collectible,36,2026-12-25 19:20:11
-bbc39a36-fb1c-4fce-a32a-b2e41dc5e5d5,Anna,collectible,63,2026-12-25 19:20:11
-a8134f12-e3ec-4f85-b0c9-7694dd3f3407,Lyja - Fantastic Four Outfit,collectible,670,2026-12-25 19:20:11
-5c7c7adc-0758-43c8-8da6-c8282704cc2d,T. rex Animated 1,collectible,9.8,2026-12-25 19:20:11
-9f0d867f-016d-4f1a-8e45-4d6acec2fc82,Holiday Groot – Festive Lights,collectible,2.25,2026-12-25 19:20:11
-a74f1cdf-2a37-41a5-adeb-ac975ac647b1,Soul Stone,collectible,2.38,2026-12-25 19:20:11
-bfc830d9-4653-4599-b0ec-770a5d9d0bd6,Chupacabra,collectible,3.1,2026-12-25 19:20:11
-cb193c14-f7ff-4530-82f4-69d9ee5f8604,Mothman,collectible,4.4,2026-12-25 19:20:11
-17c774ac-824e-4f5d-9283-2789a5c589df,Lad 9,collectible,200,2026-12-25 19:20:11
-084a9815-8ba3-4133-9bbf-be29a6f7cce4,The Ultimate Apex Predator,collectible,2.72,2026-12-25 19:20:11
-785c098f-b182-4056-a5cf-cc7ca15237ab,Snow Globes - Block of Four,collectible,40,2026-12-25 19:20:11
-4efea002-a2e2-4847-a308-20f91f454c4b,Mole Man,collectible,20,2026-12-25 19:20:11
-12dba506-2a2e-4f26-b89a-f5cf8518151a,D&D - Year One Table,collectible,19,2026-12-25 19:20:11
-aa9f9161-b0f9-4203-8694-023ac4feef54,The Sealed Thought of Greed,collectible,12,2026-12-25 19:20:11
-f702b265-e685-4c24-8bf4-d89410d1a2f3,Lad 8,collectible,75,2026-12-25 19:20:11
-d2166c51-23c5-4c47-8975-0808a09fcbf5,Captain Hook,collectible,2.99,2026-12-25 19:20:11
-50aa60fc-4c11-44cc-8975-bb1159eae27f,D&D - Shirts,collectible,12,2026-12-25 19:20:11
-edd220d2-6a16-41df-98c9-9c65ceae9077,Record #5 - Ronnnie Rabbbit - Original,collectible,5,2026-12-25 19:20:11
-185d10c5-7595-4cea-a4df-222e6aaa62e4,Foot Soldier - Close Combat,collectible,2.6,2026-12-25 19:20:11
-bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,2.6,2026-12-25 19:20:11
-0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,5,2026-12-25 19:20:11
-3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,59,2026-12-25 19:20:11
 900388bb-8847-4334-8d1a-508de81c4a4d,Superman,collectible,135,2026-12-25 20:24:00
 2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,7.99,2026-12-25 20:24:00
 08e30682-b725-430f-bdfd-36394fb1aa0e,Captain America – Animated,collectible,77,2026-12-25 20:24:00
@@ -3634,36 +3602,48 @@ cbdf9b80-af14-4d25-9379-96fd8c2f1845,Best Friends,collectible,10,2027-01-01 17:1
 2b165606-c201-4f80-b10f-b0d7e7d49908,Crimson Trooper - Running,collectible,2.98,2027-01-01 17:12:31
 af36d0b7-21fc-404d-a6ea-6b5676c9ba30,Hoodie,collectible,12.5,2027-01-01 17:12:31
 20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,2,2027-01-01 17:12:31
-cce8fa78-6f6c-4289-a314-0fcf5f8d64f7,Training Cyclops,collectible,15000,2027-01-01 18:16:36
-1df92282-2a7c-4f15-bc75-2e44de9f0f48,Degen Dungeon,collectible,3500,2027-01-01 18:16:36
-91f79d29-9edb-44ad-823c-83508190126f,Happy New Year! 2027 - Tier 1,collectible,3.98,2027-01-01 18:16:36
-eb33b179-0e11-4802-ac98-26d8fdc54b58,Book of Adventure,collectible,500,2027-01-01 18:16:36
-08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,174,2027-01-01 18:16:36
-276a47d1-4c6d-439b-b7e5-069af65a26f4,Moana,collectible,54.65,2027-01-01 18:16:36
-ce2fb115-5bf2-4e03-aa7b-2a348b36571b,Mickey’s Signature,collectible,125,2027-01-01 18:16:36
-112e7f6e-11a6-4f58-ad0a-2002bd823aa8,Mera,collectible,8.99,2027-01-01 18:16:36
-4339063a-38a7-41ee-895f-21fb3abb0c89,Perlina,collectible,7.4,2027-01-01 18:16:36
-399cf35d-73a6-4156-b17c-6ca2adea7e04,Sersi,collectible,2.95,2027-01-01 18:16:36
-9f0d867f-016d-4f1a-8e45-4d6acec2fc82,Holiday Groot – Festive Lights,collectible,2.7,2027-01-01 18:16:36
-4ba5e77c-a4f6-44c8-a709-6b2e63c38fd3,Miguel,collectible,22.75,2027-01-01 18:16:36
-31232a5e-f1b3-43a9-bb8b-94c3c36b406e,Day of the Dead Father,collectible,6.7,2027-01-01 18:16:36
-03ac1002-6575-4474-bf58-6175aee35f97,Gelatina,collectible,3.95,2027-01-01 18:16:36
-6bed5e9b-bb3d-49f5-b7ba-33492ec891a0,Pogo,collectible,8.8,2027-01-01 18:16:36
-fbd0d0a9-b03c-4132-938e-1669d1d35a15,Alligator Loki,collectible,2.8,2027-01-01 18:16:36
-cbeeec13-aef9-4d30-a06b-6d429669b152,Sirena,collectible,2.55,2027-01-01 18:16:36
-f76352d4-a56f-4c83-b7ce-ac28c443cb9f,Happy New Year! 2027 - Tier 3,collectible,1.25,2027-01-01 18:16:36
-1a5043f9-62e3-4c12-896d-8fb46ddc6362,Dark Robin #2,collectible,7.95,2027-01-01 18:16:36
-9ef89b68-dba0-4ecf-933b-b04cb70cf87a,Scepter,collectible,4.99,2027-01-01 18:16:36
-48c3da1f-c783-45f5-af97-8dbdcdeb74ec,Thought Bubble,collectible,29,2027-01-01 18:16:36
-a5fcf837-0263-44f1-bf85-69453bba219f,Super Armor Hiro,collectible,5,2027-01-01 18:16:36
-df3027cc-2f9f-4cac-a583-d62792578d10,Coral Reef,collectible,3.75,2027-01-01 18:16:36
-470639f8-9d15-4067-a88a-742f5e94acf3,Happy New Year! 2027 - Tier 4,collectible,1.4,2027-01-01 18:16:36
-9968a51e-c7ba-4b11-ace9-4ab3f1e7410c,1938 Andrew Jackson,collectible,1.05,2027-01-01 18:16:36
-86b804de-93b7-4bfd-9e35-3956e078f3a6,Foot Soldier - Katana,collectible,3,2027-01-01 18:16:36
-c15ef299-4398-4dd4-91ef-f9c72bcbf299,Happy New Year! 2027 - Tier 5,collectible,1.5,2027-01-01 18:16:36
-acfe5dff-01d6-426d-a809-621626fb03e6,Foot Soldier - Spear,collectible,4.19,2027-01-01 18:16:36
-20b66bad-4028-4bf4-9dbe-97d7fbce52fa,Foot Soldier - Ninja Stance,collectible,2.5,2027-01-01 18:16:36
-0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,6.45,2027-01-01 18:16:36
-bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,2,2027-01-01 18:16:36
-956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,2.5,2027-01-01 18:16:36
-754ec0f3-cbd5-4854-893d-608d5fa74631,Nemo,collectible,22,2027-01-01 18:16:36
+91f79d29-9edb-44ad-823c-83508190126f,Happy New Year! 2027 - Tier 1,collectible,4.99,2027-01-01 19:20:30
+dcacc32c-e0e9-4412-9d17-3fda292f9448,Disney D23 Logo,collectible,79,2027-01-01 19:20:30
+b8a474b2-e594-484a-a0f5-59f26ebdab97,Bunny Blossom,collectible,85,2027-01-01 19:20:30
+1a3052a5-729e-4d52-865d-8a6adcfe33fa,Aratech 74-Z Speeder Bike – Patrol Division (Snow),collectible,589.5,2027-01-01 19:20:30
+9f428e38-ab8d-446b-8037-f58c1a4af078,The London Police x SUYE Utility Coin,collectible,15,2027-01-01 19:20:30
+fde25c18-f029-423b-a295-07de8a210cf9,1:1 Ecto-1 Static,collectible,9.54,2027-01-01 19:20:30
+eb30fff7-466f-4fac-aa0a-e8bfd78e9d57,Nemo,collectible,29,2027-01-01 19:20:30
+f5a393e0-13d2-40a3-8c6f-075709139d24,Daisy Duck,collectible,6.65,2027-01-01 19:20:30
+89f1561b-78b1-4a9f-9aaf-09543d007bd0,Maserati MC12 - Stradale,collectible,30,2027-01-01 19:20:30
+4ceba0e1-b6d4-48a0-a9ad-da51cb24f16c,"Focus, Please!",collectible,3.62,2027-01-01 19:20:30
+3ab09024-348e-4e98-9f7d-cbe428fe0d19,Uprising,collectible,13.55,2027-01-01 19:20:30
+8fb5ccce-9c4a-49ab-b206-440767b49495,Loki,collectible,5.9,2027-01-01 19:20:30
+84432ed0-e21a-453d-861b-1932c2412bed,Leonardo - Tactical Dojo,collectible,11,2027-01-01 19:20:30
+6d881588-9efd-47a4-9fda-ef7180ac35a9,Guile White,collectible,150,2027-01-01 19:20:30
+a512f767-6f55-42d5-b489-a5dfaf7b0cc3,"Lights, Camera, Hijinks!",collectible,7.7,2027-01-01 19:20:30
+8c607c16-1fef-4953-8eba-d0c37b744dc6,Diablo - Yellow,collectible,21.99,2027-01-01 19:20:30
+03ac1002-6575-4474-bf58-6175aee35f97,Gelatina,collectible,3.85,2027-01-01 19:20:30
+c27f803f-d731-402a-b8db-d89bc54886eb,Happy New Year! 2027 - Tier 2,collectible,1.11,2027-01-01 19:20:30
+58aaa0a6-0448-4332-9bab-2819985269c8,Joseon Tiger,collectible,549.5,2027-01-01 19:20:30
+d96c6595-4e49-4055-af0e-50c21356fc94,Lions United,collectible,3.24,2027-01-01 19:20:30
+6db92658-cab4-4bcf-a57b-0e0f9f6750fb,‍‍Mimban Trooper,collectible,3.95,2027-01-01 19:20:30
+399cf35d-73a6-4156-b17c-6ca2adea7e04,Sersi,collectible,1.25,2027-01-01 19:20:30
+cbeeec13-aef9-4d30-a06b-6d429669b152,Sirena,collectible,2.5,2027-01-01 19:20:30
+875f46f0-0430-4bf0-855c-e632d869f32a,Death Trooper - SE-14r Blaster Elite,collectible,39.99,2027-01-01 19:20:30
+59b92dd6-4633-4da0-9d28-fa5349107513,Hank Pym,collectible,4.9,2027-01-01 19:20:30
+9ef89b68-dba0-4ecf-933b-b04cb70cf87a,Scepter,collectible,5.99,2027-01-01 19:20:30
+d629f709-d1b4-4e1d-803d-542a6b00ea9a,VeVe Heart Logo - Pink,collectible,4.4,2027-01-01 19:20:30
+92635283-99b4-4597-ba69-01e39ccba334,Master Splinter - Father Figure,collectible,3.49,2027-01-01 19:20:30
+5c6f67bf-80c4-4d04-9912-80c1aae0930e,1938 Benjamin Franklin,collectible,2,2027-01-01 19:20:30
+c9686525-dfa5-41dc-9b81-ebf195f50ec5,Bluegrass,collectible,3,2027-01-01 19:20:30
+5aee81f5-9c15-4825-85bf-5dfda4cda7cb,Zuko,collectible,3.99,2027-01-01 19:20:30
+470639f8-9d15-4067-a88a-742f5e94acf3,Happy New Year! 2027 - Tier 4,collectible,1.75,2027-01-01 19:20:30
+46973084-cb60-41e2-b7cc-ba112976255d,Snowflake Labbit,collectible,3.99,2027-01-01 19:20:30
+f6c0f08f-a0e9-455b-9008-13dc70abcfba,Vana,collectible,15.99,2027-01-01 19:20:30
+577a23d0-6417-4930-b5ac-092174aee57b,Running Keith (Modern) - XLARGE,collectible,6.29,2027-01-01 19:20:30
+918a85ae-0c95-4769-9f0a-935330b7cc3b,Boba Fett’s Gauntlets,collectible,39.5,2027-01-01 19:20:30
+ed1533cd-1a17-4968-b8d6-9a8f57e052ee,Boba Fett’s Chest Plate,collectible,6,2027-01-01 19:20:30
+c15ef299-4398-4dd4-91ef-f9c72bcbf299,Happy New Year! 2027 - Tier 5,collectible,2.2,2027-01-01 19:20:30
+bfbb5341-6a35-4ecb-b3a7-896bf6eb870c,Year of the Horse - Pane of 20,collectible,6,2027-01-01 19:20:30
+c4995a3e-bdc8-4a3a-9dd2-4f67f9703fd2,Little Tomb,collectible,7.59,2027-01-01 19:20:30
+4630596f-7c97-4356-a89c-ab458a3f0fca,Groot Thor,collectible,3,2027-01-01 19:20:30
+6dfe3789-1ad9-4232-a6cd-b657eb90efdd,Pizza Boxes,collectible,2.46,2027-01-01 19:20:30
+419fec31-c22c-4860-a896-6342e69f5c2e,Death Trooper Shoulder Pad,collectible,1.8,2027-01-01 19:20:30
+3ae89df2-5409-49c8-b535-16729a6c18d5,Snow Day - Gold,collectible,47,2027-01-01 19:20:30
+c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2.75,2027-01-01 19:20:30
