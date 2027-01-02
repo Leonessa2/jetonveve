@@ -1,21 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-2bddd574-39a8-400d-b614-a71ff7734a93,A Jaunty Jig,collectible,8.66,2026-12-26 00:43:59
-f5a393e0-13d2-40a3-8c6f-075709139d24,Daisy Duck,collectible,7.5,2026-12-26 00:43:59
-cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,29.99,2026-12-26 00:43:59
-47bc3ff2-0185-4ae6-9ce8-94c0c5c56195,Record #7 - Bunnny's Rap - Gold,collectible,77,2026-12-26 00:43:59
-5497ea9d-fe33-40c2-9522-e69ebcec2bd2,Super Grover,collectible,26,2026-12-26 00:43:59
-62d5c1a5-5c6e-42da-8059-76d98b875611,April O’Neil - Black & White,collectible,289,2026-12-26 00:43:59
-d8a1dc4b-e648-4227-8392-1d8974b32fd1,Baby Velociraptor in egg,collectible,16,2026-12-26 00:43:59
-242fa477-1e0d-4ea7-bcad-e523bc2ae977,Transport Module,collectible,4.99,2026-12-26 00:43:59
-99d54be9-655c-439a-9414-f723c611aaac,Transport Module - Battle Worn,collectible,849,2026-12-26 00:43:59
-77857a70-edf2-4401-9798-93f63b941d60,Vulture,collectible,11.5,2026-12-26 00:43:59
-938f16bd-3671-4422-b7f2-2e724d3480c9,Hawkeye,collectible,4.5,2026-12-26 00:43:59
-fa602ce7-8fb5-4907-ae1f-d290e852b5b3,$3.30 Garden of Prosperity Stamp,collectible,6,2026-12-26 00:43:59
-ad1b5540-de69-498d-a896-c7d1238d51d8,Shredder - Oooh Those Blasted Turtles,collectible,10.9,2026-12-26 00:43:59
-f1de663b-7b08-41a4-8ff9-6e21de97cd36,Giving and Receiving,collectible,1.8,2026-12-26 00:43:59
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.1,2026-12-26 00:43:59
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,3,2026-12-26 00:43:59
-c58374eb-e417-4fba-872f-476c84d57bb6,Delivery Time,collectible,2,2026-12-26 00:43:59
 6b68cd28-ccba-46da-bbef-ce68b54bca66,Dan of Liberty - Gold,collectible,4444.44,2026-12-26 01:48:04
 cd795c5e-00af-4132-81af-6bc2d26e683a,Xenomorph,collectible,49.88,2026-12-26 01:48:04
 99cf71f8-8c8b-4782-8b32-b5c55919a939,Classics Forever Souvenir Sheet,collectible,44,2026-12-26 01:48:04
@@ -3673,30 +3656,21 @@ bf287201-b23e-46ca-85df-60563d070e42,Foot Soldier - Awaiting Orders,collectible,
 030f6a26-a103-4569-8ae5-66f86fde005e,Sung Jinwoo - Aerial Strike Frame,collectible,1.15,2027-01-01 22:38:13
 8277a9dd-6d14-4e5a-931f-fefb9b121661,BLACK VOLT,collectible,9.88,2027-01-01 22:38:13
 da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,24,2027-01-01 22:38:13
-95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1929,2027-01-01 23:41:34
-86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,99,2027-01-01 23:41:34
-91f79d29-9edb-44ad-823c-83508190126f,Happy New Year! 2027 - Tier 1,collectible,4,2027-01-01 23:41:34
-6897547b-b936-4c5a-961d-e6303f0a58ef,Blue Animated 2,collectible,90,2027-01-01 23:41:34
-03fe42ae-a098-4215-b3e1-a014aabddadf,Venom,collectible,170,2027-01-01 23:41:34
-08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,169,2027-01-01 23:41:34
-8744b277-7f7f-4af9-bb64-d9d191636602,Trapped In a Lantern!,collectible,69,2027-01-01 23:41:34
-20691bc5-9b30-4452-908c-b566f97b67c9,Lance - Blue Lion,collectible,58,2027-01-01 23:41:34
-41247f91-ce79-4eb3-86c5-17a03d01169a,Boo The Cat - Haunted Edition - Mike Egan,collectible,80,2027-01-01 23:41:34
-a8e88f46-106f-4792-a9be-b511c776084a,Atlas Ready,collectible,8.99,2027-01-01 23:41:34
-4804e172-42a2-419f-b1f0-431ece52c00a,Deadpool – Ugly Sweater Party,collectible,3,2027-01-01 23:41:34
-20d143e3-0c79-428d-bd40-403cd93a8e08,AAARRRGGHH!!!,collectible,35,2027-01-01 23:41:34
-a64718ec-55c2-42f7-a21d-40d732b22236,Mach 5,collectible,17,2027-01-01 23:41:34
-f76352d4-a56f-4c83-b7ce-ac28c443cb9f,Happy New Year! 2027 - Tier 3,collectible,1.25,2027-01-01 23:41:34
-77fe6eff-5fb9-40d8-ac9c-42e23eb64863,Jawa 01,collectible,2.8,2027-01-01 23:41:34
-2d968b07-1cde-4d52-8322-d35999fa4647,Mint Horse Ver.,collectible,99.11,2027-01-01 23:41:34
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,6,2027-01-01 23:41:34
-ebd9b520-2cce-4264-ae80-9be777aba80a,Luna,collectible,14.99,2027-01-01 23:41:34
-4375fc8d-2165-4efa-aedb-4ca5429d3f15,Lunar New Year: Rabbit,collectible,1.17,2027-01-01 23:41:34
-93924555-f1e1-40dd-85d2-16a9316df6d7,Happy New Year! 2027 - Tier 6,collectible,9.87,2027-01-01 23:41:34
-97eaad27-9a3e-4b8a-a7ff-96a2789ce00b,The Awakened - Frame,collectible,13,2027-01-01 23:41:34
-c15ef299-4398-4dd4-91ef-f9c72bcbf299,Happy New Year! 2027 - Tier 5,collectible,2.19,2027-01-01 23:41:34
-c4995a3e-bdc8-4a3a-9dd2-4f67f9703fd2,Little Tomb,collectible,8.24,2027-01-01 23:41:34
-c138bc64-4302-472d-8ef7-5be0ac5fde58,Santa's Sleigh,collectible,32,2027-01-01 23:41:34
-0a6762f3-8b60-40c8-b29f-b08193db0b34,Foot Soldier - Twin Katana,collectible,6.5,2027-01-01 23:41:34
-c940afd8-d7bb-4c2c-bb9f-8a368a9d593d,Delivery Time - Gold,collectible,4.9,2027-01-01 23:41:34
-58d2a9af-b491-43ca-8fbc-964ba2c1e282,A Dissident Enters (2 of 7),collectible,20,2027-01-01 23:41:34
+95b86201-ed47-471f-ada2-4e053041379b,Partners Statue,collectible,1899,2027-01-02 00:44:43
+86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,14.95,2027-01-02 00:44:43
+f5caca1e-779f-4235-8622-c763fa92ccb6,Donatello - Classic (Special Edition),collectible,1760,2027-01-02 00:44:43
+74464753-0902-4b7b-b3a5-c345e981356f,Harley Quinn - #06 Terry Dodson,collectible,190,2027-01-02 00:44:43
+2bb0e18a-bfe1-4cd8-a0d0-d1c8a38c8ef6,Miguel Poster,collectible,56.51,2027-01-02 00:44:43
+92871a71-62d8-4cb7-a6a8-adf184636056,Battle Mode,collectible,13.5,2027-01-02 00:44:43
+f9f80a96-fd46-4967-aef2-3571369639f7,Mr. Knight 2,collectible,9,2027-01-02 00:44:43
+1cdb7278-0d85-493d-90ab-85bd3faac35f,BB-8 - Thumbs Up,collectible,199.9,2027-01-02 00:44:43
+802a7639-0f8b-45f7-a828-64ae49727d38,Harley Quinn (John Timms),collectible,10.72,2027-01-02 00:44:43
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,14.19,2027-01-02 00:44:43
+ed1bdbf0-17f4-470e-b85a-494194f71b94,Master Splinter - Black & White Variant,collectible,299,2027-01-02 00:44:43
+ad5b7ae1-ad36-44e6-9dbd-a57e8b1a94bc,Tesseract,collectible,4.5,2027-01-02 00:44:43
+98522b53-091c-40a4-9340-6ba27bb61913,Rising Through the Cracks,collectible,600,2027-01-02 00:44:43
+336b962c-792c-487d-bf8b-f8868302f8d6,MYO - Blue,collectible,44.5,2027-01-02 00:44:43
+7ed317cf-5b82-47fa-94ca-69d85591d1e8,Hapjeong Dungeon Key,collectible,8,2027-01-02 00:44:43
+470639f8-9d15-4067-a88a-742f5e94acf3,Happy New Year! 2027 - Tier 4,collectible,1.2,2027-01-02 00:44:43
+c15ef299-4398-4dd4-91ef-f9c72bcbf299,Happy New Year! 2027 - Tier 5,collectible,1.99,2027-01-02 00:44:43
+956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,1.75,2027-01-02 00:44:43
