@@ -1,17 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-1e30f14b-8d53-451c-a1e4-24ffdc99f44c,Necronomicon (Book of the Dead),collectible,150,2026-12-26 05:03:47
-5a00c7ae-ce58-4b8e-91e4-62af4baac6e8,Pizza Planet Truck,collectible,39,2026-12-26 05:03:47
-5873d066-24c8-4f96-a9e9-ab1f6935df1b,Silver Surfer,collectible,31.5,2026-12-26 05:03:47
-08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,150,2026-12-26 05:03:47
-93344756-7317-46e1-bbb0-00560fca3fea,Rainbow Caverns Mine Train,collectible,22.22,2026-12-26 05:03:47
-254501a1-7fd7-4d57-a4e0-eb3e70b965b5,Thor - Battle for Asgard,collectible,5,2026-12-26 05:03:47
-7b39db08-adcb-4dc8-bfc2-4511197c5625,Eye of Agamotto - Open,collectible,6,2026-12-26 05:03:47
-5a147be5-be63-485a-bb37-931603a3238d,Lunar New Year: Rabbit Souvenir Sheet,collectible,28,2026-12-26 05:03:47
-77857a70-edf2-4401-9798-93f63b941d60,Vulture,collectible,9,2026-12-26 05:03:47
-3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,23.59,2026-12-26 05:03:47
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,4.5,2026-12-26 05:03:47
-7702a871-2c7c-42bd-ae3b-8a7eaf052411,Silent Survivor - Facade,collectible,230,2026-12-26 05:03:47
-af618dbe-21ce-4e23-8610-82f447448bf7,Camera Rolling,collectible,17,2026-12-26 05:03:47
 ae29242b-05c3-4ddd-a03e-1f8da4f404f3,The Genesis Key,collectible,349.99,2026-12-26 06:05:53
 08b0c045-9e8d-46f9-8f7f-aad995b0c56a,Grogu in Pram,collectible,175,2026-12-26 06:05:53
 b10cb1f5-1eea-4a08-a929-db421e184ec2,Holiday Groot – Merry Groot-Mas,collectible,2.65,2026-12-26 06:05:53
@@ -3734,3 +3721,34 @@ f76352d4-a56f-4c83-b7ce-ac28c443cb9f,Happy New Year! 2027 - Tier 3,collectible,1
 458db9c4-0370-4f18-83ef-fd58467692a9,Creepshow Coffin - Vol. 3 Issue 4,collectible,9,2027-01-02 03:56:06
 956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,2.5,2027-01-02 03:56:06
 aa82feac-0198-4f8a-807a-d6b32b6633c6,ROSÉ – Soft Girl Era,collectible,14.99,2027-01-02 03:56:06
+86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,19.99,2027-01-02 04:59:38
+2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,40,2027-01-02 04:59:38
+2dc769f6-356f-4001-b568-8e7dcdbf624b,Mister Fantastic,collectible,4.5,2027-01-02 04:59:38
+0f7f4637-f5d1-4fe0-abea-8ac280707995,Black Panther,collectible,73,2027-01-02 04:59:38
+607fb0b6-ff1b-4324-bbc4-cd2cf32e262f,"My, oh my, Minnie!",collectible,169,2027-01-02 04:59:38
+1e55bed1-1517-48e9-89d7-4cefd3ded15b,A Powerful Dream,collectible,7.99,2027-01-02 04:59:38
+590afe3a-120d-4ff3-a983-0213765d6e45,GNK Power Droid,collectible,44.99,2027-01-02 04:59:38
+08ff2277-5ae8-428c-80c1-4cb8df9d6622,Velkhana - Animated,collectible,23,2027-01-02 04:59:38
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.96,2027-01-02 04:59:38
+bfbb5341-6a35-4ecb-b3a7-896bf6eb870c,Year of the Horse - Pane of 20,collectible,22,2027-01-02 04:59:38
+ced96cf7-496b-49f5-8ad7-d4963127a980,Keith - Red Lion,collectible,20,2027-01-02 04:59:38
+425c2402-c9cc-4ae5-88d3-c1dd8775be0c,Human Torch - Action,collectible,27.5,2027-01-02 04:59:38
+e26ca080-631b-4aaf-a292-91ee915efd0a,Stormtrooper Helmet,collectible,4.5,2027-01-02 04:59:38
+ca53cfe6-6753-4f74-a62e-26b1eee26c79,Robocop: Jetpack,collectible,9.99,2027-01-02 04:59:38
+87e77339-f586-48ca-9f2c-d197f0b644d1,BLACKPINK Stage,collectible,50,2027-01-02 04:59:38
+86a1c74b-4fff-4729-9cf9-57d92f29e053,Steve Rogers,collectible,16.94,2027-01-02 06:02:26
+eeb7939b-babf-4b2d-a078-36a40321043a,Ultraman Ace,collectible,33.33,2027-01-02 06:02:26
+1c3d0b87-102e-4fc2-88b2-cfb6fbbf5baa,Casting The First Spell,collectible,38,2027-01-02 06:02:26
+8854d1aa-b535-4a8d-9a7f-1392b8581136,John F. Walker,collectible,3.9,2027-01-02 06:02:26
+276a47d1-4c6d-439b-b7e5-069af65a26f4,Moana,collectible,33,2027-01-02 06:02:26
+29f8d6bd-7a41-461f-b1f7-19a018561cda,Good Guy Doll Box,collectible,9,2027-01-02 06:02:26
+d8bf15a2-5c6c-46ea-97d4-1cbf112c35b5,Captain America – Charging Into Battle,collectible,5,2027-01-02 06:02:26
+28906a0f-8d90-41fb-b193-7e619c906ad0,Harley Quinn (Stanley Lau),collectible,6.99,2027-01-02 06:02:26
+4faa93f0-71d0-4837-b0e9-287a8e103ce0,Thunderball - Danish One Sheet Poster,collectible,44,2027-01-02 06:02:26
+c9622670-7b4c-4caa-a31c-f0b3ba45086a,Beskar Ingots,collectible,44,2027-01-02 06:02:26
+2b095c6b-6106-41f7-9d10-85c8d4b73c3c,JISOO Pink Venom 2,collectible,17.5,2027-01-02 06:02:26
+26db4fcc-0f1f-4f7e-9aac-b719c61387a6,JISOO Pink Venom 3,collectible,9.99,2027-01-02 06:02:26
+ac2d7f15-df6b-4177-a427-ffa286085d39,VeVe Lisbon VIP Entry Ticket,collectible,10,2027-01-02 06:02:26
+e26ca080-631b-4aaf-a292-91ee915efd0a,Stormtrooper Helmet,collectible,2.69,2027-01-02 06:02:26
+7702a871-2c7c-42bd-ae3b-8a7eaf052411,Silent Survivor - Facade,collectible,233,2027-01-02 06:02:26
+956913be-ee48-44d5-b14a-9c084ce5689e,Tent Stand - Clear,collectible,2,2027-01-02 06:02:26
