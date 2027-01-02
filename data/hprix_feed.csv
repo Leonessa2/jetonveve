@@ -1,26 +1,4 @@
 uuid,name,categorie,floor_usd,ts
-9954145f-e85c-462e-b84b-2b50a3e3fbe9,Elsa,collectible,64.99,2026-12-26 14:38:24
-c43e163e-cd49-4da9-b4aa-9aa2049cc2f5,Miguel,collectible,60,2026-12-26 14:38:24
-2e0d960f-ffff-480f-9078-5ab7fd238b6c,Disney D23 Premium Logo,collectible,80.6,2026-12-26 14:38:24
-68bd7e8d-5981-4222-b524-593023e05659,L0-LA59,collectible,180,2026-12-26 14:38:24
-51037e66-85be-4dd6-8005-00633379a2a8,Shade,collectible,9523.8,2026-12-26 14:38:24
-4339063a-38a7-41ee-895f-21fb3abb0c89,Perlina,collectible,9.48,2026-12-26 14:38:24
-d7f3cc8e-4732-451e-82d2-e8cfd3543834,Magneto,collectible,54.9,2026-12-26 14:38:24
-d5f13331-1547-4e56-994d-073529033c7f,Marvel Iron Man 18”  – Red,collectible,39,2026-12-26 14:38:24
-38240a36-10d1-4653-ba38-61bd524e3ef3,Jean Grey - Phoenix,collectible,19.5,2026-12-26 14:38:24
-f09d3ca4-d90a-4844-a28b-3207b87161a4,Bat-Signal,collectible,3.8,2026-12-26 14:38:24
-f11b589e-3e77-4f15-a585-655f6bba96a2,Shredder - Lunging Blades First,collectible,115,2026-12-26 14:38:24
-1a4e5dfb-afe2-4663-9b87-4dc3481d251a,Minnie,collectible,13.79,2026-12-26 14:38:24
-13c582b0-af73-4a9b-a24c-5052a7a818bd,Holiday Heroes,collectible,18.99,2026-12-26 14:38:24
-5a147be5-be63-485a-bb37-931603a3238d,Lunar New Year: Rabbit Souvenir Sheet,collectible,20,2026-12-26 14:38:24
-d0d24b34-c4bc-41bc-af6c-23dc874bc60a,The Volcanic Haunt,collectible,66,2026-12-26 14:38:24
-cffaa062-70bf-4ba7-9faa-f54027a8e3d2,Shredder - Boasting,collectible,6.29,2026-12-26 14:38:24
-3bd89ff5-7f4c-4c70-8ee0-75dd9323a9b2,Live from Channel 6,collectible,22,2026-12-26 14:38:24
-399c64b6-d3f0-41ea-9abb-01c59db3d6c6,Katara - The Painted Lady,collectible,40,2026-12-26 14:38:24
-3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,4,2026-12-26 14:38:24
-af618dbe-21ce-4e23-8610-82f447448bf7,Camera Rolling,collectible,15,2026-12-26 14:38:24
-febc44f1-0b23-4c2d-951e-43cd51b034c5,Ernie Special Edition,collectible,30,2026-12-26 14:38:24
-30043385-e55f-4dd2-a7fb-6c030cf74392,Snow Day,collectible,2.5,2026-12-26 14:38:24
 c3df7496-e8e7-4507-b80a-5c2b5d996645,#100 Todd McFarlane Batman,collectible,359,2026-12-26 17:49:16
 5cd5b20e-02da-4be2-8060-b7d03b2383d5,#01 Eduardo Risso Batman,collectible,950.99,2026-12-26 17:49:16
 d605b979-df6b-43fb-a3be-9103dbd33baa,Addams Family Portrait,collectible,500,2026-12-26 17:49:16
@@ -3714,3 +3692,47 @@ e91527e9-b3fa-4517-be7b-15cde4758203,Kickstand - Black,collectible,3,2027-01-02 
 383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.1,2027-01-02 14:33:49
 d90a73fb-fcef-4c6c-bf36-acfe1f371cf5,Record #3 - Ascension - Original,collectible,1.45,2027-01-02 14:33:49
 da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,22,2027-01-02 14:33:49
+ef2d6f11-7446-45e9-b716-27384950c67b,LISA - Diamond Special Edition,collectible,10000000,2027-01-02 15:37:26
+2e31455d-8c38-405d-b2f6-50b2e5d27ea0,Iron Man,collectible,44.95,2027-01-02 15:37:26
+5097e719-a4b5-4869-bd65-fe83f7d8840d,Turtle Home Base - Unlocked,collectible,222,2027-01-02 15:37:26
+a64c22fa-268e-4153-b31f-2b93d8c877eb,1:1 DeLorean Time Machine - Static,collectible,13,2027-01-02 15:37:26
+03fe42ae-a098-4215-b3e1-a014aabddadf,Venom,collectible,150,2027-01-02 15:37:26
+74464753-0902-4b7b-b3a5-c345e981356f,Harley Quinn - #06 Terry Dodson,collectible,220,2027-01-02 15:37:26
+2db05d0a-2fcf-481c-9752-9737bb3ec9cf,#01 Eduardo Risso Batman - Blue & Yellow Variant,collectible,88,2027-01-02 15:37:26
+254501a1-7fd7-4d57-a4e0-eb3e70b965b5,Thor - Battle for Asgard,collectible,11.99,2027-01-02 15:37:26
+89f1561b-78b1-4a9f-9aaf-09543d007bd0,Maserati MC12 - Stradale,collectible,30,2027-01-02 15:37:26
+47d33114-b974-4393-a3b7-3a66f8772844,Prima Donna,collectible,10.2,2027-01-02 15:37:26
+afaa6cd0-d707-44b6-ab51-cfbd00150f60,Queen Elizabeth I,collectible,50,2027-01-02 15:37:26
+41247f91-ce79-4eb3-86c5-17a03d01169a,Boo The Cat - Haunted Edition - Mike Egan,collectible,72,2027-01-02 15:37:26
+1e55bed1-1517-48e9-89d7-4cefd3ded15b,A Powerful Dream,collectible,7.98,2027-01-02 15:37:26
+7518a463-6a62-4202-a661-583ccf664332,Miss Minutes,collectible,24.99,2027-01-02 15:37:26
+6b9b6046-7fbd-43e1-bfe0-54a5f4ddeb0b,Rogue - Southern Powerhouse,collectible,8,2027-01-02 15:37:26
+1a1387d3-e99f-45bd-8463-58de6f1afb73,The Punisher - Skull Reaper,collectible,42,2027-01-02 15:37:26
+ad1dc02e-0225-47e8-8cbc-93b5b4a7646e,Iron Man,collectible,11.5,2027-01-02 15:37:26
+e2f54639-0860-41f2-8e74-d02e8659d7c3,Fumo,collectible,7.97,2027-01-02 15:37:26
+52a97c71-02e6-454a-ac2b-0a35600c1f9d,Thor - Marvel Metallic Red,collectible,59.95,2027-01-02 15:37:26
+80e01c94-1b7a-4928-8517-8b08c0324894,Doctor Doom - Classic,collectible,13.5,2027-01-02 15:37:26
+b9ec9485-bbe1-4500-a47b-94dfded8fa98,The Batfeesh #116 by Fvbrix,collectible,4.99,2027-01-02 15:37:26
+f03984f1-f566-45e7-9ff4-aeedc23523bc,David Yu,collectible,19.95,2027-01-02 15:37:26
+f89af751-7576-4091-a27c-9b7bb767096b,Mysterio - Master of Illusions,collectible,7,2027-01-02 15:37:26
+5c4c9abf-3fd5-4ddd-85fa-2b02fbe8dfdb,Spider-Mobile,collectible,11.99,2027-01-02 15:37:26
+f76352d4-a56f-4c83-b7ce-ac28c443cb9f,Happy New Year! 2027 - Tier 3,collectible,1.21,2027-01-02 15:37:26
+93924555-f1e1-40dd-85d2-16a9316df6d7,Happy New Year! 2027 - Tier 6,collectible,14.95,2027-01-02 15:37:26
+3ed4ad66-5919-4c0f-b9f9-403d9027efa9,April O’Neil,collectible,5.5,2027-01-02 15:37:26
+de57d767-0628-4e99-88ec-9ea2ece03cb2,U.S.S. Zheng He,collectible,39,2027-01-02 15:37:26
+36e21c12-b1a1-4f88-89d6-06a37e5cf604,Hoggle,collectible,2.8,2027-01-02 15:37:26
+174c2635-5716-46fa-a5f1-6a4eb9f31bfb,Kassandra Base,collectible,15,2027-01-02 15:37:26
+ac2d7f15-df6b-4177-a427-ffa286085d39,VeVe Lisbon VIP Entry Ticket,collectible,8,2027-01-02 15:37:26
+7f7d3588-103e-414e-a1b1-71b1a1f7a7bd,David’s Doo Gold,collectible,80.8,2027-01-02 15:37:26
+e1bfbd3e-584f-40ef-b986-4fb4b7bf79e2,Grenade Orange,collectible,22,2027-01-02 15:37:26
+ed14d888-8124-41c3-9200-f66b92c4a42a,Service is Success,collectible,6.9,2027-01-02 15:37:26
+fbc51b96-8996-4dad-bd2e-0e24d9dc68ea,Monovader - Full Resin Mode,collectible,19.99,2027-01-02 15:37:26
+89edabe9-89ed-47c0-85c1-a0e01e948a15,Top Loader - Black,collectible,3.5,2027-01-02 15:37:26
+74ffff21-4447-4ce3-a62f-610747e8afdf,Snow Globes - Snowman,collectible,1.6,2027-01-02 15:37:26
+e91527e9-b3fa-4517-be7b-15cde4758203,Kickstand - Black,collectible,2.8,2027-01-02 15:37:26
+edd220d2-6a16-41df-98c9-9c65ceae9077,Record #5 - Ronnnie Rabbbit - Original,collectible,2.2,2027-01-02 15:37:26
+383b2411-0ef9-4ec9-8b7a-2825ebeab4c6,Year of the Horse Medallion,collectible,1.25,2027-01-02 15:37:26
+f1de663b-7b08-41a4-8ff9-6e21de97cd36,Giving and Receiving,collectible,1.8,2027-01-02 15:37:26
+906fe78e-60ab-4d7e-bd1d-70d70fe10ba0,Lucky Peach,collectible,1.2,2027-01-02 15:37:26
+c574d86b-b2cd-4f50-9a83-880d74348d52,Yolanda Styles,collectible,2,2027-01-02 15:37:26
+da55f007-6c36-4714-a07b-0a9169019cdd,I'm Just Getting Started - Gold,collectible,19.9,2027-01-02 15:37:26
